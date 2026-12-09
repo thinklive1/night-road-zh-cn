@@ -16,7 +16,7 @@ from asar import Asar
 ROOT = Path(__file__).resolve().parent
 WORK = ROOT / 'work'
 VERSION = '0.3.0-preview'
-PROOFREAD_VERSION = '0.4.2-preview'
+PROOFREAD_VERSION = '0.4.3-preview'
 DIST = ROOT / 'dist' / VERSION
 SCENES = 'deploy/scenes/'
 CHINESE = re.compile(r'[\u3400-\u9fff]')

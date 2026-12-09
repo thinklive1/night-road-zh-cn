@@ -68,9 +68,9 @@
       "Pattermuster": "帕特穆斯特"
     },
     "2907": {
-      "aren't": "反驳",
-      "isn't": "反驳",
-      "\"Hardly justice,\" Pattermuster tells Stercorius. \"But ${name} is right about you,": "「这也配叫正义。」帕特穆斯特对斯特科里乌斯说，「不过${name}对你的评价没错。你能"
+      "aren't": "你敢说错的是",
+      "isn't": "你敢说错的是",
+      "\"Hardly justice,\" Pattermuster tells Stercorius. \"But ${name} is right about you,": "「这算个屁的正义。」帕特穆斯特对斯特科里乌斯说，「不过${name}说得没错。"
     },
     "6956": {
       "into your": "刺入你的"
@@ -121,6 +121,82 @@
       "latch": "咬住",
       "latches": "咬住",
       "onto his wrist while the man screams in pain and confusion.": "他的手腕。那人又痛又懵，惨叫起来。"
+    },
+    "2905": {
+      "\"You're already losing control of the creatures here,\" you tell Pattermuster offhandedly as you commit the contents of the folder to memory. \"You can't be perceived as weak.\"": "你一边把文件夹里的内容记下来，一边随口对帕特穆斯特说：「你已经快压不住这里的家伙了。可别让他们觉得你好欺负。」"
+    },
+    "2987": {
+      "You don't bother with the ${car_short}, instead following Pattermuster on foot to an abandoned and boarded-up Italian restaurant in a decaying part of town.": "你没开${car_short}，跟着帕特穆斯特步行穿过一片破败街区，来到一家早就关门、钉上了木板的意大利餐馆。"
+    },
+    "3059": {
+      "\"I found her in an old restaurant a few blocks from here,\" Pattermuster says.": "「我在离这儿几个街区的一家旧餐馆找到她的。」帕特穆斯特说。"
+    },
+    "3061": {
+      "You don't bother with the ${car_short}, instead": "你没开${car_short}，",
+      "wrapping yourself up to conceal your monstrous features and": "把自己裹严实，遮住那些吓人的特征，再",
+      "walking to your destination: a blighted stretch of urban decay at the edge of what looks like a homeless encampment recently scattered by the police. The homeless are already coming back, rebuilding what the police destroyed; they watch you": "步行过去。那是一片破败的街区，边上似乎有个刚被警察清理过的露宿者营地。露宿的人已经陆续回来，在警察拆掉的地方重新搭起住处。他们有些不安地盯着你",
+      "nervously.": "看。",
+      "When they're not looking, you fade from sight, just enough to get close, listen to their conversations, and learn whom among them everyone trusts.": "等没人看过来时，你隐去身形，悄悄靠到能听清他们说话的地方，弄明白这里谁最得大伙儿信任。"
+    },
+    "3065": {
+      "You don't approach anyone right away. Instead you": "你没急着找人搭话，先",
+      "send your retainer into": "让随从去",
+      "hit": "去",
+      "a nearby grocery store to buy Fireball and Kools. Armed with these signs of friendship, you chat up some of the locals.": "附近的杂货店买了火球威士忌和库尔牌香烟。带上这点见面礼，你才去跟当地人套近乎。"
+    },
+    "6480": {
+      "I hide behind my cover, disappear, then": "我躲到掩体后隐去身形，再",
+      "move": "悄悄挪",
+      "trot": "悄悄小跑",
+      "invisibly to my ${car_type}. [Obfuscate]": "回自己的${car_type}，不让人看见。【匿踪术】"
+    },
+    "1607": {
+      "and since you've been to Phoenix many times before, you suspect that your street-smarts will avail you here about as well as back in Tucson.": "。你以前来过菲尼克斯不少次，在这里用自己那套街头门道，应该也跟在图森一样管用。"
+    },
+    "1911": {
+      "\"These damn Kindred have run wild. They're going to blow the Masquerade wide open.\"": "「这帮该死的血族已经没人管得住了。他们迟早把避世戒律捅个底朝天。」"
+    },
+    "2626": {
+      "Raúl studies Pattermuster with cool and predatory intent. He doesn't notice.": "劳尔盯着帕特穆斯特，眼神冷静，仿佛在端详猎物。帕特穆斯特浑然不觉。"
+    },
+    "3546": {
+      "I send ${wolf} through the vents to open the door from the other side. $!{wolf_he_she}'ll have no problem with this sort of thing. [Animalism]": "我让${wolf}钻通风管，从另一边打开门。这种活儿，$!{wolf_he_she}肯定应付得来。【唤兽术】"
+    },
+    "6495": {
+      "You concentrate and try to vanish, but the guards suddenly rush the bollard you're hiding behind. Hoping you're at least partially invisible, you run through the parking lot.": "你定下心，试着隐去身形。警卫却忽然向你藏身的防撞柱冲来。你只能盼着自己多少隐去了一些，拔腿跑过停车场。"
+    },
+    "3240": {
+      "Despite that one alarm, no": "警报虽响过一次，却没有"
+    },
+    "3242": {
+      "No": "到现在还没有"
+    },
+    "3243": {
+      "one has discovered you here at St. Basil's, and if you do well breaking into the office, who knows what else you might be able to exploit in there? It might be best to avoid easy and functional solutions": "人在圣巴西尔医院发现你。要是这趟进办公室进得顺利，说不定还会有别的收获。最好先别用那些省事又管用的办法，"
+    },
+    "3245": {
+      "like mental compulsion or using your lobo": "例如操纵心智，或让狼出马"
+    },
+    "3247": {
+      "like using your lobo": "例如让狼出马"
+    },
+    "3249": {
+      "like mental compulsion": "例如操纵心智"
+    },
+    "6879": {
+      "catches you in the hip and throws you to the ground. That hind leg is useless, but you scrabble to your feet and keep hobbling.": "打中你的胯侧，把你掀倒在地。那条后腿使不上劲了，你还是挣扎着爬起来，一瘸一拐地往前走。"
+    },
+    "6881": {
+      "hits you in the ass, which is both embarrassing and painful. You're hurled against a Lexus SUV, but though the injury hurts, it's just a bullet, and you're undead. You force yourself to keep moving.": "正中你的屁股，又丢人又疼。你给甩到一辆雷克萨斯 SUV 上。伤口虽疼，可也就是颗子弹，你早就死过一回了。你撑着继续往前走。"
+    },
+    "6492": {
+      "It's only when you start the car that they notice anything. You're instantly engulfed in a hail of small-arms fire.": "直到你打着引擎，他们才察觉。一转眼，子弹就劈头盖脸打了过来。"
+    },
+    "6886": {
+      "There's an old camera pointed at the combination lock, and you're pretty sure it works, so you use a mop handle to push it up at the ceiling. Then you just splay your hypersensitive fingers over the safe and feel the tumblers moving. The combination reveals itself in no time.": "有台旧摄像头正对着密码锁，多半还好使。你拿拖把杆把它顶得朝向天花板，然后张开感觉异常敏锐的手指，贴住保险柜，感受里面的锁片转动。没多久，你就摸清了密码。"
+    },
+    "6890": {
+      "The tumblers reveal themselves one at a time, and in less than a minute, you're in.": "锁片一枚接一枚落定，不到一分钟，保险柜就开了。"
     }
   },
   "9_club.txt": {
@@ -133,12 +209,12 @@
     },
     "500": {
       "Most feds are educated these days—and connected.": "现在联邦探员大多读过书，还有不少人脉。",
-      "Vani and": "瓦妮和",
-      "I conduct research at local libraries and universities to see if": "我去本地的图书馆和大学查资料，看看",
-      "we": "我们",
-      "can make connections between": "能不能查到",
+      "Vani and": "让瓦妮陪",
+      "I conduct research at local libraries and universities to see if": "我去当地的图书馆和大学查资料。看看",
+      "we": "我俩",
+      "can make connections between": "能不能查出来，",
       "Bellephon": "贝勒丰",
-      "the bouncer": "那个保镖",
+      "the bouncer": "那个门卫",
       "and anyone else.": "跟什么人有牵连。"
     },
     "740": {
@@ -251,6 +327,46 @@
       "send ${ghoul} to take out $5,000": "派${ghoul}去取五千美元",
       "crisscross town, take out $5,000,": "在城里跑了几处，取了五千美元",
       "and hand D'Espine the money.": "，然后把钱交给德斯潘。"
+    },
+    "3554": {
+      "You crawl through the worst parts of Dallas in your ${car_short}, checking out the homeless encampments, the streetwalkers, the worst bars. There's a lot of desperation in this city. You slowly hone in on the most vulnerable, until you spot what you think is an ideal target: a tired-looking": "你开着${car_short}在达拉斯最破败的街区慢慢兜转，留心无家可归者搭的营地、在街边揽客的人，还有最不入流的酒吧。走投无路的人，这座城里多得是。你一点点缩小范围，盯上最没有防备的人，最后挑中"
+    },
+    "3561": {
+      "male prostitute": "一个满脸倦色的男妓"
+    },
+    "3563": {
+      "streetwalker": "一个满脸倦色的街头妓女"
+    },
+    "3564": {
+      "who is obviously having a bad night. $!{prey_he_she}'s not paying attention to anything except ${prey_his_her} own bad mood.": "。一看就知道，$!{prey_he_she}今晚过得糟透了。${prey_his_her}注意力全在自己那点烦心事上。"
+    },
+    "251": {
+      "The Cinderblock's head bouncer works for the SI.": "灰砖夜店管门的头儿在替第二审判庭干活。"
+    },
+    "2127": {
+      "And you have time to look around, so that's what you": "还有时间，正好四下找找。你",
+      "do. You open the broken window and sweep the apartment for useful information. You can't find her laptop, but": "打开破窗，在公寓里搜寻有用的消息。她的笔记本电脑没找着，倒是",
+      "you do uncover a billfold under the bed": "你在床底下找到个钱包",
+      ". Pocketing it, you get out of there before the cops show up.": "。你把钱包揣进口袋，赶在警察到之前离开了。"
+    },
+    "4034": {
+      "But you can't seem to learn anything except low-level gossip.": "可你打听来打听去，只听到些鸡毛蒜皮的闲话。",
+      "$!{ghoul} breaks off to conduct ${ghoul_his_her} own investigation, but returns frustrated. No one here knows anything about anyone important.": "$!{ghoul}和你分头查，回来时也一脸挫败。这里没人知道什么要紧人物的事。${ghoul_his_her}那边也一无所获。"
+    },
+    "1435": {
+      "\"I don't like doing the Camarilla's dirty work, but I like the SI even less. Let's get rid of that bouncer.\"": "「我可不爱替秘盟干这种脏活，不过我更烦第二审判庭。去把那个门卫解决掉吧。」"
+    },
+    "1463": {
+      "[Disciplines Available from D'Espine: Auspex, Celerity, Presence, Protean]": "【德斯潘可传授的律能：观占术、迅捷术、威仪术、变形术】"
+    },
+    "352": {
+      "But": "不过，",
+      "Elena is even more dangerous. She serves as the silent threat while you": "埃琳娜更危险。她一声不吭地站着，自有威慑力，你则",
+      "you're not here to make threats. You're here to put people at ease. You": "你这趟是来叫人放松戒心的，你",
+      "act friendly and a little naive, like an out-of-towner trying to find out who's holding.": "装得友善又有点天真，活像个刚来的外地人，想打听谁手上有货。"
+    },
+    "4098": {
+      "get into the Cinderblock without drawing every hunter in Texas down on you and D'Espine.": "进灰砖夜店，还得小心别把整个得州的猎人都引来找你和德斯潘。"
     }
   },
   "auction.txt": {
@@ -348,6 +464,132 @@
     },
     "5077": {
       "\"Straight cash. You promised $${auction_payment}. Let's see it.\"": "「我要现钱。你答应过给${auction_payment}美元，拿来吧。」"
+    },
+    "3798": {
+      "\"Bat, where's the safe?\" she asks.": "「巴特，保险箱在哪儿？」她问。"
+    },
+    "3800": {
+      "Bat picks a canopic jar": "巴特从桌子底下拎出一只卡诺卜罐",
+      "(Duamutef, the jackal-headed one)": "（盖子是豺狼头，是杜阿穆特夫）",
+      "(the one with the jackal head)": "（盖子做成了豺狼头）",
+      "out from under the table, open it, and shakes a bunch of rolled-up bills and ancient coins onto the table. He counts off $5,000 in fifties and hundreds, then hands them to you.": "，揭开罐盖，抖出一堆卷起的钞票和古币，撒了满桌。巴特从五十和一百美元的钞票里数出五千，递给你。"
+    },
+    "679": {
+      "\"And just to make it clear, ${name},\" Millicent adds, \"neither do": "「我再把话说明白一点，${name}。」米莉森特补了一句，「这事对谁都没好处。对"
+    },
+    "681": {
+      "you or Chiara—though she might not know it yet. Your bloodline is already on the outs with the Giovanni proper. Think about it: for centuries, who has kept the Giovanni from sinking into incest and depravity, and locking themselves away in their mansions? The della Passiglia, who brought in trinkets from the Orient and forced the Giovanni to look out instead of in. But now the Giovanni have all kinds of new friends, and all sorts of new toys, and if they start working with the Ministry and learning how to command the Egyptian dead? The della Passiglia are yesterday's news.\"": "你，对基娅拉，都一样。她自己可能还没看出来。你那支血系跟乔瓦尼本家已经不对付了。想想看，这几百年来，谁把乔瓦尼从乱伦和堕落里往外拽，没让他们把自己锁在老宅里？是德拉·帕西利亚。是你们把东方的小玩意儿带回来，让乔瓦尼肯抬眼看看外头。可现在他们有各式各样的新朋友、新玩具。哪天跟教团搭上线，学会了怎么使唤埃及的亡灵，德拉·帕西利亚也就成老黄历了。」"
+    },
+    "683": {
+      "you. Prince Lettow is gracious to a fault, but he will not tolerate the presence of a Minister if your whole clan starts organizing against him with the Hecata.\"": "你尤其没好处。莱托亲王客气得有些过了头。可要是整个教团拉着赫卡塔联手对付他，他可不会留一个教团成员在眼皮底下。」"
+    },
+    "685": {
+      "you. Prince Lettow is an accommodating fellow and has been willing to employ independent couriers such as yourself, but if those 'independent' clans start organizing, even he may change his mind.\"": "你也没好处。莱托亲王给人行方便，也一直肯用你这样的独立信使。可那些号称『独立』的氏族要是真结成一伙，连他也可能改主意。」"
+    },
+    "687": {
+      "I keep my tone carefully neutral. \"You still haven't told me exactly what you want me to do.\"": "我尽量把语气放平。「你还没说清楚，你到底要我做什么。」"
+    },
+    "3770": {
+      "\"What do you think he'll be able to tell you?\"": "「你觉得他能告诉你什么？」"
+    },
+    "3772": {
+      "\"This fetter was in the hands of": "「这件羁绊当时在",
+      "a Family member from the Old Country": "一位来自故土的家族成员",
+      "an elder Giovanni": "一位乔瓦尼长老",
+      "during the Family Reunion. Lomeyo was tasked with spying on the Cappadocians—another branch of what is now our unified clan. But he learned so much that his original owner was destroyed shortly after the Reunion. No one noticed the fetter, and ever since, Lomeyo has been wandering more or less freely with knowledge of a thousand overheard conversations, including several about the original Promise of 1528—the truce between the early Camarilla and Augustus Giovanni.\"": "手里，正赶上家族重聚。洛梅奥奉命监视卡帕多西亚人。他们现在也是我们统一氏族的一支。但他知道的太多了。重聚之后不久，原先的主人就遭了毒手。没人注意到这件羁绊。从那以后，洛梅奥多多少少能自由游荡了。他知道上千场谈话的内容，其中有几次谈的正是最初的《1528 年之约》，也就是早期秘盟和奥古斯都·乔瓦尼的停战协定。」"
+    },
+    "3774": {
+      "Chiara picks up the silver statuette, turns it around in her well-manicured hands. \"That agreement was more than a simple document. It was a ritual—I think it was a ritual designed to hold something back—and it's unraveling right now. I want to know what the Promise of 1528 was created to do, and what will happen to this world and the next one when it expires. And I want to know before everyone else does. Lomeyo is going to tell me.\"": "基娅拉拿起银像，在指甲修得一丝不苟的双手间慢慢转了一圈。「那份协议有一场仪式，远不止一纸公文。我想，那场仪式是为了压住什么东西。现在仪式正在瓦解。我想知道他们当初立下《1528 年之约》，究竟是为了什么。等它到期，现世和彼世又会怎样。我还想赶在所有人之前弄清楚。洛梅奥会告诉我的。」"
+    },
+    "3776": {
+      "is lost in contemplation of the statuette, but then she says, \"As I recall, you did not agree to do this job for free.\"": "盯着小雕像出了会儿神，才开口说：「我记得你没答应白做这趟差事。」"
+    },
+    "3777": {
+      "\"I'm happy for you. Let's discuss my payment.\"": "「替你高兴。现在谈谈我的酬劳吧。」"
+    },
+    "3779": {
+      "\"Of course,\" Chiara says, barely paying attention as she studies the details of the statuette. \"What…what did I say again?\"": "「自然。」基娅拉仍端详着雕像的细部，话说得有些心不在焉，「我……先前许了你多少来着？」"
+    },
+    "6487": {
+      "\"I don't have the power I used to,\" ${brian} says. \"I've, hm, I've translated a few of the tricks I learned when I walked in the sunlight, but where I am everything is pale, everything is…weak. We're all slaves down there, but listen, ${name}, I don't want to be a slave to someone up here, too. Return my fetter. Don't": "「我已经没从前那种力量了。」${brian}说，「唔，还活在阳光下时学的那几招，我倒也摸索着用上了一些。可我待的地方，什么都白惨惨的，什么都……无力。我们在下面都是奴隶。听我说，${name}，我不想到了上面还给人当奴隶。把羁绊还给我。别"
+    },
+    "6491": {
+      "When I knew you, ${name},\" ${brian} says, \"you understood that there were more important things than cash. I tried to give you purpose. And I don't think I failed, though I know I failed you in many ways. Please, return my fetter. Don't": "我认识你的时候，${name}，」${brian}说，「你还知道世上有比钱更要紧的事。我想让你有个奔头。在许多事上，我知道自己辜负了你。不过这件事，我想还没做错。求你，把羁绊还给我。别"
+    },
+    "6495": {
+      "\"I was like you, once,\" Lomeyo says. \"I lived a long time, you know, though I was only a ghoul. You won't last another half-century if you spend your unlife chasing profit, neonate. Consider this your chance to seek a larger purpose. I created that statuette, you know.": "「我也曾像你一样。」洛梅奥说，「虽然只是个血仆，我也活了很久。新生儿，你要是死了都还只顾挣钱，下一个五十年恐怕都熬不过去。就当这是个机会，找件更值得做的事。你知道吗，那尊小像是我做的。」"
+    },
+    "2085": {
+      "know which lots are worth bidding on. And if the Ministry can transfer the fetter to": "知道哪些拍品值得出价。教团能把羁绊低价转给"
+    },
+    "5827": {
+      "[Disciplines available from Edouard: Blood Sorcery, Obfuscate, Presence, Protean]": "【爱德华可传授的律能：血术、匿踪术、威仪术、变形术】"
+    },
+    "4260": {
+      "You actually have enough cash on hand to bid on a few items, if you want. Some items are out of your price range, while most are just useless to you, but two caught your eye. The first is a copy of [i]Cassandra[/i] by Lesya Ukrainka, which is starting at a mere $500 and that Elena, you're sure, could sell for a lot more. You probably won't be able to get it if Viktor the Ukrainian starts bidding, though. But there's also the so-called \"Black Apollo,\" which you suspect has real power. Its starting bid is $1,000 and you suspect it can't go for less than $4,000—probably more. You might be able to acquire it, since its provenance is murky and real collectors care about that stuff.": "你手头的钱够拍几件东西。买不起的有，用不上的更多，不过有两件引起了你的注意。第一件是莱霞·乌克兰卡的[i]《卡珊德拉》[/i]，起价才 500 美元。你敢肯定，埃琳娜转手能卖得贵得多。不过，那个乌克兰人维克多要是出价，多半就轮不到你了。另一件是所谓的「黑色阿波罗」，你怀疑它确实有些力量。起价 1,000 美元，至少要花 4,000 美元才拿得下，兴许还不止。但它来历不明，行家看重这个，你反倒可能有机会。"
+    },
+    "4262": {
+      "You actually have enough cash on hand to bid on that copy of [i]Cassandra[/i] by Lesya Ukrainka, which is starting at a mere $500 and that Elena, you're sure, could sell for a lot more.": "你手头的钱够竞拍莱霞·乌克兰卡的[i]《卡珊德拉》[/i]。起价才 500 美元，你敢肯定埃琳娜转手能卖得贵得多。"
+    },
+    "4552": {
+      "Your job is simple: all you need to do is drive the bid above $50,000. Once that's done,": "你的差事很简单，把竞价抬过 50,000 美元。过了这条线，就可以让"
+    },
+    "4559": {
+      "can win the auction, because the Blythe-Sandersons will insist on moving anything that valuable to a secure room before transport—and Dove's ghoul Carlos is waiting there to pick up the fetter.": "拍下银像了。布莱斯-桑德森家会坚持先把这么贵的物件送进安全室，再安排转运。多芙的血仆卡洛斯就在那里等着截下这件羁绊。"
+    },
+    "4624": {
+      "So now you have two goals: to push the bidding past $50,000, and to make sure that ${brian} doesn't claim his own fetter. But you'll have to be quick on your feet: Francisco is trying to ignore you, and the combined power of ${brian} and ${minister} is scrambling his wits. Since you suspect that ${brian} doesn't have money—since he's a ghost—and just wants to get his spectral hands on the fetter, it's not like you can just keep raising the bid. You'll have to do something to draw and hold the auctioneer's attention.": "现在有两件事要做。把竞价抬过 50,000 美元，再拦住${brian}，别让他拿回自己的羁绊。你得见机行事。弗朗西斯科有意无视你，${brian}和${minister}又在一起搅乱他的神智。你猜${brian}没钱，毕竟是个死灵，他只想亲手把羁绊夺过去。光抬价可拦不住他。得想个法子，让拍卖师把注意力一直放在你身上。"
+    },
+    "5749": {
+      "The starting bid for [i]Cassandra[/i] is $500 and you expect it will reach $1,000 before any serious bidding starts. How high are you willing to go?": "[i]《卡珊德拉》[/i]起价 500 美元。你估计还没开始认真较价，价格就会先涨到 1,000 美元。你最多愿意出多少？"
+    },
+    "5766": {
+      "The starting bid for the Apollo Charm is $1,000 and it will probably reach $3,000 before any serious bidding starts. How high are you willing to go?": "阿波罗护符起价 1,000 美元。你估计还没开始认真较价，价格就会先涨到 3,000 美元。你最多愿意出多少？"
+    },
+    "1054": {
+      "You head down to the nearest internet café and research": "你去了最近的一家网吧，翻查",
+      "You look up": "你查了查",
+      "basic information on every company that will converge on the estate when the auction starts.": "到时会去庄园的每家公司的基本资料。"
+    },
+    "3816": {
+      "Still, you can afford": "不过，你还是买得起",
+      "'s Jaguar, so you check it out.": "那辆捷豹，不妨上前看看。"
+    },
+    "6503": {
+      "the Algerian restorationist who": "那位阿尔及利亚文物修复师，",
+      "tried to acquire": "差点拍下了",
+      "acquired": "已经拍下了",
+      "the Black Apollo.": "黑色阿波罗。"
+    },
+    "1324": {
+      "load ${wolf} into the ${car_short} and": "把${wolf}带上${car_short}，再",
+      "head to Raúl's apartment. His security system picks you up and he comes downstairs in a few minutes and waves you over to his Impala. You": "去劳尔的公寓。他的安保系统一发现你，没几分钟他就下了楼，招手让你过去，坐他的英帕拉。你",
+      "send your lobo upstairs (a new place to guard is good for ${wolf}), secure your ${car_short},": "把狼送上楼，让${wolf}守个新地方也不错。锁好${car_short}，",
+      "secure your ${car_short}": "锁好${car_short}，",
+      "and let someone else drive for a bit.": "这段路就让别人开吧。"
+    },
+    "1874": {
+      "keep your shades between the vette's headlights and your sensitive eyes as you": "戴好墨镜，挡住那辆科尔维特晃得你眼睛疼的前灯，然后"
+    },
+    "2260": {
+      "walk up to the manager who handles the money": "走到管钱的经理面前"
+    },
+    "2275": {
+      "There is only one question left before you hit this guy: is he also food?": "动手揍这家伙之前，你还得想清楚一件事。他也能当你的晚饭吗？"
+    },
+    "5345": {
+      "You sprint around the tangle of bodies, then pull yourself onto the podium.": "你绕过扭打在一起的人，冲到台边，双手一撑翻上了拍卖台。"
+    },
+    "3441": {
+      "and slash at her face, missing her nose by inches.": "一爪扫向她的脸，离鼻尖只差几寸。"
+    },
+    "5178": {
+      "People gasp and ${brian} flickers as you and": "人群倒吸一口气。${brian}的身影闪了闪，你和",
+      "turn to regard": "一起转头看向",
+      "Chiara della Passiglia": "基娅拉·德拉·帕西利亚",
+      "rises and makes an appeasing gesture, but her gaze bores into him.": "起身做了个安抚的手势，可她的目光像要把他看穿。",
+      "You think the Hecata/Ministry alliance just got tossed in the dumpster": "这一下，赫卡塔和教团联手的事大概彻底黄了",
+      "Whatever else happens tonight, you think you've ruined any Hecata/Ministry alliance": "今晚无论再发生什么，赫卡塔和教团的同盟多半已经让你搅散了"
     }
   },
   "tucson.txt": {
@@ -392,15 +634,136 @@
       "Walking": "你走路",
       "Driving": "你开车",
       "park and": "停好车，"
+    },
+    "873": {
+      "\"All self-pitying bullshit, of course. We change less than we think.": "「说到底，都是些自怨自艾的废话。我们哪有自己想的那么容易变。"
+    },
+    "875": {
+      "And you're alright, ${name}.": "你这人还不错，${name}。",
+      "That's why I Embraced you, after all.": "不然当初我也不会初拥你。",
+      "Things are going to get bad in the next few nights, but if you have my back, I have yours.\"": "往后几晚可不好过。你护着我，我也护着你。」"
+    },
+    "964": {
+      "It is a popular belief among scholars of the occult that even places like Corbeau's Used Books, owned by an esoteric philosopher, have no works of \"real\" knowledge. This is technically correct, and being technically correct gets you nowhere as a student of the supernatural. It's more accurate to say that no one book contains anything immediately useful. But that's why they call it the occult: the real knowledge is hidden, scattered, and it can only be found by an initiate.": "神秘学者常说，连科博二手书店这种由玄学研究者开的店，也找不到什么「真正的」学问。严格说，这话没错。可研究超自然只图这点字面上的正确，哪儿也走不通。更准确的说法是，单凭一本书，找不出立刻能用的东西。神秘学之所以叫神秘学，正在这里。真正的学问藏在各处，要由入了门的人自己找出来。"
+    },
+    "966": {
+      "You read wrapped in your own shadow, and the dark things that live within it guide your eyes and your hands. The old books on Tibetan and Persian thanatology, the pamphlets on astral projection written by nineteenth century scholars too unseemly to join respectable orders like the Theosophists, the badly-translated descriptions of the Mayan underworld: all of these texts, worthless in themselves, add up to a single ceremony, a necromantic rite you can perform to conjure and compel the spirits of the dead. And as a vampire, you don't even need the elaborate ceremonial equipment called for in these texts. No mask, no horn, no writhing sacrifice: just vitae, the fetter, and an image of ${brian}.": "你裹在自己的影子里读书，栖在里面的黑暗之物引着你的目光和手指。探讨死亡的藏地和波斯古籍、十九世纪几位行事太出格而进不了神智学会之类正经团体的学人写的灵体投射小册子、翻得一塌糊涂的玛雅冥界记载……这些东西单看毫无用处，拼起来却是一场完整的死灵仪式，能召唤并驱使亡魂。你是吸血鬼，连书上那些繁琐的仪式器物都用不上。面具不用，号角不用，挣扎不休的祭品也不用。只需要绯血、那件羁绊，再加一张${brian}的画像。"
+    },
+    "968": {
+      "Brian Lomeyo was": "布莱恩·洛梅奥生前是",
+      "a ghoul": "个血仆",
+      "deeply involved in the occult": "个深研神秘学的人",
+      ", but he kept a modest public profile. You get on the old PC that Corbeau keeps behind the counter and make a few searches until you find a profile of ${brian} on a cached Geocities site from 1998. You print out the low-resolution photo.": "，但他在外头一向低调。你打开科博留在柜台后面的旧电脑，几次搜索之后，终于在网页缓存里翻到一份 1998 年的 GeoCities 个人资料。那是${brian}，你把低分辨率的照片打印出来。"
+    },
+    "972": {
+      "You're not sure that you will be able to permanently bind the wraith, but you should be able to demand at least one boon before the strange laws of the underworld demand that you relinquish the fetter. On your way back to your ${haven}, you contemplate what you should ask for. Knowledge? Supernatural protection? Buried treasure? You're not even sure what is possible.": "你还说不准能不能永远束缚这位死灵。不过，冥界那套古怪的法则要你交出羁绊之前，至少该能叫他还你一桩人情。回${haven}的路上，你盘算着该要些什么。知识？超自然的庇护？埋在地下的宝物？你甚至不知道他究竟能给什么。"
+    },
+    "5394": {
+      "You keep your eyes open for trouble, but the work proves both lucrative and…pleasant? You and Raúl drive around in his big muscle car, following a map he wrote up of likely caches.": "你一路提防有麻烦，结果这一趟不仅挣钱，还……挺愉快？你和劳尔开着他那辆大马力轿车四下跑，照他标的地图一处处找可能的藏货点。",
+      "The hunter is much better organized than Jasper Knowles, that's for sure.": "至少有一点跑不了，这位猎人做事比贾斯珀·诺尔斯有条理多了。",
+      "You catch two tails. One is a thug you remember from the fight with Edouard, but his F-350 can't keep up with the Impala. The other is one of Lettow's or Dove's retainers, and once she sees your face, she turns her Mercedes around.": "你们发现有两辆车在跟。一辆是个打手开的，和爱德华动手那晚你见过这人，可他的 F-350 追不上英帕拉。另一辆车里是莱托或多芙的随从。她看清你的脸，就开着她那辆奔驰掉头走了。"
+    },
+    "8954": {
+      "after a few hours spent securing various shadow-identities under which you'll be able to access the penthouse,": "你花了几个钟头，把能用来出入顶层公寓的几套假身份都安排妥当。",
+      "hands you your key along with a laminated book that explains the security system and protocols.": "把钥匙交给你，另外给了你一本覆膜小册子，里面写着安保系统的用法和出入规程。"
+    },
+    "10147": {
+      "You might get destroyed, or worse, you might inadvertently": "搞不好你会送命。更糟的是，你也可能在不知情的情况下"
+    },
+    "10149": {
+      "blunder into an important Camarilla operation.": "闯进秘盟正在办的一桩大事里。"
+    },
+    "789": {
+      "\"Well, you know that it ended with Lettow driving the old Prince's secret weapon through his heart,\" Dove says. \"But it began": "「结局你知道。莱托把那位老亲王的秘密武器插进了他自己心口。」多芙说，「可事情是从"
+    },
+    "791": {
+      "\"I don't know everything. But the fight really began": "「我知道的也有限。不过，真正打起来，是在"
+    },
+    "792": {
+      "in the court of King Gustav III of Sweden. As all the best stories do.\" She permits herself a little chuckle, then falls silent for a moment as you emerge from a narrow canyon onto a wide-open plain beneath the stars. \"Do you know what's funny, is how many Golden Ages have existed, that no one remembers. There was a brief flourishing of culture in eighteenth century Sweden, among both the living and the undead, marred only by particularly vicious fighting between the Ventrue on one side, and Malkavians and Gangrel on the other. In defiance of custom, the Swedish Ventrue were mostly lowborn soldiers and sailors, while the Beasts and Lunatics were descended from the Polish and Pomeranian aristocracy. This secret war ended with the living Poles defeated and the undead ones triumphant. Just another petty squabble, right? The good years ended, mortals left the Old World for the New, and as always, Kindred followed the herd. By 1950 one of the defeated leaders of the Ventrue had established himself as the Prince of Tucson, with a circle of childer to protect him from the Sabbat death cultists, as well as a slightly more distant relation:": "瑞典国王古斯塔夫三世的宫廷。好故事不都从那里开场吗？」她难得笑了一声，随后沉默片刻。这时，你穿出狭窄的峡谷，眼前是星空下一望无际的平原。「有件事想想挺好笑的。从前有过那么多黄金时代，后来谁还记得？十八世纪的瑞典热闹过一阵，活人和死人都一样。只有一桩败兴事，梵卓跟末卡维和冈格罗打得尤其狠。偏偏跟惯例倒了个个儿。瑞典的梵卓多半是出身低微的士兵和水手，那些野兽和疯子倒是波兰和波美拉尼亚的贵族后裔。那场暗战打到最后，活着的波兰人输了，死了的波兰人赢了。也就又一桩鸡毛蒜皮的旧账，对吧？好日子过完了，凡人从旧大陆搬去新大陆，血族照例跟着食物走。到 1950 年，当年那几个战败的梵卓头目里，有一个在图森当上了亲王。他身边围了一圈子嗣，防的是魔宴那帮死亡教徒。另外，还有个血缘稍远一点的亲戚，",
+      "Elin Olivecrona, tasked with protecting the Camarilla from hunters.": "埃琳·奥利弗克罗娜，专门负责替秘盟防着猎人。"
+    },
+    "794": {
+      "\"The old Prince had put those Swedish years behind him. He was an American now, wearing big boxy American suits and driving big boxy American cars. But Elin's line remembered that betrayal, that humiliation, even though Elin herself was too young to have experienced it. Then Jasper and I invited an old friend of ours to join us in the New World.": "「那位老亲王早把在瑞典的年月抛在脑后了。他已经是美国人，穿美式的宽大方西装，开美式的宽大方车。可埃琳这一脉还记得那场背叛、那份屈辱。埃琳本人年纪不够大，没亲历过就是了。后来，贾斯珀和我邀了个老朋友来新大陆跟我们会合。"
+    },
+    "796": {
+      "\"Poor Lettow! He completely missed the secret wars of King Gustav, wandered west to France, practically forgot that his sire had buried a dozen Bluebloods up in the frozen north. But Elin remembered, and she whispered to the Prince.\" Dove shakes her head. \"But why did the Prince fall apart like he did? That's what I'll never understand. A few words from Elin and he went madder than a Malkavian. I warned Lettow, of course. It was a miracle we survived that battle, but when the dust cleared, even his childer wanted nothing to do with the old Prince. Elin fled, but to this night I think she got what she wanted. The old Prince would never have been able to fight the SI. He was too slow, trapped in 1950 and convinced he was 'modern.' Maybe Elin did her job, protecting us from the hunters. Or maybe she's still waiting for Lettow to slip up so the Ventrue can regain their place at the top of the heap.\"": "「可怜的莱托！他完全错过了古斯塔夫在位时的暗战，早就向西游荡到法国去了，差不多连他尊长在北边冻土里埋了十几个蓝血都忘了。埃琳倒记得，还跑去跟亲王说了几句悄悄话。」多芙摇摇头。「不过，那位亲王怎么就失了心呢？这我永远也想不明白。埃琳才说了几句，他就疯得比末卡维还厉害。我当然提醒了莱托。那场仗能活下来简直是奇迹。等打完了，连亲王自己的子嗣都不想再沾他的边。埃琳跑了。可直到今夜，我还是觉得她如愿了。老亲王根本对付不了第二审判庭。他反应太慢，脑子还留在 1950 年，偏觉得自己挺『现代』。说不定埃琳是在尽她的职责，保我们不落到猎人手里。也说不定，她还在等莱托犯错，好让梵卓重新爬到顶上。」"
+    },
+    "1740": {
+      "I look for a real estate office so I": "我找家地产公司，",
+      "can conduct my business from a nicer place than": "好找个比这更像样的地方做事，省得还窝在",
+      "don't have to live in": "好搬出这个",
+      "a parking garage.": "停车楼。"
+    },
+    "1745": {
+      "I look for a real estate office so": "我找家地产公司，",
+      "I can stay in a nicer place than an abandoned building": "看看能不能搬到比废楼像样一点的地方",
+      "I don't have to squat in an abandoned building": "省得还蹲在那栋废楼里"
+    },
+    "1465": {
+      "Actually, I'm not going to start the auction tonight. I do something else.": "算了，今晚我先不去管拍卖会的事，做点别的。"
+    },
+    "1472": {
+      "I'm not going to start the auction tonight. I do something else.": "今晚我先不去管拍卖会的事，做点别的。"
+    },
+    "3607": {
+      "Madrigal is compromised.": "牧歌地产已经暴露了。"
+    },
+    "8912": {
+      "you notice the wakizashi.": "你留意到那把胁差。"
+    },
+    "8914": {
+      "\"No one cool owns a wakizashi, ${name},\" Elena says, blue eyes watching yours over her railway glasses. Nonetheless she unlocks the case and tosses you the scabbarded blade.": "「正经耍帅的谁会买胁差啊，${name}。」埃琳娜从那副铁路护目镜上方抬起蓝眼睛看你。她还是打开了柜锁，把那柄带鞘的刀扔给你。"
+    },
+    "8172": {
+      "Yes, given the quality of your ${haven} and the experience you've gained on the road, you should be able to learn the secrets of Chimerstry.": "可以。以${haven}的条件，加上你一路攒下的经验，应该足以让你学会幻象术的奥秘。"
+    },
+    "1716": {
+      "Fine Motor Skills.": "巧手车坊。"
+    },
+    "1729": {
+      "Madrigal Real Estate.": "牧歌地产。"
+    },
+    "1751": {
+      "With Madrigal Real Estate compromised, where else can I acquire property?": "牧歌地产已经暴露。我还能上哪儿去置办房产？"
+    },
+    "2096": {
+      "Your first stop is Fine Motor Skills, but none of the people there know how to get in touch with him. Next, you try": "你先去了巧手车坊。那儿的人都不知道怎么联系上他，你只好再去"
+    },
+    "3409": {
+      "The garage is called Fine Motor Skills, and it looks like a professional operation headed by an older man and his sons while the women handle the takeout next door. The older man looks over your ${car_short}, stares at you for a long time, then nods. Apparently both of you pass the": "修车铺叫巧手车坊，看样子是个老手带着儿子们开的，很懂行。隔壁的女人们则忙着做外卖。老人打量完${car_short}，又盯了你好一会儿，才点了点头。看来你和车都过了"
+    },
+    "5323": {
+      "Fortunately you're able to nurse it to Fine Motor Skills to make spot repairs.": "好在车还撑得住，你勉强开到巧手车坊，先做了点应急修理。"
+    },
+    "7958": {
+      "You flip past the disclaimers about the Masquerade breach this collection represents if it falls into the wrong hands. The first page of the actual syllabus says:": "你翻过卷首的警告。这批资料一旦落入不该拿到它的人手里，就会危及避世戒律。再往后才是正篇，课程大纲第一页上写着，"
+    },
+    "9742": {
+      "including Edouard, a vampire of the Ministry you know only by reputation. The Ministry's reputation is \"evil snake cult,\" so you avoid the tall Haitian and his silver cane.": "其中还有教团的爱德华，你只听过他的名声。教团出了名是个「邪门的蛇教」，你可不想招惹那个拄银杖的高个海地人。"
+    },
+    "9744": {
+      "eager and aggressive now that Edouard is dust and he no longer exerts influence in this part of town, but Prince Lettow's reach extends even here, and they do not feed openly.": "如今爱德华已化为灰烬，再也管不着这一带，他们一个个也就跃跃欲试、咄咄逼人起来。不过莱托亲王的势力还伸得到这里，他们不敢公然吸血。"
+    },
+    "10159": {
+      "words that were old and buried when Rome was still a village. Edouard retaliates, raising his cane as it twists in his hand. He retaliates with prayers to Sutekh and oaths of vengeance against the various parts of your soul": "在罗马还只是个村落时就已经古老、早被埋没的咒语。爱德华举起手杖反击，杖身在他掌中扭曲。他向苏泰克祈祷，发誓要向你灵魂的各个部分复仇",
+      "thunderous words in the Latin of Tremere and Goratrix. He raises his cane, which twists in his hand, and spits words back, words that were old and buried in the desert when Rome was still a village": "几句雷鸣般的咒语，用的是睿魔尔与戈拉特里克斯的拉丁语。他举起在掌中扭曲的手杖，厉声念咒回敬。那是罗马还只是个村落时便已古老、埋没在沙漠里的咒语"
+    },
+    "10163": {
+      "You're tempted to keep it, of course—who wouldn't be curious to learn what else a wraith could offer—but you've also": "你当然想把它留下。谁不想知道还能从死灵那儿得到什么呢？不过你也已经",
+      "You promised you would release him, and even if you had not, you've": "你答应过会放了他。何况就算没有这个承诺，你也已经",
+      "felt ${brian}'s power. And you know that he's far from the worst thing in the underworld. If angered, what might he call to free him? You've heard about what specters can do. Maybe after another year of necromantic study, you'll have the power and knowledge you need to control the veil directly and limit a wraith's ability to manifest or affect the physical world. That, in fact, should be your next course of study. But that will take time that—right now—you do not have.": "领教过${brian}的力量。他离冥界最可怕的东西还差得远。要是真把他惹急了，他会叫出什么东西来救自己？恶灵能做什么，你早有耳闻。再钻研一年死灵术，你也许能懂得怎样直接控制两界的帷幕，限制死灵显形，也限制他们干涉现世的能力。这的确该是下一门功课。只是要花时间，而你现在恰恰没有时间。"
     }
   },
   "choicescript_stats.txt": {
     "61": {
-      "injured": "到了重伤的程度",
-      "You are severely": "你伤得不轻，已经"
+      "injured": "伤得很重",
+      "You are severely": "你",
+      "injured and have suffered aggravated damage that makes mending difficult": "伤势很重，其中有些是难以愈合的恶化伤害"
     },
     "63": {
-      "injured": "受了伤"
+      "injured": "受了伤",
+      "injured and have suffered aggravated damage that makes mending difficult": "受了伤，其中有些是难以愈合的恶化伤害"
     }
   },
   "10_deep_desert.txt": {
@@ -429,6 +792,107 @@
       "lope": "小跑着",
       "lopes": "小跑着",
       "down the slope to you.": "下坡，来到你身边。"
+    },
+    "330": {
+      "\"Modian is a childe of Reremouse,\" Lettow says. \"A scholar and a visionary. You would have liked him, Julian. His shadow-arts helped create the Tucson Elysium. But he ran afoul of Jasper Knowles, and the Warlock stripped him of his soul and turned him into this. All this time, he has been able to elude my second in command, Dove. And now here he is. Unfortunately for him.\"": "「莫迪安是雷尔莫斯的子嗣，」莱托说，「是个有远见的学者。朱利安，你会喜欢他的。图森的极乐宫能建成，少不了他的影术。可他得罪了贾斯珀·诺尔斯。那术士夺走他的灵魂，把他变成了这副模样。这些年，他一直躲得过我的副手多芙。如今他就在这里。算他倒霉。」"
+    },
+    "349": {
+      "\"You despicable little Assamite,\" Lettow says. \"I'm the reason why the Children of Haqim joined the Ivory Tower, and what do they send into my domain? Not a vizier or a philosopher or one of their great warrior-scholars—a shifty little Chinese nerd with the intellectual depth of a school shooter.\"": "「你这个卑鄙的阿萨迈小子。」莱托说，「哈基姆之裔能进象牙塔，是我出的力。他们派了什么人来我的领地？顾问、哲人，那些了不起的学者兼战士，一个都没有。倒来了个滑头的中国书呆子，脑子里那点东西，跟朝学校开枪的混账也没两样。」"
+    },
+    "625": {
+      "\"Listen to me, Prince Lettow,\" Julian says. \"Before the Beckoning drew elders to the Middle East and encouraged the Sabbat to chase after them, Sabbat": "「听我说，莱托亲王。」朱利安说，「大召唤把长老们引到中东、魔宴跟过去之前，魔宴的"
+    },
+    "627": {
+      "\"I was Sabbat and I don't remember anything about this.\"": "「我以前就在魔宴，可这事我一点印象都没有。」"
+    },
+    "628": {
+      "\"You weren't Sabbat,\" Prince Lettow says. \"You were just a shovelhead.\"": "「你没加入过魔宴。」莱托亲王说，「你只是个铲头。」"
+    },
+    "630": {
+      "\"What have I said about slurs, Lettow?\" Julian says.": "「莱托，我上回怎么跟你说的？别拿这种话叫人。」"
+    },
+    "634": {
+      "\"Now that we've cut ${name} down to size,\" Julian says, \"let's return to what the Sword of Caine was able to accomplish while they were letting monsters run around downtown El Paso with Molotov cocktails and live grenades. \"Sabbat": "「这下总算给${name}降了降身份，」朱利安说，「咱们接着讲该隐之剑。那会儿他们放任一群怪物带着燃烧瓶和真手榴弹在埃尔帕索市中心乱窜，可也做成了点事。魔宴的"
+    },
+    "636": {
+      "\"What the hell are the Sabbat? All I know is everyone said to be afraid of them, and now everyone says they're gone.\"": "「魔宴到底是什么来头？以前人人都叫我小心他们，现在又都说他们没了。」"
+    },
+    "637": {
+      "\"A degenerate sect of vampires,\" Prince Lettow says.": "「一个堕落的吸血鬼教派。」莱托亲王说。"
+    },
+    "639": {
+      "\"The Sword of Caine,\" Julian says.": "「该隐之剑。」朱利安说。"
+    },
+    "641": {
+      "\"They embraced their Beasts and rejected the primacy of the Masquerade,\" Lettow says, \"organized themselves into feral packs, aped the rituals of the Church. Diablerists.\"": "「他们接纳自己的心兽，不把避世戒律当回事。」莱托说，「他们成群结伙，野兽一般，学着教会做仪式。一群噬魂者。」"
+    },
+    "643": {
+      "The word hits you like a shaft of sunlight.": "这个词像一道阳光直刺过来。"
+    },
+    "645": {
+      "\"They had a sacred cause—to destroy the eldest vampires before they awoke and devoured their children,\" Julian says. \"The Camarilla saw only the ravening hordes—shock troops created to claim territory. The leaders of the sect were far worse: inhuman mystics and philosophers.": "「他们自有一桩神圣使命。在最古老的吸血鬼醒来吞掉子嗣之前，把那些老东西除掉。」朱利安说，「秘盟眼里只有成群发狂的炮灰，用来冲锋、抢地盘。可魔宴带头的那些才真可怕，全是些没人性的神秘学家和哲人。"
+    },
+    "647": {
+      "\"And before the Beckoning drew elders to the Middle East and encouraged the Sabbat to chase after them,\" he continues, \"Sabbat": "「而在大召唤把长老们引到中东、魔宴跟过去之前，」他接着说，「魔宴的"
+    },
+    "648": {
+      "I'm not getting involved. I just": "我不掺和，只管",
+      "keep out of the way and check the equipment": "走开几步，检查设备",
+      "signal ${ghoul} to keep ${ghoul_his_her} distance": "示意${ghoul}离远一点，别卷进去。${ghoul_his_her}的安全要紧"
+    },
+    "653": {
+      "\"I'm not yanking your chain, Lettow,\" Julian says.": "「我可没耍你，莱托。」朱利安说。"
+    },
+    "655": {
+      "\"That's smart.\"": "「这办法挺聪明。」"
+    },
+    "657": {
+      "\"Listen—before the Beckoning drew elders to the Middle East and encouraged the Sabbat to chase after them,\" Julian says, \"Sabbat": "「听好了。」朱利安说，「大召唤把长老们引到中东、魔宴跟过去之前，魔宴的"
+    },
+    "658": {
+      "sorcerers were experimenting with kinds of Blood Sorcery that even the Tremere couldn't imagine. They understood how to, well, how to connect two places.\"": "血术师就在试一些连睿魔尔都想不到的血术。他们知道怎么，呃，怎么把两个地方接到一起。」"
+    },
+    "660": {
+      "\"Go on,\" Lettow says, eyes narrowed.": "「说下去。」莱托眯起眼。"
+    },
+    "662": {
+      "\"They built something out in the desert, a copy of a place that has existed in the Middle East, forgotten, for millennia. A fragment of a ruined city. The places…the places are the same, do you understand?\"": "「他们在沙漠里造了一处遗迹，照着中东一座被人忘了几千年的古城，仿造了其中的一小片。那两个地方……它们是同一个地方，明白吗？」"
+    },
+    "664": {
+      "\"The stones out there,\" Lettow says, pointing out to the deep desert, \"and the stones of a city in the Middle East?\"": "「沙漠深处的石头，」莱托指向远处，「和中东那座城里的石头？」"
+    },
+    "666": {
+      "\"Exactly,\" Julian says. \"And with a few words, and a bit of Blood, you can move between them. Or move something between them. Like Reremouse. Why fight something that's half a god? Dump him on the Sabbat on the other side of the world. Let them deal with him.\"": "「对。念几句，再来点绯血，你就能在两头来回走。也能把什么东西送过去，比如雷尔莫斯。跟个半神硬拼干吗？把他扔给地球那头的魔宴，让他们自己收拾。」"
+    },
+    "668": {
+      "\"An interesting idea,\" Lettow says.": "「这主意倒有意思。」莱托说。"
+    },
+    "1729": {
+      "\"He's getting ready to move again,\" Lettow says, hopping onto the Rolls and swiveling the steel ballista around on its intricate pivots.": "「他又要动了。」莱托跃上劳斯莱斯，扳动精巧的枢轴，把钢制弩炮转了过来。"
+    },
+    "1731": {
+      "Julian revs the massive Merlin engine, and the recurved steel and titanium pulls taut. Lettow pulls a crank on the ballista, and Prometheus drops into place.": "朱利安轰响硕大的梅林引擎。弯曲的钢钛弩臂绷紧了。莱托扳动弩炮的摇柄，普罗米修斯落进卡槽。"
+    },
+    "1733": {
+      "\"$!{name},\" Lettow says, very quietly, \"he's moving. He feels the vibrations. What I want you to do is get in your ${car_type} and start the engine. And then get out of here, as fast as you can.\"": "「$!{name}，」莱托压低声音，「他在动。他感觉到震动了。听好，上你的${car_type}，发动引擎。然后马上走，能开多快就开多快。」"
+    },
+    "1736": {
+      "I head for the ${car_short}, treading as quietly as I can. I need to destroy this monster before he reaches civilization.": "我放轻脚步，朝${car_short}走去。得在这怪物跑到有人烟的地方之前干掉它。"
+    },
+    "1739": {
+      "I hurry to my ${car_type} and gun the engine to distract Reremouse. I can't wait to destroy this thing.": "我赶到${car_type}旁，发动车子，猛踩油门引开雷尔莫斯。等不及要干掉这东西了。"
+    },
+    "2207": {
+      "\"Pull yourself together and get in the car!\" you snap.": "「把你自己收拾齐整了，快上车！」你厉声说。"
+    },
+    "2209": {
+      "\"Is that a pun, ${name}?\" Julian says. \"Here and now, with half of my toes blown all over the desert?\"": "「故意说『收拾齐整』是吧，${name}？」朱利安说，「我一半的脚趾都炸飞到沙漠里了，你还有心思开这个玩笑？」"
+    },
+    "2211": {
+      "You push him toward the car. \"Hurry!\"": "你推着他往车那儿走。「快点！」"
+    },
+    "2213": {
+      "stumbles for the open porthole of the door and dives in.": "跌跌撞撞地扑向敞开的车门，一头扎了进去。"
     }
   },
   "11_the_road.txt": {
@@ -477,6 +941,386 @@
       "them": "他们",
       "him": "他",
       "deeper in the city.": "甩在了市区深处。"
+    },
+    "1649": {
+      "Finally Lettow returns his attention to you and says, \"Tell me, ${name}, why did you destroy Aila?\"": "莱托终于又看向你。「告诉我，${name}，你为什么要杀艾拉？」"
+    },
+    "1652": {
+      "\"Apparently, because Julian manipulated me into doing it.\" I'm still mad about that.": "「看来是朱利安把我骗去干的。」想起来我还是一肚子火。"
+    },
+    "1658": {
+      "\"I needed her vitae, it's true,\" Julian says. \"But you know the truth about Aila, don't you, Lettow? You know that she was dead when we found her.": "「我是需要她的绯血，没错。」朱利安说，「可艾拉到底怎么样，你心里清楚吧，莱托？我们找到她的时候，她已经死了。"
+    },
+    "1659": {
+      "\"I was young and stupid and wanted power.\" It still haunts me.": "「当时我又年轻又蠢，一心只想变强。」这件事到现在都缠着我。"
+    },
+    "1665": {
+      "Julian starts to say something, stops, then finally speaks. \"You know she was dead, though, right?\" he says. \"When we found her.": "朱利安欲言又止，好半天才开口。「你知道她已经死了，对吧？我们找到她的时候就已经死了。"
+    },
+    "1666": {
+      "\"Because I could.\" Aila was a corpse in the dirt. I dare Lettow to say otherwise.": "「因为我办得到。」艾拉不过是泥地里一具尸体。莱托有本事就说我错了。"
+    },
+    "1671": {
+      "Prince Lettow snarls, but Julian snaps, \"You're acting out of rage because you don't want to admit the truth, Lettow.\"": "莱托亲王低吼起来。朱利安抢白道：「你这么生气，是因为你不想承认，莱托。」"
+    },
+    "1673": {
+      "\"The truth,\" Lettow says. His voice is flat.": "「承认什么。」莱托的声音毫无起伏。"
+    },
+    "1675": {
+      "Perhaps realizing that if Lettow loses control, that's it for both of you, Julian raises his hands, then says, \"You know that she was dead when we found her.": "莱托一旦失控，你们两个都得完。朱利安似乎这才意识到，举起双手说：「你知道我们找到她时，她已经死了。"
+    },
+    "1676": {
+      "I'm not sticking my neck out for the truth. \"I don't know what you're talking about.\"": "我才不为了说实话搭上自己的命。「我不知道你在说什么。」"
+    },
+    "1680": {
+      "Prince Lettow snarls. \"Don't play this game, ${name},\" he says. \"Not now.\"": "莱托亲王喉咙里滚出一声低吼。「少跟我来这套，${name}。现在别来。」"
+    },
+    "1682": {
+      "\"Yeah, it's pointless,\" Julian says. \"Lettow knows the truth. But I think he knows the whole truth. Don't you, Lettow?\"": "「是，装傻没用。」朱利安说，「莱托知道实情。我看是从头到尾都知道。对吧，莱托？」"
+    },
+    "1686": {
+      "\"You know she was dead,\" Julian says, \"when we found her.": "「她已经死了，你心里清楚。」朱利安说，「我们找到她的时候就已经死了。"
+    },
+    "1687": {
+      "Not slumbering or in torpor or 'destroyed' or anything like that, not any Cainite condition. Aila was dead. Finished. Her will to live extinguished. You don't want to believe that because you loved her, and she loved you, and shouldn't that be enough? But it wasn't. Aila had seen too much, and she was waiting to die. She didn't stop us. She could have. But she didn't. She let us kill her.\"": "没在休眠，没陷进沉睡，也没有所谓的『被毁灭』，哪一种血族的状态都不是。艾拉已经死了。心死了，活下去的念头早就灭了。你不愿相信，因为你爱她，她也爱你。这样还不够吗？可就是不够。她见过的事太多了，已经在等死。她拦得住我们，可她没拦。她任由我们杀了她。」"
+    },
+    "1690": {
+      "By every law the Camarilla holds sacred, Lettow should just rip you both apart right now.": "按秘盟奉为神圣的每一条律法，莱托都该当场把你们俩撕碎。",
+      "But instead": "可"
+    },
+    "1692": {
+      "By the Traditions and the customs of the Ivory Tower, Lettow should just rip you both apart by now.": "按象牙塔的戒律和惯例，莱托早该把你们俩撕碎了。",
+      "Instead": "可"
+    },
+    "1694": {
+      "By the self-serving Traditions of the Ivory Tower, Lettow should just rip you both apart by now.": "按象牙塔那套只顾自己的戒律，莱托早该把你们俩撕碎了。",
+      "Instead": "可"
+    },
+    "1695": {
+      "he just sighs and shakes his head, because Julian is speaking the truth. When you found Aila, she was finished. Vampires have immortal life, but not, it seems, immortal will. Sometimes the fire inside just dies, and nothing can rekindle it.": "他只叹了口气，摇摇头。朱利安说的是实话。你们找到艾拉时，她已经油尽灯枯。吸血鬼的命没有尽头，活下去的心气却有。有时候，心里那团火灭了，就再也点不着。"
+    },
+    "1697": {
+      "\"Julian,\" the Prince of Tucson finally says,": "「朱利安，」图森亲王终于开了口，"
+    },
+    "1699": {
+      "\"tell me about the vitae you infected ${name} with.\"": "「说说你让${name}染上的绯血。」"
+    },
+    "1701": {
+      "Julian shifts unhappily.": "朱利安不自在地动了动。"
+    },
+    "1703": {
+      "\"tell me—you needed Aila and ${name}. But what about the formula you've been working on?\"": "「告诉我，你需要艾拉，也需要${name}。那你一直在研究的配方呢？」"
+    },
+    "1705": {
+      "Julian shifts unhappily. \"Ah, yes, the one I just accidentally infected ${name} with.\"": "朱利安不自在地动了动。「啊，对。就是我刚才不小心让${name}染上的那个。」"
+    },
+    "1731": {
+      "\"I'm always trying to take my time and act responsibly, whatever people may think, and the world keeps throwing me—what kind of pitch is it, that moves around? A fastball?\"": "「别人爱怎么想随他们，我一直想慢慢来，做事稳妥点。可这世界老给我投……那种会拐弯的球叫什么来着？快球？」"
+    },
+    "1733": {
+      "\"You're irresponsible and sloppy, Julian,\" Lettow says. He shakes his head. \"There": "「你这人做事草率，也不负责任，朱利安。」莱托摇头。「眼下"
+    },
+    "1739": {
+      "\"It's not like that!\" Julian says. \"We're going to learn about what I've developed together, because no one fully understands what's coming. I'm not foolish enough to think I can predict the future. I'm just trying to shape it.\"": "「不是你说的那样！」朱利安说，「咱们一起弄明白我做出来的东西。往后会出什么事，谁都说不准。我还没蠢到自以为能预言未来。我只想推它一把。」"
+    },
+    "1741": {
+      "\"There": "「眼下"
+    },
+    "1743": {
+      "\"Yes, Julian, tell Lettow about how you shot up the Viper and then poisoned me.\"": "「对，朱利安。告诉莱托，你是怎么在蝰蛇开枪，又是怎么给我下毒的。」"
+    },
+    "1747": {
+      "\"It was an accident!\" Julian says. \"Well, not the gunfight, but I didn't start that. And we were supposed to develop your understanding of the 2100 Formula together. But I knew going in that nothing was going to be predictable. I've done the best I can with the future that's coming our way, ${name}.\"": "「那是意外！枪战不算，可也不是我挑起来的。2100 配方，本来是咱们一起弄懂它的机会。从一开始我就知道，谁也算不到会出什么事。${name}，眼下这局面，我已经尽力了。」"
+    },
+    "1749": {
+      "\"That's a surprisingly sophisticated view of the situation,\" Lettow says. \"But there": "「你倒看得比我想的要透彻。」莱托说，「不过，眼下"
+    },
+    "1751": {
+      "\"I mean…you were hiding right in the Viper, Julian.\"": "「可你当时就躲在蝰蛇啊，朱利安。」"
+    },
+    "1755": {
+      "\"And not shooting anyone,\" Julian says, \"which is more than I can say for Lettow's gang of assassins.\"": "「我也没开枪打人。」朱利安说，「你手底下那帮刺客呢，莱托？」"
+    },
+    "1757": {
+      "\"What happened was unfortunate,\" Lettow says. \"I'm looking forward to preventing anything similar from happening in the future. There": "「出了这样的事，谁都不愿意。」莱托说，「我希望以后能防住。眼下"
+    },
+    "1758": {
+      "is only one real question—what will ${name} do?\" He turns to face you.": "只剩一个问题。${name}，你打算怎么做？」他转身面向你。"
+    },
+    "1760": {
+      "Julian's eyes narrow. \"That sounds more like a threat than a question, Prince,\"": "朱利安眯起眼睛。「亲王，您这是在问话，还是在威胁人？」",
+      "your sire": "你的尊长",
+      "the Assamite": "那位阿萨迈",
+      "says.": "问道。"
+    },
+    "1762": {
+      "\"You overestimate my opinion of you,\" Lettow says.": "「你把自己在我心里的分量想得太重了。」莱托说。"
+    },
+    "1766": {
+      "\"I've seen attacks on the Masquerade come and go, Julian,\" Lettow says. \"I saw the Sabbat at the height of their power, remember. Running riot through whole cities. Embracing people in the streets, dumping them in shallow graves, and letting them run free and starving through New York and LA. Yet the Masquerade is still intact. You'll fail, too.\"": "「朱利安，我见惯了有人打避世戒律的主意，最后不了了之。魔宴最得势的那些年，我是亲眼见过的。他们在一座座城里横行，在街上随便初拥一个人，就扔进浅坟，再由着刚爬出来、饿疯了的新血族在纽约和洛杉矶四处乱跑。避世戒律还在。你也一样会失败。」"
+    },
+    "1768": {
+      "\"I'm a little offended,\" Julian says. \"Shouldn't you at least try to kill me, out of principle?\"": "「这话有点伤人啊。」朱利安说，「好歹讲点原则，试着杀我一下？」"
+    },
+    "1801": {
+      "You return to your original question: \"But what can it do for me, really?\"": "你把话题拉回最初的问题。「所以，它到底能给我什么？」"
+    },
+    "1803": {
+      "\"It will let you, hmm, [i]stretch[/i],\" Julian says. Seeing how that doesn't answer the question, he continues,": "「它能让你，唔，把本事[i]延伸[/i]出去。」朱利安见你没听明白，便接着说，"
+    },
+    "1805": {
+      "\"Your mental powers are considerable. More powerful Cainites can spread their mind control across dozens of people. I'm offering you the ability to spread your powers across not just space, but time. Down years and even decades, like a ripple in a pond, as we work to shape a world where the Masquerade isn't needed.\"": "「你的心智能力已经不弱。更强的该隐子嗣能同时操纵几十个人的心智。我要给你的是把这能力伸向更远处的办法。地方也好，时间也好，都拦不住。就像池塘里的涟漪，一直传到几年、几十年以后。到那时，咱们会造出一个用不着避世戒律的世界。」"
+    },
+    "1807": {
+      "\"Your senses are supernaturally acute. More powerful Cainites can see for miles, detect the auras of living things…see through the eyes of birds.\" A quick glance at Lettow. \"But I'm offering you the ability to spread out your awareness, not just in space, but time. Across years, or decades, as we work to shape a world where the Masquerade isn't needed.\"": "「你的感官远比凡人敏锐。更强的该隐子嗣能看清几英里外，能看见活物的灵光……还能借鸟的眼睛看东西。」他飞快地瞥了莱托一眼。「我要让你的感知延伸出去。地方更远，时间也更远，几年，几十年。好让我们一起造出一个用不着避世戒律的世界。」"
+    },
+    "1809": {
+      "\"You can veil yourself in shadows, just like me. More powerful Cainites can conceal whole castles or nightclub rooftops. But I'm offering you the ability to veil what you want, to conceal whatever you want, not just stretched across space, but across time. Across years or even decades, as we work to hide our presence so subtly that when the Masquerade falls away, we were always there, all along.\"": "「你和我一样，能借暗影遮住自己。更厉害的该隐子嗣能把整座城堡、整片夜店屋顶藏起来。我能让你把任何想藏的东西藏住。空间也好，时间也好，能瞒过几年、几十年。咱们可以把自己藏得那么自然，等避世戒律垮掉，世人才恍然大悟，原来我们一直都在。」"
+    },
+    "1811": {
+      "\"You have ${wolf} and Lettow has Riga. In his prime, Reremouse commanded armies of beasts. But I'm offering you the ability to shape something larger and more subtle. Ecosystems, environments. The natural world in which mortals live. And you will be able to shape these things across not just space, but time, not just in the wild, but in the very food mortals consume—food that we consume in turn. I can give you the power to shape the future of this living earth, if people don't destroy it first.\"": "「你有${wolf}，莱托有里加。雷尔莫斯鼎盛时，能号令大群野兽。我要给你的能力更大，也更细微。生态、环境，凡人活在其中的整个自然世界，你都能塑造。从一个地方到另一个地方，从现在到多年以后。从野地到凡人吃进肚子的东西，再到我们吸进肚子的血。只要凡人没先把这颗星球毁掉，我就能让你左右它的未来。」"
+    },
+    "1813": {
+      "\"You can reach into the world of the dead, into the Nothingness that underpins this world. But so far it's just a few tricks. I'm offering you a permanent, stable, two-way door between this world and the other one. More than that, I'm offering you the wisdom of the dead. I can teach you to use your Blood to speak to them, to learn from them. All of them. And to use what they know to transform the living world.\"": "「你能探进死者的世界，伸手够到底下支撑着现世的虚无。现在也就耍几手小把戏。我能在此世和彼世之间给你开一道门。稳当，长久，两头都能走。不光如此，我还能让你得到死者的智慧。我教你用绯血跟他们说话，跟他们学。跟每一个死者学。再把他们知道的东西拿来改变活人的世界。」"
+    },
+    "1868": {
+      "\"I'm a man of my word, Lettow,\" Julian says. \"Just like you. And I'm not any braver than you either. This isn't worth dying for. But when the world changes in ways you don't understand, one of you had better call me.\"": "「莱托，我跟你一样，说话算数。」朱利安说，「我也不比你勇敢，犯不着为这事送命。不过等世界变成了你看不懂的样子，你们俩最好有一个记得给我打电话。」"
+    },
+    "1870": {
+      "He extracts a syringe from the case. \"$!{name}, roll up your sleeve. I'm going to need to cycle your vitae out, separate the colloidal suspension, and then return everything to the correct vessel.\" He clicks a glass vial. \"This one for my Formula, and you for you. Try not to go mad with Hunger in the thirty seconds the separation process takes.\"": "他从盒里取出一支注射器。「$!{name}，袖子卷起来。我得把你的绯血抽出来做个循环，分离胶体悬浮液，再把该回哪儿的送回哪儿。」他弹了弹一只玻璃小瓶。「配方归这瓶，你的血还归你。要分离三十秒，尽量别饿疯了。」"
+    },
+    "9358": {
+      "\"Hellfire missile fired by a Predator drone,\" Lettow says. \"About a block away, where the Inquisition thought we were. They'll be swarming the building now. I see a mix of FBI, infiltrated 111th Military Intelligence Brigade, and local hunters.\"": "「捕食者无人机发射的地狱火导弹。」莱托说，「隔了差不多一个街区。审判庭以为我们在那儿，现在应该正把那栋楼围起来。我看见了联邦调查局的人、被渗透的第 111 军事情报旅的人，还有本地猎人。」"
+    },
+    "5374": {
+      "\"Without the data we need,\" Julian confesses as the other Cainites file out, \"I'm not sure we can do it. It'll take decades just to get started, and in that time a breach might occur that even the Ivory Tower can't cover up. But it's still possible.\"": "「没有那批数据，我也说不准能不能做成。」其他该隐子嗣陆续离开时，朱利安坦白道，「光起步就得花几十年。那之前，万一出了连象牙塔都压不下去的乱子呢？不过，也还有机会。」",
+      "He leans his head against you, plainly exhausted. \"We can do it together.\"": "他把头靠过来，显然累坏了。「咱俩一起，能做成的。」"
+    },
+    "5376": {
+      "\"It's not going to be that easy,\" Julian tells you as the other Cainites file out, lost in quiet discussion. \"Twenty years of preparation, thirty years to transform public perception, and then the real work begins. But I can teach you what to do.\"": "「这事可没那么容易。」其他该隐子嗣低声讨论着，陆续离开。朱利安对你说，「二十年准备，三十年改变大众的看法，之后才是真正动手。不过，我可以教你怎么做。」",
+      "He slips his hand into yours. \"Then we can change the world together, just like we wanted.\"": "他轻轻握住你的手。「到时候咱俩一起改变世界，就像我们一直想的那样。」"
+    },
+    "5378": {
+      "\"So where do we start?\" I'm eager to get master the new techniques of my Blood.": "「那从哪儿开始？」我已经等不及要学会怎么用绯血施展这些新本领。"
+    },
+    "8688": {
+      "\"In the long run, the Masquerade is doomed,\" Julian says, speaking quickly and smoothly as if he's recited these words many times in his head. He looks to Lettow as if expecting an immediate rebuttal, but the Eagle Prince is silent.": "「长远看，避世戒律撑不下去。」朱利安说得又快又顺，像是早在心里念过无数遍。他看向莱托，似乎等着对方立刻反驳。鹰亲王却一言不发。"
+    },
+    "8690": {
+      "\"The spread of surveillance technologies leaves Cainites with two real options. First, destroy the surveillance panopticon that increasingly surrounds us. This is tantamount to destroying centuries of technological and intellectual progress. I'm not saying it's impossible, but those who advocate it need to understand the scope of the apocalypse they're calling for. It would be a Year Zero event. It would put humanity back to 1493.\"": "「监控越来越普及，我们这些该隐子嗣其实就两条路可走。第一条，把这张越收越紧、什么都看得见的监控网毁掉。那就等于毁掉几百年的技术和思想成果。不是办不到，可想这么干的人得先明白，他们盼的是一场多大的浩劫。文明得从头算起，把人类打回 1493 年。」"
+    },
+    "8692": {
+      "The date that the Camarilla as it is known tonight was founded.": "如今这个秘盟，正是在那一年成立的。"
+    },
+    "8694": {
+      "\"Maybe that's what we need to survive.\"": "「说不定只有这样，我们才能活下来。」"
+    },
+    "8696": {
+      "\"The masters of the Camarilla have considered that solution again and again,\" Lettow says.": "「秘盟上头的人把这办法想了又想。」莱托说。"
+    },
+    "8698": {
+      "\"And rejected it,\" Julian says. \"But there's another way.": "「想完还是没干。」朱利安接过话，「可还有一条路。"
+    },
+    "8699": {
+      "\"There are limits to the crimes even Kindred are willing to commit.\"": "「就算是血族，也不是恶事都肯做。」"
+    },
+    "8701": {
+      "\"You would be surprised,\" Lettow says.": "「这你恐怕要吃一惊了。」莱托说。"
+    },
+    "8703": {
+      "\"But if the masters of the Camarilla wanted to put that plan into action,\" Julian says. \"They would have started already. Even they balk at returning to the Dark Ages.": "「但秘盟上头的人要真想动手，早就动手了。」朱利安说，「连他们也不愿回到黑暗时代。"
+    },
+    "8704": {
+      "\"It could be a return to our nights of glory and domination.\" If it were possible, of course.": "「或许能让我们重回掌权的光辉岁月。」当然，也得真能办到才行。"
+    },
+    "8706": {
+      "\"And to ignorance and darkness that makes the Camarilla blackout look like a Golden Age,\" Lettow says.": "「也得重回愚昧与黑暗。到那时候，连秘盟封锁消息的这些年都算是黄金时代了。」莱托说。"
+    },
+    "8708": {
+      "\"Correct,\" Julian says. \"But there's another way.": "「说得对。」朱利安说，「可还有一条路。"
+    },
+    "8709": {
+      "The alternative is to reveal the existence of Cainites in a way that is staged, controlled, and maximized to take advantage of both the disintermediating power of the internet and our own personal power to control minds and shape opinion.": "就是让该隐子嗣的存在曝光。什么时候曝光、怎么曝光，都由我们一手安排。互联网能绕开传统的把关人，我们也有操纵心智、左右舆论的本事。这两样都得用到极致。」"
+    },
+    "8711": {
+      "\"I call this alternative the 2100 Program, named after the rough date that I expect the program to finish. The Camarilla itself already completed the first phase in the twentieth century, by taking a vibrant and intellectually curious European civilization and turning it into a bunch of sullen, war-scarred navel-gazers. Thank you, Lettow.\"": "「我管它叫 2100 计划，大致是我预计收工的年份。第一阶段嘛，秘盟上个世纪就替我做完了。原本的欧洲多有活力、多爱追根究底啊，硬是被秘盟弄成一群让战争打蔫了、只知道盯着自己肚脐眼的人。谢啦，莱托。」"
+    },
+    "8713": {
+      "\"I think you overestimate the influence of the Kindred on mortal affairs.\" We're mostly cowards and parasites.": "「我看你把血族在凡人世界的影响力想得太大了。」我们大多不过是怯懦的寄生虫。"
+    },
+    "8715": {
+      "\"I agree with ${name},\" Lettow says. \"Many in the Ivory Tower claim to have shaped civilization, but few have.\"": "「我同意${name}。」莱托说，「象牙塔里自称塑造了文明的人很多，真正做到的没几个。」"
+    },
+    "8717": {
+      "Julian immediately counters, \"I will!": "「那我就做给你看！」朱利安立刻顶了回去。「"
+    },
+    "8718": {
+      "\"Have other Kindred considered a project of that scope?\" I'm impressed by the range of Julian's plan.": "「别的血族也想过做这么大的事吗？」朱利安这计划的规模让我有点吃惊。"
+    },
+    "8720": {
+      "\"The philosophers of the Sabbat loved their centuries-long plans,\" Lettow says. \"And now they are gone.\"": "「魔宴那些哲人最喜欢筹划几百年后的事。」莱托说，「现在他们都不在了。」"
+    },
+    "8722": {
+      "\"They cared only for their own kind,\" Julian says. \"I'm doing this for humanity, too.": "「他们只顾自己人。」朱利安说，「我这么做，也有凡人的份。"
+    },
+    "8723": {
+      "\"And the second phase?\" Get on with it, Julian, and tell me how I can profit from this scheme even if it can never work.": "「那第二阶段呢？」继续说啊，朱利安。就算这盘棋下不成，我也想知道自己能捞到什么。"
+    },
+    "8725": {
+      "\"Thank you for asking,\" Julian says. \"I'll be brief.": "「问得好。」朱利安说，「我就简短说几句。"
+    },
+    "8726": {
+      "\"I feel like I should be strapped under some kind of death ray while you explain all this.\" And maybe I am. I need to get out of this mess before Julian destroys me.": "「听你说这些，我总觉得自己该被绑在一道死亡射线底下才对。」搞不好还真就差不多。我得赶在朱利安毁了我之前脱身。"
+    },
+    "8728": {
+      "\"One must admire Julian's enthusiasm, if nothing else,\" Lettow says.": "「朱利安的热情总归值得佩服。」莱托说。"
+    },
+    "8730": {
+      "\"But there's more!\" Julian says. \"Please pay attention.": "「我还没说完！」朱利安说，「认真听。"
+    },
+    "8731": {
+      "The second phase requires a kind of program for predicting the behavior of people and organizations over the next century, while simultaneously guiding them.\"": "第二阶段得有一套程序。未来一百年里，凡人和他们的组织会怎么做，咱们得一边预测，一边引导。」"
+    },
+    "8733": {
+      "\"That sounds like two things,\" Lettow says.": "「听上去是两件事。」莱托说。"
+    },
+    "8735": {
+      "\"Not anymore. An example—when Lettow Kaminsky, private citizen, says, 'Such and such a business is in trouble,' no one cares. But what if you say that as Professor Kaminsky of the Santa Fe Institute? Or Governor Kaminsky? Then the world responds. Say 'There's no future in US manufacturing' as President Kaminsky, and that could be the end—\"": "「现在能当一件事做。举个例子。普通公民莱托·卡明斯基说『某家公司有麻烦了』，没人当回事。换成圣达菲研究所的卡明斯基教授呢？卡明斯基州长呢？旁人就有反应了。要是卡明斯基总统说『美国制造业没有未来』，搞不好它就真的完了——」"
+    },
+    "8737": {
+      "\"I am familiar with post-structural critiques of power and truth,\" Lettow says. \"Say something interesting, please.\"": "「后结构主义怎么批判权力和真理，我略知一二。」莱托说，「劳烦说点有意思的。」"
+    },
+    "8770": {
+      "\"Our face!\" Julian says. Then, realizing that's not what you want to hear, he says, \"the": "「当然是一张脸，咱们的脸！」朱利安说。他看出你不爱听，又改了口。「"
+    },
+    "8772": {
+      "\"But what other choice do we have, Lettow? Julian is right…we can't go back to the fifteenth century, and we can't maintain the Masquerade forever.\"": "「可我们还有别的路吗，莱托？朱利安说得对……十五世纪回不去了，避世戒律也不能一直撑下去。」"
+    },
+    "8775": {
+      "\"$!{name} understands,\" Julian says. \"This is our only way forward. $!{name} can shape humanity's understanding of Cainites for decades to come.\"": "「$!{name}明白我的意思。」朱利安说，「这就是咱们的出路。往后几十年，凡人怎么看该隐子嗣，$!{name}说得上话。」"
+    },
+    "8778": {
+      "\"The": "「"
+    },
+    "8780": {
+      "Camarilla was motivated by short-term ambition and reacting to an existing threat. We're building something new that stretches across decades. And we're not doing it alone. I'm looking for help, because we need it now. But once we have it, ${name}, you can shape humanity for decades to come.\"": "秘盟当年既有眼前的野心，也有迫在眉睫的威胁。我们要做的是一件新的事，要做上几十年。光靠我们也不成，我正在找帮手，现在就用得上。等找到了，${name}，往后几十年人类往哪儿走，你都有份决定。」"
+    },
+    "8782": {
+      "\"How exactly?\" Prince Lettow asks.": "「具体怎么做？」莱托亲王问。"
+    },
+    "8785": {
+      "\"$!{name}'s vampire mind control, man, what do you think?\" Julian says. \"I'm not inventing something fundamentally new here, Lettow. I'm just using it intelligently.\"": "「当然是靠$!{name}那套吸血鬼的控心术，伙计，你说呢？」朱利安说，「莱托，我没在发明什么新东西，只是换个更聪明的用法。」"
+    },
+    "8787": {
+      "\"$!{name} sees more deeply than you know,\" Julian says. \"$!{his_her} powers of supernatural perception can be developed to anticipate people's needs and fears, so we can shape them over this century.\"": "「$!{name}看得比你以为的深。」朱利安说，「$!{his_her}的超常感知还能再练。先弄清凡人想要什么、怕什么。往后这一百年，他们的欲望和恐惧，我们都能改变。」"
+    },
+    "8789": {
+      "\"Do you think ${name}'s invisibility tricks are just for hiding from hunters?\" Julian says. \"They can be developed, just like Jasper Knowles developed your rooftop Elysium, to shape what humanity can see over this century.\"": "「你以为${name}那几手隐身，就只能用来躲猎人？」朱利安说，「贾斯珀·诺尔斯能把你的屋顶做成极乐宫，那几手本事也能接着往下练。到时候，这一百年间人类能看见什么，我们也说了算。」"
+    },
+    "8791": {
+      "\"There's more to ${name}'s mastery of the animals than ${his_her} pet lobo,\" Julian says. \"The Beast exists in all of us, even regular mortals. It can be shaped, ridden, controlled. And that's what I want ${name} to do over this century.\"": "「${name}会的可不只是管好${his_her}那头狼。」朱利安说，「谁心里都有头兽，凡人也一样。能塑造它、骑在它背上、叫它听话。这一百年，我就要${name}做这个。」"
+    },
+    "8793": {
+      "\"Do you think the powers ${name} has unlocked are the extent of ${his_her} abilities?\" Julian says. \"Together we're going to uncover secrets of thought and fate, and use that knowledge to shape what humanity sees, understands, and does over this century.\"": "「你以为${name}现在会的，就是${his_her}的全部本事？」朱利安说，「咱们一起去弄明白思想和命运背后的门道，再用这些东西决定这一百年里，凡人能看见什么、懂得什么、做些什么。」"
+    },
+    "8799": {
+      "that the SI plans to end Kindred presence in Tucson soon, how determined are you to seek blood? Are you desperate enough to draw their attention, or are you willing to let a hunt slip through your fingers to avoid drawing notice?": "第二审判庭很快就要把图森的血族赶尽杀绝。为了弄到血，你打算冒多大风险？是饿到宁可引来他们的注意，还是愿意放过眼前的猎物、继续躲着？"
+    },
+    "6106": {
+      "says as you count the $${julian_offer} you negotiated for.": "说道。你一边听，一边清点谈妥的$${julian_offer}。"
+    },
+    "7670": {
+      "and again you hurry into the shadows woven through the Viper.": "，你再一次匆匆钻进蝰蛇里交织的暗影。"
+    },
+    "9671": {
+      "You concentrate on your words and enunciate as clearly as you can.": "你凝神组织措辞，尽量把每个字说清楚。"
+    },
+    "3619": {
+      "\"We're the masters of this city,\" one of D'Espine's beautiful ghouls says through bloody teeth. \"Even if you kill me, we'll always be here. Feeding and taking and ruling from the shadows. We are immortal! We—\"": "「我们才是这座城的主人。」德斯潘手下一个长相俊美的血仆齿间带血，挤出这句话。「就算你杀了我，我们也永远在这儿。在暗处喝血、掠夺、发号施令。我们是永生的！我们——」"
+    },
+    "3622": {
+      "Elena has heard enough. She tosses him off the": "埃琳娜听够了。她把他扔下",
+      "roof": "屋顶",
+      "roof, then heads for her Datsun": "屋顶，转身朝自己的达特桑走去"
+    },
+    "3624": {
+      "Raúl has heard enough. He tosses the ghoul off the": "劳尔听够了。他把那个血仆扔下",
+      "roof": "屋顶",
+      "roof, then heads for his Impala": "屋顶，转身朝自己的英帕拉走去"
+    },
+    "3626": {
+      "The other hunters have heard enough. They toss him off the roof and head to their van.": "其他猎人也听够了。他们把人扔下屋顶，朝自己的厢式车走去。"
+    },
+    "592": {
+      "After you strip Covenant of anything that looks valuable, you have only one question left: do you take the Datsun?": "你把契约当铺里看着值钱的东西搜刮一空，只剩一个问题。那辆达特桑要不要开走？"
+    },
+    "596": {
+      "I check out the Datsun.": "我看看那辆达特桑。"
+    },
+    "884": {
+      "I check out the Fiat.": "我看看那辆菲亚特。"
+    },
+    "1529": {
+      "First, I": "我",
+      "might not have another quiet moment for a while.": "一会儿说不定就顾不上了，趁现在先",
+      "mend my wounds.": "治好自己的伤。"
+    },
+    "5388": {
+      "\"Not for a": "「还得等",
+      "long,": "很久，",
+      "long time,\" Julian": "很久。」朱利安",
+      "says, leaning his forehead against yours": "说，额头轻轻抵住你的额头",
+      ". \"But you're right, I can't wait. We've lived in ignorance, all of us, for five hundred years. We can't do it anymore. We need to start learning again. And to do that…\"": "。「不过你说中了，我等不及了。五百年了，大家都在蒙着眼睛过日子。这样下去可不行。我们得重新开始学点东西。要做到这一步……"
+    },
+    "5390": {
+      "He slides his fingers through yours. When he lets go, you're holding": "他把手指扣进你的指间。松开时，你发觉手里多了",
+      "He tosses you": "他抛给你",
+      "the keys to your": "一把车钥匙，你的新车是辆"
+    },
+    "5392": {
+      "new 2020 Mercedes-Benz EQ.": "2020 款奔驰 EQ。"
+    },
+    "7117": {
+      "Then two soldiers unload their magazines": "紧接着，又有两名士兵打空了各自的弹匣。"
+    },
+    "5457": {
+      "Monitored by four retainers, you clean yourself up and": "四名随从寸步不离。你清理了身上的污痕，",
+      "nearly drain a blood doll": "又差点把一个血偶的血吸干",
+      "drink some bagged blood": "又喝了些袋装血",
+      ". Once you're dressed, you enter a room where your experimenters are listening to Julian.": "。穿好衣服后，你走进一间房。对你做实验的人正聚在那里听朱利安说话。",
+      "He gives you a nod, half hopeful, half pained, when he sees you.": "他看到你，点点头。神情里既有期待，也有些痛苦。",
+      "The experimenters are enraptured as they watch horrors unfold across the screen and listen to": "屏幕上可怖的画面一幕幕闪过。做实验的人看得入神，耳边听着",
+      "'s voice.": "的声音。"
+    },
+    "948": {
+      "You wave ${ghoul} over so you don't have to repeat everything into the receiver five times. $!{ghoul_he_she} parks nearby and takes the receiver.": "你挥手叫${ghoul}过来，省得对着听筒把每句话讲上五遍。$!{ghoul_he_she}把车停在附近，接过了听筒。"
+    },
+    "1248": {
+      "\"Get me Lettow Kaminsky,\" Agent Donati says. \"He's the one we want. I will guarantee your safety in Arizona for forty-eight hours after his death or apprehension. Is that fair?\"": "「把莱托·卡明斯基交给我。」多纳蒂探员说，「我们要的是他。只要他死了或被抓到，我保证接下来四十八小时内，你在亚利桑那州是安全的。这个条件公平吗？」"
+    },
+    "8256": {
+      "Scratch two SI agents. Donati is still out there, though.": "两个第二审判庭特工算是解决了。可多纳蒂还在外头。"
+    },
+    "1267": {
+      "\"Of course,\" Agent Donati says. \"While Lettow Kaminsky is not on a formal list of the FBI's most wanted, there is a $30,000 offering for information leading to his capture that we maintain through informal channels.\"": "「当然。」多纳蒂探员说，「莱托·卡明斯基虽然没上联邦调查局的正式通缉名单，我们私下仍开了三万美元悬赏，给能帮我们抓到他的人。」"
+    },
+    "1269": {
+      "She sounds good for it, but you can't be sure.": "听上去她出得起这笔钱，但你心里没底。"
+    },
+    "4516": {
+      "He seems to want to say something about what just happened, but even the presence of a single ghoul means that Lettow is the Eagle Prince of Tucson. His expression is cool and unreadable.": "他似乎想说说方才的事。可只要还有一个血仆在场，莱托就得是图森的鹰亲王。他面色冷淡，看不出在想什么。"
+    },
+    "3499": {
+      "You've seen enough of Tucson for ten lifetimes.": "图森你已经看够了，十辈子也不想再回来。"
+    },
+    "5792": {
+      "Dove's thoughtful expression grows calculating and serious.": "多芙还在思量，神情渐渐严肃起来，心里似乎已经有了盘算。"
+    },
+    "7405": {
+      "The little Fiat": "那辆小菲亚特"
+    },
+    "7406": {
+      "accelerates hard and then turns, racing laterally in front of the guards outside the VIP exit.": "猛然加速，随即一拐，从贵宾出口外那排警卫面前横掠过去。"
     }
   },
   "3_eagle_prince.txt": {
@@ -600,6 +1444,53 @@
       "floor (no relation to you or D'Espine—some Old World bloodline)": "出来、满脸陶醉、浑身都是别人汗水的妥芮朵。那是旧大陆的一支血脉，跟你和德斯潘都没关系",
       "floor": "出来、满脸陶醉、浑身都是别人汗水的妥芮朵",
       ", Prince Lettow's Malkavian \"oracle,\" and a few scummy-looking Ventrue in $3,000 suits, because this is the Camarilla and they come with the furniture. Lettow has a small army of blood slaves, but you learn from whispered gossip that none has proven worthy of the Embrace.": "。莱托亲王那位末卡维「先知」也在，还有几个穿着三千美元西装、看着鬼鬼祟祟的梵卓。有秘盟的地方就有他们，跟摆好的家具一样少不了。替莱托办事的血奴多得像一支小军队，可你听人私下议论，没一个够格受初拥。"
+    },
+    "2485": {
+      "\"I'm going to try,\" Julian says, looking around as if the two of you didn't crash in way worse places than this. He": "「我尽量吧。」朱利安环顾四周，仿佛你俩从来没在比这更破的地方凑合过。他",
+      "scratches your lobo behind the ears": "伸手挠了挠你那头狼的耳根"
+    },
+    "2488": {
+      "\"Because you and I are both gentle souls, aren't we?\" He": "「因为咱俩都心软嘛，对不对？」他",
+      "watches your lobo carefully, more fearful of ${wolf_him_her} than of you": "盯着你那头狼，看起来怕${wolf_him_her}胜过怕你",
+      ". \"Also, we're old friends. And finally…\"": "。「再说，咱俩是老朋友了。最后嘛……」"
+    },
+    "2491": {
+      "I'm not going to admit it, but it's genuinely good to see Julian again. \"Consider yourself invited. Now why are you here?\"": "我嘴上不认，见到朱利安倒真挺高兴。「那就算我请你来的。说吧，找我干吗？」"
+    },
+    "2494": {
+      "I play it cool, but I smell an opportunity here. Julian was always brilliant. \"Fine. Enter freely and of your own free will. Now what do you want?\"": "我装得不动声色，心里却盘算起来。朱利安那脑子一向好使。「好吧，随你自己的意，进来吧。你到底想要什么？」"
+    },
+    "2610": {
+      "\"Then I'll help you survive,\" Julian says. \"That's why I'm here.": "「那我就帮你活下去。」朱利安说，「我就是为这个来的。"
+    },
+    "2614": {
+      "\"That's just my point, ${name}—you won't have to eke out an existence. And you won't rule from some Hammer Horror Dracula castle like most Cainites want when they abandon the Camarilla and its Traditions. You'll get to live a life. Cainites and mortals both. We can have something better than this.": "「我说的就是这个，${name}。你不用再凑合着过。也用不着像大多数离开秘盟、丢开戒律的该隐子嗣那样，找座老恐怖片里的德古拉城堡，占山为王。你能有自己的日子过。该隐子嗣也好，凡人也好，都能过得比现在强。"
+    },
+    "2616": {
+      "\"Tomorrow, now that you have this beautiful machine,\" Julian says, banging the hood of your ${car_short}, \"Prince Lettow will give you one of three USBs. Would you like to know what's on them?\" He doesn't let you answer. \"One warns": "朱利安敲了敲${car_short}的引擎盖。「有了这么漂亮的车，明晚莱托亲王就会把三个 U 盘中的一个交给你。想知道里头是什么吗？」他没等你回答，「有一个是给",
+      "your sire, Pattermuster,": "你那位尊长帕特穆斯特的警告",
+      "the Brujah Pattermuster": "那位布鲁赫帕特穆斯特的警告",
+      "about renovations to his hospital that will expose his followers. One informs the Tremere Invidia Caul that her mentor Jasper Knowles is dead and that her funding is cut off because her facility's contacts with mundane biomedical research firms threatens the Masquerade. One tells": "。医院要翻修，他的人会暴露。另一个是通知睿魔尔因维迪娅·考尔，导师贾斯珀·诺尔斯死了，经费也断了。她的研究所跟凡人的生物医药公司有来往，威胁到了避世戒律。最后一个是去告诉",
+      "your sire, Elin Olivecrona,": "你的尊长埃琳·奥利弗克罗娜",
+      "the Ventrue Elin Olivecrona": "那位梵卓埃琳·奥利弗克罗娜",
+      "that the Second Inquisition is coming for her little prison-buffet down at the border. Wherever you go, the people there will use you—or destroy you—to escape what's coming. And it's all happening because of Jasper's experiments.\"": "，第二审判庭就要找上她在边境弄的那家『监狱自助餐』。你去哪儿都一样。当地的人为了躲过这一劫，会利用你，必要的话也会除掉你。说到底，全是贾斯珀的实验惹出来的。」"
+    },
+    "2736": {
+      "\"The Second Inquisition,\" Julian says when you get back. \"All those little slips Cainites made back when we were still alive have added up to a new inquisition, except this one is embedded in the US government. And I'm not sure, but I think it's out of control…an undirected complex of fear and rage within the military-industrial apparatus dedicated to the destruction of us all.": "等你回来，朱利安开口道：「第二审判庭。该隐子嗣从前还活着的时候犯过那么多小错，一点点攒出了个新的审判庭。这一回，它扎在美国政府里。我也拿不准，但我看它已经失控了……军工体系里凭着恐惧和怒火自发长出来的一团东西，一心想把我们全杀光。"
+    },
+    "2738": {
+      "\"They're watching us both, but they don't know exactly where we are. Not yet, anyway, but the Camarilla is both corrupt and incompetent. They might expose you accidentally or deliberately, and when the SI drags you from your haven into the sun, you won't have time to wonder which it was.\"": "「他们在盯咱们两个，还没摸准咱们在哪儿。眼下没摸准而已。秘盟那帮人又腐败又没用，哪天一不留神把你卖了，或者故意卖了你。等第二审判庭把你从庇护所拖出去晒太阳，你可没工夫分辨是哪一种。」"
+    },
+    "2766": {
+      "You leave Julian outside your": "你让朱利安留在",
+      "room with ${wolf}. He": "房间外，和${wolf}待在一起。他",
+      "room, where he": "房间外。他",
+      "starts sweeping your ${car_short} for bugs while you pad down to the far side of the": "开始检查${car_short}有没有被人装上窃听器，你则放轻脚步走到",
+      "garage and let your shadow lengthen and darken, hiding your movements": "车库另一头，任影子拉长、变浓，遮住自己的一举一动",
+      "garage": "车库另一头"
+    },
+    "2103": {
+      "\"Prices are as listed, inside and out,\" Elena says.": "「里外都按标价卖。」埃琳娜说。"
     }
   },
   "6_ranch.txt": {
@@ -762,6 +1653,95 @@
     },
     "6808": {
       "more money to stuff under your mattress.": "又一笔可以藏进床垫的钱。"
+    },
+    "2714": {
+      "\"There's less risk than you might imagine. These 'vampire hunters' are amateurs. They're dangerous chiefly because they're unpredictable and ignorant, but a skilled courier should be able to elude them.\"": "「风险比你想的低。这些所谓的吸血鬼猎人都是外行。危险就危险在他们什么都不懂，做事没个准。不过，有经验的信使应该甩得掉他们。」"
+    },
+    "2715": {
+      "\"You really think you can trick Lettow this way?\" I fear Dr. Caul is underestimating the Prince.": "「你真以为这样瞒得过莱托？」我怕考尔医生低估了亲王。"
+    },
+    "2717": {
+      "\"The last Prince of Tucson was destroyed because he let pride overwhelm his common sense,\"": "「上一任图森亲王就死在自负上。傲气上来，连常识都顾不上了。」",
+      "Invidia": "因维迪娅",
+      "says. \"Lettow has learned that lesson almost too well—the moment something isn't worth the resources he expends to sustain it, he cuts his losses. I'm not worth the fight. He'll let me go.\"": "说，「莱托把这教训学得透彻得过了头。只要一件事抵不上维持它的成本，他立刻止损。我还不值得他动手。他会放我走。」"
+    },
+    "2719": {
+      "is probably right that the vampire hunters aren't that dangerous unless you make a mistake. Your biggest concern is the Prince of Tucson.": "大概说得对。只要你不出岔子，猎人的威胁就有限。真正该担心的是图森亲王。"
+    },
+    "2977": {
+      "\"I want to ask you about Giselle. She's suffering, you know.\"": "「我想问问吉赛尔的事。你知道她很痛苦吧？」"
+    },
+    "2979": {
+      "\"You're so young,\" Caul says. She unexpectedly touches your face, then yanks her hand away, disgusted by her own display of tenderness. \"But what would you have me do, ${name}? She tried to destroy me. I could kill her. Or I could study her. Right now I'm using her up. Every night that passes, she's a little weaker and I understand a little more. Don't dwell on human concepts like justice, ${name}. Dwell on knowledge, on understanding. That's something that assassins like Giselle and these hunters can't take from us.\"": "「你真年轻。」考尔突然伸手碰了碰你的脸，随即猛地缩回去，仿佛连这点温柔都叫她厌恶。「可你要我怎么做，${name}？她想要我的命。我可以杀了她，也可以研究她。现在我正把她一点点耗干。每过一晚，她就再虚弱一点，我也再弄明白一点。别老想着什么正义，${name}，那是凡人的事。想想你知道了什么、弄懂了什么。这些东西，吉赛尔也好，那些来杀我们的猎人也好，都夺不走。」"
+    },
+    "2980": {
+      "\"I can't wait to beat the shit out of some scrub hunters.\"": "「我早就想把那帮三脚猫猎人揍得满地找牙了。」"
+    },
+    "2982": {
+      "Caul shakes her head so her bob hides her smile. \"I was young once,\" she said. \"I 'beat the shit' out of a few hunters in my time. There's a sort of grim pleasure to it, but don't lose yourself to passion, young one.\"": "考尔摇了摇头，齐耳短发垂下来，遮住了她的笑。「我也年轻过。」她说，「从前也叫几个猎人『满地找牙』过。那事是有种冷冰冰的痛快，可别让自己给那股劲牵着走，孩子。」"
+    },
+    "2984": {
+      "Caul disappears to make plans.": "考尔离开了，去做安排。"
+    },
+    "2986": {
+      "IC-12 isn't much of a conversationalist, but she can follow basic instructions and even recite a few rote sentences. You stick a pair of cheap sunglasses on her face so no one notices her vacant stare.": "IC-12 不太会聊天，不过能听懂简单指令，还能照本宣科地说几句话。你给她架上一副廉价墨镜，省得有人看见她空洞的眼神。"
+    },
+    "2989": {
+      "When you pass the Shell station where you dropped off your old phone, you see that it's been burned to the ground. Julian is playing a dangerous game. And now you are, too.": "你经过先前把旧手机留在那儿的壳牌加油站，只见它已经烧成了一片废墟。朱利安玩的这局够险。现在，你也入局了。"
+    },
+    "3671": {
+      "At least you have a ride back to Tucson. You end up in the back of an armored van": "至少还有车能回图森。你坐进一辆装甲厢式车的后车厢",
+      "Your ${car_type} rides a little heavy, but you're surrounded by a convoy of vans and pickup trucks": "${car_type}开起来有些吃力，四周好歹有厢式车和皮卡组成车队护着",
+      ", and the SI doesn't try anything. Dove drops you off at your": "，第二审判庭也没动手。多芙把你送回",
+      "${haven}, permitting herself only a single chuckle as you walk away,": "${haven}。你走开时，她只轻轻笑了一声，",
+      "and keeps moving.": "就继续赶路了。"
+    },
+    "2810": {
+      "\"One of his servitors visited KXG a few months ago,\"": "「几个月前，他的一个仆从来过基奥瓦异种遗传研究所。」",
+      "Invidia": "因维迪娅",
+      "says, \"and made sure I was able to contact him. I'll do so later tonight.\"": "说，「还特意给我留了联络他的办法。今晚晚些时候，我会找他。」"
+    },
+    "2812": {
+      "You suspect Julian will be ecstatic, assuming": "朱利安多半要乐坏了，只要",
+      "doesn't immediately take over his operation.": "别一转眼就把他的整个计划接管过去。"
+    },
+    "5422": {
+      "It won't be easy after ruining her facility, but": "我毁了她的设施，这话不好说，但",
+      "I need to reason with": "我得去和",
+      "my sire": "我的尊长谈谈道理",
+      "Dr. Caul": "考尔医生谈谈道理"
+    },
+    "6089": {
+      "You pinwheel wildly and start to tumble": "你手脚胡乱划着，眼看就要",
+      "down into the corrosive pool below": "跌进下面的腐蚀性液池",
+      "toward the floor below, with its swarming clones": "跌向下一层，摔进蜂拥的克隆体当中",
+      ". Realizing that you cannot recover your balance, you instead leap—and grab the rafter!": "。你知道稳不住身子了，索性纵身一跳，一把抓住了横梁！"
+    },
+    "541": {
+      "The other security guard sighs, pulls out": "另一名保安叹了口气，掏出",
+      "his TajtIq": "自己那把 TajtIq 刀",
+      ", and cuts through the zip tie that they used to bind you.": "，割断绑住你的扎带。"
+    },
+    "6597": {
+      "You call an Uber.": "你叫了辆 Uber。"
+    },
+    "6599": {
+      "one magic ring richer and one": "多了一枚魔法戒指，也"
+    },
+    "6601": {
+      "$5,000 richer and one": "多了 5,000 美元，也"
+    },
+    "6603": {
+      "one": "这回"
+    },
+    "6604": {
+      "ride poorer, before the sun rises.": "赔了辆车，赶在日出前回了图森。"
+    },
+    "793": {
+      "I'm going to canvass for information and use my investigative skills to learn what Dr. Caul is up to. It should be easy if I focus purely on facts.": "我四处打听，用调查的本事弄清考尔医生在忙什么。只看事实，这事应该不难。"
+    },
+    "7133": {
+      "An illusory distraction will help me bring down a custodian [Chimerstry]": "我用幻象引开注意，趁机放倒一名看守。【幻象术】"
     }
   },
   "5_migrant_camp.txt": {
@@ -954,6 +1934,85 @@
     },
     "3802": {
       "You draw your pistol as ${passenger} grabs the wheel and maneuvers so the ${car_short} is between ${ally_vehicle} and the Fairlane.": "你拔出手枪时，${passenger}接过方向盘，把${car_short}开到${ally_vehicle}与费尔兰之间。"
+    },
+    "701": {
+      "\"Whole world's changed, hasn't it, ${name}?\" she says. \"And I've fallen a bit, but not as far as some. I still remember what I am, and I'm glad you remember what you are, too. You're a thing that feeds, ${name}. Director Olivecrona has a lot of clutter in her philosophy about heritage and loyalty, but ultimately, she understands that too: we exist to feed.\"": "「世道全变了，是吧，${name}？」她说，「我也混得不如从前了，好歹没别人跌得那么狠。自己是个什么东西，我还记得。你也记得，挺好。你是个靠吸血活着的东西，${name}。奥利弗克罗娜主任那套道理里，血统、忠诚，杂七杂八塞了一堆。可她明白这一点。我们活着，就是为了喝血。」"
+    },
+    "705": {
+      "\"But I reckon it's also something of a tragedy,\" she muses. \"Weren't we more than that, once? Didn't we have a vision for the future? We were the Sword of Caine. When the Antedeluvians rose to devour their childer, we were supposed to be there to stop them. And feed on them. And now I just make sure Cainites have enough blood to get by.\"": "「可想想也挺可悲的。」她若有所思，「咱们以前难道就这点出息？不也想过以后要干什么？咱们是该隐之剑。那些洪荒古老者要醒过来吃掉子嗣，咱们就该挡上去。还要把他们吃了。现在呢，我只管让该隐子嗣有口血喝。」"
+    },
+    "715": {
+      "Your sire has perfectly misconstrued your moral objections to this gore-pit, but in her own way, she raises a valid point: is it wise to let Cainites loaf around a blood bar, feeding on easy prey? Vampires are creatures of appetite, and as news of Camp Scheffler spreads, more will arrive, and their hunger will grow. How long can this last?": "你的尊长完全误会了你为什么厌恶这血窟。不过，照她自己的想法，倒真问到了点上。让该隐子嗣整天泡在血吧里，逮着毫无防备的人就喝，明智吗？吸血鬼的胃口哪有个够。谢夫勒营的消息传开以后，来的吸血鬼只会更多，也会越来越饿。这里还撑得了多久？"
+    },
+    "2868": {
+      "Julian takes you by the elbow and says, \"You're not trying some insane rescue plan, are you? Don't you get it, ${name}? This place doesn't exist because Cainites willed it into existence. It exists because this is what mortals do to each other. You can't fix it. You can only shape it. I'm here to shape what comes next.\"": "朱利安一把拉住你的胳膊。「你没在琢磨什么发疯似的救人计划吧？还不明白吗，${name}？这地方不是该隐子嗣有心搞出来的。凡人对彼此就是这个样子，所以才会有这种地方。你修不好它。你只能推它一把。我是来决定下一步往哪儿走的。」"
+    },
+    "6303": {
+      "Nilay knows that you're not just some messenger. I think they mean to kill you.\"": "尼莱知道你可不只是跑腿送信的。我看他们是想杀你。」"
+    },
+    "6305": {
+      "You're starting to piece together Raúl's perspective. It's clear that he knows about the \"Kindred,\" even if he isn't sure exactly what you are. Does he think you're a hunter? And more importantly, how can you use this situation?": "你渐渐理清了劳尔在想什么。他显然知道「血族」的存在，虽然还不知道你究竟是个什么。难道他以为你是猎人？更要紧的是，你能怎么利用这一点？"
+    },
+    "6307": {
+      "\"You don't think I'm crazy, do you?\" Raúl asks, looking suddenly bewildered and alarmed. This is obviously all new to him.": "「你……不会觉得我疯了吧？」劳尔问，忽然又慌又茫然。显然，他也是头一次碰上这种事。"
+    },
+    "6309": {
+      "This guy is too useful not to string along. \"You're not crazy. I've tangled with a few vampires in my time.\"": "这人太有用了，得先把他稳住。「你没疯。我以前碰上过几个吸血鬼，也跟他们动过手。」"
+    },
+    "6310": {
+      "He chews his lip, obviously excited. \"I think we can work together, ${name},\" he says. \"The people here don't deserve to be prisoners at all, and they don't deserve vampires feeding on them. If we can—\"": "他咬着嘴唇，显然有些激动。「我觉得咱俩能一起做点什么，${name}。这里的人本来就不该被关起来，更不该让吸血鬼吸他们的血。要是咱们能——」"
+    },
+    "6311": {
+      "I can't just manipulate this guy. \"The creatures here are dangerous, Raúl. You don't want to get in their way.\"": "我不能这么利用他。「这里的东西很危险，劳尔。别去挡他们的路。」"
+    },
+    "2806": {
+      "\"How dare you, fledgling!\"": "「你怎么敢，雏儿！」",
+      "snaps. The Malinois": "厉声呵斥。那条马犬",
+      "snarls, and your lobo whines": "呜呜低吼，你那头狼也哀鸣了一声",
+      "snarls": "呜呜低吼"
+    },
+    "6034": {
+      "This is a dance you've played out a thousand times before, and you move through it with ease, your greatest concern the other vampires in this tightly packed space, not the": "这场戏你演过上千回，早就得心应手。地方太挤，你更在意周围的其他吸血鬼，没怎么留心"
+    },
+    "6036": {
+      "guy you've found yourself with, who seems impressed by your audacity and interested in what you might be able to offer": "搭上话的那个人。他似乎挺服你的胆量，也想知道你能给他什么。",
+      "guy you've found yourself with, who is friendly, cocky, and already a little drunk": "搭上话的那个人。他挺友好，带点傲气，已经有几分醉了。"
+    },
+    "6038": {
+      "woman you've found yourself with, who seems happy to have some company, and maybe a little something more": "搭上话的那位女子。她似乎挺高兴有人陪，说不定还想要点别的。",
+      "young woman you've found yourself with, who soon lets her guard down enough to go from fake-drunk to real-drunk": "搭上话的年轻女子。她很快放松了警惕，本来只是在装醉，后来真喝醉了。"
+    },
+    "6039": {
+      "After a few more jokes, you maneuver": "又说了几个笑话，你便领着",
+      "her": "她",
+      "into a shadowy alcove.": "走进一处暗角。"
+    },
+    "2912": {
+      "\"What are you doing here, ${name}? You're just drifting, and all you're going to end up doing is helping the Camarilla just before they lose big.\"": "「${name}，你到底在这儿干什么？你就这么随波逐流，最后也不过是赶在秘盟栽大跟头之前，替他们再出一份力。」"
+    },
+    "4519": {
+      "\"Torpor is an interesting phenomenon. You looked dead, but of course, even a Cainite as young as you would have corroded a little bit if you had actually met final death.\"": "「沉睡是种很有意思的现象。看上去你已经死了。不过，如果你真遭遇了最终死亡，就算是你这么年轻的该隐子嗣，肉身也多少该有点腐蚀的迹象。」"
+    },
+    "3526": {
+      "Elsewhere the evacuation has bogged down into more or less total chaos.": "疏散队伍的其他地方也全乱了套。"
+    },
+    "3528": {
+      "\"Get organized!\" Olivecrona shouts from the front of the empty red tent as her dog ranges back and forth. \"We have an hour until dawn. I want us rolling in twenty minutes. Do you understand? Then we reach the first waypoint in—\"": "「都给我各就各位！」奥利弗克罗娜站在空空的红帐篷前大声发令，那条狗在她身边来回跑。「还有一小时天亮。二十分钟内，我要车队开出去。听清楚了吗？到第一个集合点需要——」"
+    },
+    "3530": {
+      "A bullet slams her into a stack of heavy plastic water barrels. Like many Blue Bloods, it takes more than small-arms fire to drop her, but as she struggles to rise, a floodlight illuminates everything between you and": "子弹打得她倒撞进一堆沉甸甸的塑料水桶。很多蓝血一样，她可没那么容易被轻武器放倒。她挣扎着爬起来，泛光灯一下照亮了你和",
+      "your sire": "尊长之间的整片空地。",
+      "the camp's shadow director": "营地实际上的负责人之间的整片空地。"
+    },
+    "420": {
+      "The guards watch you to make sure you don't follow": "守卫盯住你，不让你跟上",
+      ". One of them apologizes for": "。其中一人替",
+      "Nilay, and": "尼莱向你道歉，",
+      "Nilay—that's the person who took the USB—and": "尼莱向你道歉。你这才知道，拿走 U 盘的就是尼莱。那名守卫",
+      "says maybe you should talk to Olivecrona. They point out a bright red tent.": "又说，也许你该找奥利弗克罗娜谈谈。对方指了指一顶鲜红的帐篷。"
+    },
+    "3472": {
+      "You concentrate your vitae, invoking your aura of majesty.": "你凝聚绯血，身上散发出令人不敢逼视的威仪。"
     }
   },
   "8_biosphere.txt": {
@@ -1068,6 +2127,75 @@
       ". The cache is right there, but it's too": "。你要取的东西就在那里，可",
       "awkward to carry away quickly, even with your superhuman strength": "就算你力气大得出奇，这么个东西也不好一下子搬走",
       "heavy to lift easily": "它太重了，你没法轻易抬起来"
+    },
+    "1429": {
+      "It looks that way. You can almost feel something watching you in the shadows. You suspect it will move the moment you turn away from these people. On a more selfish note, there's also the possibility that it wants to separate you from these investigators—you're vulnerable too, here in this unlit maze that you've never explored before.": "似乎是这样。暗处像有什么正盯着你。你怀疑你刚一离开这群人，它就会动手。往自私点说，它也说不定是想让你落单。这片黑漆漆的迷宫你从来没走过，在这里，你也好对付得很。",
+      "And besides, your ride is all busted up, and you're not sure you can convince Antonio to let you drive his van around.": "再说，你那车已经坏了。安东尼奥肯不肯把他的厢式车借你开一圈，还两说呢。"
+    },
+    "1432": {
+      "\"Worried about hanging around, huh?\" Elena asks.": "「不放心一直待在这儿啊？」埃琳娜问。"
+    },
+    "1434": {
+      "\"You can take my car and circle around, if you want.": "「你要是想绕过去看看，开我的车就行。"
+    },
+    "1436": {
+      "\"I can stay here while you circle.": "「你去绕一圈，我可以在这儿守着。"
+    },
+    "1718": {
+      "Raúl pulls himself away from the others, his weapons rattling a little, and says,": "劳尔从人群中走出来，身上的武器轻轻碰了几下。他开口说，"
+    },
+    "1720": {
+      "\"You can take the Challenger out as long as you're careful with it.\"": "「你可以开挑战者出去，小心点就行。」"
+    },
+    "1722": {
+      "\"If you're looking to head out into the desert, now might be your last chance.\"": "「你要去沙漠的话，现在可能是最后的机会了。」"
+    },
+    "1724": {
+      "You passed some old buildings you could use, and even if you get stranded you have tarps and body bags, and should be okay. But do you dare risk leaving people during the day?": "来路上有几座老房子能躲。就算困在半路，手边也有防水布和裹尸袋，没什么大碍。可你敢让这些人一整个白天都没人照应吗？"
+    },
+    "1452": {
+      "\"you can take the Challenger. Just don't scratch it up. I'll stay here.": "「你可以开挑战者。可别给我刮花了。我留在这儿。"
+    },
+    "130": {
+      "You notice a tail while heading west on Route 319, about half an hour past the Utah-Nevada border.": "沿 319 号公路向西开过犹他州与内华达州的州界约半小时后，你发现有人跟踪。"
+    },
+    "132": {
+      "Actually it's at least two tails, switching off so a less observant driver wouldn't notice. You see the narrow headlights of a": "盯梢的其实至少有两辆，还知道轮流跟。换个粗心的司机，说不定真就没察觉。你先看见",
+      "Nissan LEAF": "一辆日产 Leaf",
+      "late-model Honda Insight": "一辆新款本田 Insight",
+      ", and then headlights you remember. It's that Camaro again, the black IROC-Z with gold trim you saw a few weeks ago while you were heading to ${delivery}.": "那对窄窄的车灯，随后又看见一对眼熟的。又是那辆金边黑色科迈罗 IROC-Z。几周前，在去${delivery}的路上，你就见过它。"
+    },
+    "134": {
+      "They're almost certainly following you with plans to grab the data cache.": "这伙人九成是盯上了你藏着的那批资料。",
+      "$!{wolf} growls faintly, though there's not much ${wolf_he_she} can do.": "$!{wolf}低低地吼了一声，${wolf_he_she}也帮不上什么忙。"
+    },
+    "5613": {
+      "strap the cache to the top of": "把那批资料捆上车顶，开着",
+      "load the cache into": "把那批资料装上车，开着",
+      "your ${car_short} and": "${car_short}离开。接着"
+    },
+    "3839": {
+      "\"A deal!\" Antonio shouts. \"You murdered my": "「做交易？」安东尼奥吼道，「你杀了我",
+      "friend": "一个朋友",
+      "friends": "好几个朋友"
+    },
+    "183": {
+      "I drive vitae to my eyes, which will help me spot a place to break line-of-sight with this pursuer. [Auspex]": "我催动绯血聚在双眼，好看清哪里能甩开追车，从对方眼前消失。【观占术】"
+    },
+    "5066": {
+      "There's no way I'm getting this cache. I just run for it.": "这批资料是带不走了。我拔腿就跑。"
+    },
+    "6162": {
+      "You make a litter for Paul, then use a compass to navigate to the edge of the miniature forest. From there you circle around until you find a way out and head back to camp.": "你给保罗做了副简易担架，再用指南针一路找到那片微缩森林的边缘。你沿着边绕，找到出去的路，返回了营地。"
+    },
+    "5691": {
+      "You get in touch with Nadia at Fine Motor Skills, and she arranges a meeting with Julian.": "你联系了巧手车坊那边的纳迪亚。她安排你和朱利安见面。"
+    },
+    "1037": {
+      "what the Ivory Tower does to people who fail it.": "象牙塔是怎么对付办砸差事的人。"
+    },
+    "1761": {
+      "It's got some pickup, you've gotta give it that.": "得承认，这车提速还真快。"
     }
   },
   "last_three_outros.txt": {
@@ -1084,6 +2212,18 @@
     "623": {
       "the door you entered through": "你进来的那扇门",
       "the side door": "侧门"
+    },
+    "464": {
+      "You were so wrapped up in everything else you almost forgot.": "别的事一堆，你差点把这茬忘了。"
+    },
+    "124": {
+      "the Sewer Rat is": "那只下水道老鼠是"
+    },
+    "165": {
+      "The main door is jammed with": "正门挤满了人。",
+      "so many people you can't get inside without wasting Blood on your Gray Face. Rather than do that,": "这么多人，想进去就得耗费绯血施展灰面。你不想白费这点血，",
+      "people, so": "于是",
+      "you take the fire escape up to the Viper's hidden rooftop Elysium. There's an unpleasant ripple of darkness as you cross the threshold.": "你沿消防楼梯直上蝰蛇屋顶的秘密极乐宫。跨过门槛时，一阵暗影拂过，叫人浑身不自在。"
     }
   },
   "plan_drive.txt": {
@@ -1104,6 +2244,9 @@
     },
     "151": {
       "You're worried that ${ghoul} has set you up at some kind of novelty UFO motel—the exact sort of place the SI would monitor. Sensing your worried expression, ${ghoul} shakes ${ghoul_his_her} head.": "你担心${ghoul}给你订的是那种拿UFO当噱头的汽车旅馆。第二审判庭最爱盯这种地方。${ghoul}看你一脸忧虑，摇了摇${ghoul_his_her}的头。"
+    },
+    "507": {
+      "Even a dump will require my Gray Face, though.": "不过，再破的旅馆，我也得用上灰面才能进去。"
     }
   },
   "si_attack.txt": {
@@ -1128,6 +2271,30 @@
       "Agent Donati": "多纳蒂探员",
       "A woman": "一个女人",
       "is": "就"
+    },
+    "299": {
+      "As a Lasombra, you knew you couldn't rely on digital security. You think back to": "你是勒森布拉，早就知道数字安保靠不住。你想起"
+    },
+    "301": {
+      "You remember": "你想起了"
+    },
+    "302": {
+      "that conversation you had with": "自己和",
+      "Julian just after you arrived in Tucson": "朱利安刚到图森那会儿聊过的那些话",
+      "Anna, the woman at Madrigal Real Estate, and her rambling list of favorite security measures": "牧歌地产那位安娜的谈话，还有她兴致勃勃数起的那一长串安保措施",
+      ". And you remember how quickly you put those plans into": "。你还记得，没过多久，你就把那些布置"
+    },
+    "304": {
+      "action.": "装上了。"
+    },
+    "306": {
+      "action at your first haven, and then this one.": "装进头一处庇护所，后来又装到了这里。"
+    },
+    "893": {
+      "from Fine Motor Skills": "从巧手车坊来的"
+    },
+    "1079": {
+      "I break for the Fine Motor Skills van. Julian wants me in one piece to help him.": "我朝巧手车坊派来的厢式车冲过去。朱利安还等着我好端端地回去帮他。"
     }
   },
   "7_halfway_to_dawn.txt": {
@@ -1168,6 +2335,101 @@
     },
     "1593": {
       "You approach him, as carefully as you dare. He lets you stand next to him, shoulders touching, as he stares at a wall armed with old oil paintings—the long, long dead.": "你尽量小心地走近他。他让你站到身旁，肩膀挨着肩膀，目光还停在墙上那些旧油画里的人身上。他们早就死了，已经很久很久了。"
+    },
+    "146": {
+      "\"Do you really believe in all that?\" I'm not sure I ever did, and I've never been able to square Julian's piety with the rest of him.": "「你真信这些？」我都说不准自己到底信没信过。朱利安那么虔诚，做的其他事却叫我怎么也对不上号。"
+    },
+    "148": {
+      "\"You were never much of a believer, were you, ${name}?": "「你一向不怎么信这些吧，${name}？",
+      "\"I don't expect you to understand me, ${name}. You're not Banu Haqim.": "「我没指望你能懂我，${name}。你又不是哈基姆之裔。",
+      "Of course, I'm a weird mistake, an offshoot that my clan immediately regretted. My sire planned to exert the clan's influence in Southeast Asia, starting with Malaysia, which makes sense—lots of Muslims, meaning there's some common ground there.": "说起来，我才是那个怪胎，氏族刚弄出来就后悔了的旁支。我的尊长想把氏族的势力拓到东南亚，先从马来西亚下手。这也说得通，那儿穆斯林多，好歹有点共同语言。"
+    },
+    "150": {
+      "\"He was disappointed in me from the first night. Even my piety offended him. So I stole his grimoires and left for America, and you know the rest. Well, not all of the rest. Not what I'm working on and how you've helped me get there.\"": "「第一晚他就对我失望了。连我虔诚他都看不顺眼。我就偷了他的秘法书，跑来美国。后来的事你都知道。嗯，也不全知道。比如我现在在做什么，又是怎么靠你走到这一步的。」"
+    },
+    "152": {
+      "You wait.": "你等他接着说。"
+    },
+    "154": {
+      "\"I won't be involved in any part of Jasper Knowles's work, if he really was a monster like that.\"": "「贾斯珀·诺尔斯要真是那样的怪物，他做的那些事，我一件也不沾。」"
+    },
+    "1059": {
+      "No. I'm annoyed enough to run these errands for Lettow without wasting my precious Blood. Blood costs money in Lettow's town, after all.": "不。给莱托跑这些腿已经够烦了，我才不搭上自己的绯血。在莱托的地盘，血是要花钱买的。"
+    },
+    "220": {
+      "\"So, what, you're going to tell our story? Make us seem like heroes?\" Could that actually work? It's an impressive idea.": "「所以呢，你打算把我们的故事讲出去？把我们说成英雄？」这事真能成？不得不承认，这主意够大胆。"
+    },
+    "467": {
+      "\"Consider it a business opportunity. I know I always do.\"": "「就当是门生意呗。反正我一向这么看。」"
+    },
+    "203": {
+      "\"The": "「"
+    },
+    "204": {
+      "\"How? Mind control?\" That's the only thing that knocks mortals into line—that or threats. Both work fairly well, though.": "「怎么做？操纵心智？」能叫凡人乖乖听话的手段，就这个和威胁。不过两样都还挺管用。"
+    },
+    "207": {
+      "\"Some of that, yes. But my plan is a little more subtle than laser beams to the brain. The": "「有一部分靠那个。可我的办法比往脑子里射激光要讲究些。"
+    },
+    "208": {
+      "\"You can't change human nature, Julian.\" Or vampire nature. The Camarilla accepts that this is the way it's going to be, and they're probably right.": "「朱利安，人性是变不了的。」吸血鬼的本性也一样。秘盟早认了，往后还得这么过，他们多半没说错。"
+    },
+    "211": {
+      "\"No, you don't understand—I'm not going to change human nature. I think I'm the only person who really understands it. Look, the": "「你没明白。我没想改变人性。真要说，我恐怕是唯一懂它的人。你想啊，"
+    },
+    "215": {
+      "\"Some background first,\" Julian says. \"The": "「先说点前情。」朱利安说，「"
+    },
+    "216": {
+      "first time I saw the US as a real place—not just a film set on the other side of my TV—was the Rodney King riots. I barely spoke English then, but like, wasn't that amazing? People saw what was happening right in front of them—cops beating the shit out of some guy—and they didn't believe. Did you understand the power of that, when it happened? The revelation it represented?\"": "罗德尼·金引发的那场骚乱，是我头一次觉得美国真有其事，从前它只是电视另一头的布景。那会儿我连英语都说不了几句。不过你不觉得那事很惊人吗？发生在眼前的事，警察把一个人往死里打，大家亲眼看见，居然还能不信。当时你看出这事有多厉害了吗？看出它揭开了什么吗？」"
+    },
+    "218": {
+      "Before you can answer, Julian bangs on the hood of his Fisker and says, \"All people want is a fucking story, ${name}! Not the truth, not an ideology. They want to know who the main character is. TV told us that as kids—cops, doctors, the rich. Those are the people who matter. Even if they're 'bad,' they're the ones with the point of view. If you control the point of view, you matter. And that's it.\"": "你还没答，朱利安已经一掌拍在菲斯克的车盖上。「${name}，人他妈就想听个故事！真相也好，什么主义也好，谁在乎？他们只想知道谁是主角。小时候电视就教过咱们，警察、医生、有钱人，这些人才要紧。哪怕他们是『坏人』也一样，观众还是借他们的眼睛看事。只要故事从你眼里讲，你就有分量。就这么简单。」"
+    },
+    "222": {
+      "\"Not heroes in the moral sense. We need to be the…the point of view, you understand? You": "「好人坏人有什么关系。我们得成为……得让他们借我们的眼睛来看，懂吗？你"
+    },
+    "223": {
+      "\"I'm not sure I want to be like the cops who beat up that guy on video and got away with it.\"": "「录像里那些警察把人揍成那样还能全身而退。我可说不准自己想变得跟他们一样。」"
+    },
+    "225": {
+      "\"It's not just cops,\" Julian says. \"Think of the people who matter on TV or wherever. You": "「也不光是警察。」朱利安说，「电视上也好，别处也好，想想那些有分量的人。你"
+    },
+    "226": {
+      "\"Julian, every time the Camarilla tried to do anything with media except cover our existence up, it blew up in their faces. You're repeating an old mistake.\"": "「朱利安，秘盟只要想利用媒体做点别的事，除了掩盖我们的存在，哪次没砸到自己头上？你这是把他们的老路又走一遍。」"
+    },
+    "228": {
+      "\"The Camarilla only reacts,\" Julian says. \"Elders are constantly seeing developments, misunderstanding them, and trying to control them. Because all they can do is control, influence, corrupt. They can't build. I want to make something new. I want to make us…I want to become the point of view. Do you understand? Imagine—you": "「秘盟只会等事情找上门来。」朱利安说，「出了新东西，长老们先是看错，然后就想控制。控制、施加影响、腐化别人，他们也就会这些。他们做不出新东西。我想做点新的。我想让我们……我想让世人借我的眼睛看。明白了吗？你想象一下，你"
+    },
+    "229": {
+      "\"Is this just an excuse to write more of your horrible erotic vampire novels? Be honest.\" (They didn't even make money.)": "「你说老实话，这是不是为了再写几本你那糟透了的吸血鬼艳情小说？」（反正也不挣钱。）"
+    },
+    "231": {
+      "\"That wasn't me just screwing around, ${name},\" Julian says. \"I was testing the waters. And it worked, until that fool who used to run Tucson stopped me! I was shaping how people understood us, without them even knowing we were real. Look, here's what I mean—you": "「我当时可是有正事，${name}。在试水。原本还真有用，直到以前管图森的那个蠢货叫停了。那时我已经在影响人们怎么看我们了，他们连我们是真是假的都不知道。比方说，你"
+    },
+    "232": {
+      "turn on the TV, and there's a show on about rich assholes and they're terrible people, but it's [i]about[/i] them, right? The story is about them. So the world, the real world, starts to become about them. We need to make the story of the world about us. Through influence and manipulation and art and a bit of good old-fashioned mind control, we need to make a new point of view. A new 'I' through which mortals view the world. They can't understand it's us at first, but eventually they'll understand. And they'll love us, because the 'I' through which they see the world…it's us!": "打开电视，正播一帮有钱混蛋的事。那些人坏透了，可戏[i]讲的就是[/i]他们，对吧？故事围着他们转。渐渐地，现实也跟着围着他们转。咱们要让整个世界的故事围着咱们讲。施加影响也好，耍手段、搞艺术也好，再加一点老派的控心术，造出一个新的视角，造出一个替凡人看世界的『我』。一开始不能让他们看出来。可总有一天，他们会明白，也会喜欢咱们。因为他们用来看世界的那个『我』……就是咱们！"
+    },
+    "531": {
+      "It takes you a moment to recognize the delivery girl from the Malaysian restaurant attached to Fine Motor Skills.": "你过了片刻才认出来。她给巧手车坊旁边那家马来西亚餐馆送外卖。"
+    },
+    "1292": {
+      "Both discoveries are interesting, and worth something.": "这两条发现都值得留心，也都值点钱。"
+    },
+    "1369": {
+      "These Camarilla pricks.": "秘盟这帮混账。"
+    },
+    "322": {
+      "\"You have no faith in the Camarilla. It's weathered the first Inquisition, the rise of the surveillance state, and worse. Its Traditions can change, and it can endure.\"": "「你对秘盟一点信心都没有。第一次审判庭、监控国家的兴起，还有比这些更糟的事，秘盟都撑过来了。它的戒律可以改，它也能继续撑下去。」"
+    },
+    "542": {
+      "It takes you a moment to recognize the delivery girl from the Malaysian restaurant attached to Fine Motor Skills.": "你过了片刻才认出来。她给巧手车坊旁边那家马来西亚餐馆送外卖。"
+    },
+    "553": {
+      "You recognize her as a delivery girl from the Malaysian restaurant attached to Fine Motor Skills.": "你认出她是巧手车坊旁边那家马来西亚餐馆的外卖员。"
+    },
+    "562": {
+      "a delivery girl from the Malaysian restaurant attached to Fine Motor Skills.": "巧手车坊旁边那家马来西亚餐馆的外卖员。"
     }
   },
   "talk_to_elena.txt": {
@@ -1183,6 +2445,45 @@
     "759": {
       "a woman": "一个女人",
       "two women": "两个女人"
+    },
+    "152": {
+      "After a long silence, Julian said, \"The thing about our masters is they don't actually have very long memories. All us neonates look sort of alike to them. We'll keep our heads down for a few years. If anyone asks, we'll say we got run off by, I don't know, werewolves or Anarchs or something.\"": "沉默良久，朱利安才开口：「咱们那些主子啊，忘性大得很。在他们眼里，新生血族都长一个样。咱们夹起尾巴过几年。要有人问，就说被赶跑了。狼人也好，叛党也好，到时随便编一个。」"
+    },
+    "154": {
+      "\"We still don't have any money,\" you reminded": "「咱们还是没钱。」你提醒了",
+      "your sire": "你的尊长。",
+      "the Assamite": "那位阿萨迈。"
+    },
+    "156": {
+      "\"Well, it's going to be a bad fucking couple of years, ${name},\" Julian said.": "「那接下来这几年，他妈的可有得熬了，${name}。」朱利安说。"
+    },
+    "158": {
+      "It wasn't actually that": "其实倒没",
+      "long, or that bad, however": "熬那么久，也没那么难过",
+      "bad for Julian, though": "让朱利安那么难过"
+    },
+    "160": {
+      "I couldn't do it anymore. I made up my mind to ditch": "我干不下去了。有机会我就甩开",
+      ", and this horrible work, the moment I got the chance.": "，也甩掉这份该死的差事。"
+    },
+    "167": {
+      "You remember dragging the water jugs into place and driving home in Julian's Geo Tracker, but nothing else about that last trip. An hour before dawn, you took the Tracker and three hundred dollars and drove north. You half expected to still be driving when the sun rose, but you spotted an abandoned car dealership twenty minutes before sunrise and hid there.": "你记得把水罐拖到该放的地方，开朱利安的 Geo Tracker 回去了。最后一趟活儿，除此之外什么都记不起来。离天亮还有一个钟头，你开走那辆 Tracker，拿了三百美元，一路向北。本以为日出时还得在路上，没想到太阳出来前二十分钟，你发现了一家废弃的汽车经销店，在里面躲了下来。"
+    },
+    "414": {
+      "The woman manages half a scream. The old man turns, sees the mutilated corpse dangling from those huge jaws, and moans in horror. The thing holding the corpse hurls it toward the old man, missing you by inches and splattering your face with blood, and both the corpse and the old guy go down.": "那女人只来得及发出半声尖叫。老人转过身，看见一具残缺的尸体挂在那张巨嘴里，吓得呻吟起来。那东西把尸体甩向老人，擦着你飞了过去，鲜血溅了你一脸。尸体和老人一起倒了下去。"
+    },
+    "418": {
+      "You absently note that the woman's corpse is already drained of blood. Then you turn and confront the thing in the bathroom.": "你恍惚间注意到，女人身上的血已经被吸干了。你转过身，面对浴室里的那个东西。"
+    },
+    "420": {
+      "The Kindred of Clan Nosferatu": "诺斯费拉图氏族的血族",
+      "are never beautiful, but this one is particularly hideous: stark naked and so tall he has to stoop to get out of the room, with a flattened skull and huge, bat-like ears that make it impossible to imagine what he looked like in life.": "本来就没几个好看的，眼前这个尤其吓人。他一丝不挂，高得出门还得低头，颅骨扁平，两只耳朵大得像蝙蝠。根本没法想象他活着时是什么样子。"
+    },
+    "422": {
+      "And then you look into his flat black eyes, and realize there is nothing there.": "接着你望进他那双毫无光泽的黑眼睛，发现里面空无一物。"
+    },
+    "1505": {
+      "When the wight rushes again, you meet its charge and slam the stake through its chest. The two of you collide in the middle of the aisle, and you're thrown back against a shelf.": "尸妖再次扑过来。你迎上去，把木桩猛力扎进它的胸口。你们在过道中间撞作一团，你被甩到货架上。"
     }
   },
   "race.txt": {
@@ -1280,6 +2581,9 @@
       "You slow down and think. Talking your way out of a ticket won't be easy,": "你放慢车速，盘算起来。想靠几句胡话躲掉罚单可没那么容易，",
       "and you'll have to waste Blood on your face,": "还得浪费绯血给自己换张脸，",
       "but making a run for it will land you in a lot of trouble if you fail. And up ahead you can see people getting out of the bar as it closes down for the night. Reckless driving might leave a smear on your windshield.": "可要是开车逃跑，没逃成就更麻烦了。前面酒吧正关门，客人三三两两往外走。开得太乱来，挡风玻璃上搞不好就得溅上血。"
+    },
+    "1127": {
+      "Whatever it was, you know this town. And you know how to disappear here, because you did it before.": "不管当初为什么来，你熟悉这座城。怎么从这儿消失，你也知道。你以前就办到过。"
     }
   },
   "explain.txt": {
@@ -1320,6 +2624,122 @@
       "man": "男子",
       "woman": "女子",
       "out of the public view. You act like your ${prey} friend has had too much to drink, and carry the body into a bathroom, lock the door, and get to work.": "挪出众人的视线。你装作那位${prey}是个喝醉了的朋友，把尸体扶进洗手间，锁上门开始处理。"
+    }
+  },
+  "1_just_getting_by.txt": {
+    "1400": {
+      "\"Be patient,\" your killer said. \"Your cells are still dying. It will hurt for a while.\"": "「耐心点。」杀你的人说，「你的细胞还在一点点死去。还要疼上一会儿。」"
+    },
+    "1402": {
+      "Gore stained the killer's jaw and chest. He wore only a stained and filthy curtain, though rings glittered on his fingers. Everything in Ypotryll was old and rotten now, except for Brian's creations, scattered across one dusty table. For a moment you thought you had slept for a hundred years, but you already suspected the truth. The man standing over you confirmed it.": "那人满下巴、满胸口都是血，浑身只裹了一幅脏兮兮的窗帘，手上的戒指却闪闪发光。伊普特里尔庄园里的一切都已陈旧腐朽，唯有布莱恩的作品还散放在一张积灰的桌上。有那么一瞬，你以为自己睡了一百年。可你心里已经猜到了，看着眼前居高临下的男人，你便知道自己猜得没错。"
+    },
+    "1404": {
+      "\"Visions of splendor will not save us,\" Brian's killer—the vampire Ypotryll—said. \"Events you cannot understand are unfolding half a world away, and they will bring about my destruction. You were stronger than Lomeyo.\" His dead eyes darted to the corpse. \"You will serve me. You have long suspected the truth, haven't you? Now you are a vampire, a Ravnos: one of the wanderers. My only childe for many years. Though Lomeyo did not teach you directly, his actions have revealed to you": "「再华美的幻象也救不了我们。」杀死布莱恩的吸血鬼伊普特里尔开口了，「大半个地球之外，正发生一些你无法理解的事。我会因此而毁灭。你比洛梅奥更强。」他死气沉沉的双眼扫向尸体。「今后你为我效力。你早就有所察觉了吧？如今你是吸血鬼，是雷弗诺，是流浪者中的一员。你是我多年来收的唯一一个子嗣。洛梅奥没直接教过你，但看他做过的事，你已经领会了"
+    },
+    "1406": {
+      "our clan's power over beasts.\"": "我们氏族驾驭野兽的力量。」"
+    },
+    "1408": {
+      "You just shook your head, but Ypotryll beckoned for you to step outside, into the garden. Seen truly for the first time, it was a wasteland of dead shrubs and twisted cactuses.": "你只是摇头。伊普特里尔示意你跟他到外面的花园去。你头一回看清它的真面目。一地枯灌木和扭曲的仙人掌，哪还有什么花园。"
+    },
+    "1410": {
+      "But the wolf was there, a lean and hungry creature, all alone in the world.": "可那头狼还在，瘦而饥饿，孤零零地活在这世上。"
+    },
+    "1412": {
+      "\"Some things need names,\" your sire said.": "「有些东西得有个名字。」你的尊长说。"
+    },
+    "1414": {
+      "You thought of all the things Brian had told you, all the hints about what was awaiting you one night.": "你想起布莱恩对你说过的一切。原来他早就暗示过，有一晚你会遇到什么。"
+    },
+    "1418": {
+      "\"Your Blood will give ${wolf} both strength and cunning,\" Ypotryll said. \"But not now.\"": "「你的绯血能让${wolf}变得强壮，也更机敏。」伊普特里尔说，「但还不到时候。」"
+    },
+    "1420": {
+      "You touched the beautiful animal. Healthy, if hungry. No injuries. $!{wolf} was a—": "你摸了摸这头漂亮的狼。它有点饿，身子倒挺结实，也没受伤。$!{wolf}究竟是头怎样的狼呢？"
+    },
+    "1422": {
+      "followed you back into the ruined estate.": "跟着你回了荒废的庄园。"
+    },
+    "1424": {
+      "our clan's shadow-arts, for your time with him had been one great lesson.\"": "我们氏族操纵暗影的手段。跟他相处的那些日子，就是一堂长课。」"
+    },
+    "1426": {
+      "You felt horrified, afraid, exultant, on the verge of enlightenment.": "你惊恐、战栗，却又欣喜若狂，仿佛只差一步就能参透一切。"
+    },
+    "1428": {
+      "the mental powers of our clan, for your time with him had been one great lesson.\"": "我们氏族操纵心智的本领。跟他相处的那些日子，就是一堂长课。」"
+    },
+    "1430": {
+      "You felt horrified, afraid, exultant, on the verge of enlightenment.": "你惊恐、战栗，却又欣喜若狂，仿佛只差一步就能参透一切。"
+    },
+    "1432": {
+      "But you had no time for contemplation. Engines rumbled outside, and when you looked for Ypotryll, he was gone. You immediately thought of his enemies, the other landowners.": "你没时间细想。外面传来引擎的轰鸣。你转头去找伊普特里尔，他已经不见了。你立刻想起他的敌人，那些跟他一样有地产的人。"
+    },
+    "1434": {
+      "\"Not them,\" a voice whispered in your mind. \"Something worse. Our Blood is overthrown, my childe. Flee while you can. Meet me…\"": "「不是他们。」一个声音在你脑海里低语，「来的是更糟的东西。我们这一脉完了，我的子嗣。趁还逃得掉，快走。到……来找我。」"
+    },
+    "1436": {
+      "He impressed an image in your mind: a beautiful cabin, deep in the woods, a river nearby shimmering silver in the light of the full moon. He would meet you there. You jumped in Brian's van and": "他把一幅画面印进你脑海。林子深处有座漂亮的小木屋，近旁的河水泛着满月的银光。他会在那儿等你。你跳上布莱恩的厢式车，",
+      "fled with ${wolf}": "带着${wolf}逃了",
+      "fled": "逃了"
+    },
+    "1440": {
+      "You had to learn on the road, though your sire had spoken truly: your time with Brian had been one big lesson. You knew how to hide from the sun, how to feed, how to avoid attention. Or at least you could figure it out.": "你只能边逃边学，但你的尊长说对了。跟布莱恩相处的日子，本来就是一堂长课。怎么躲阳光、怎么觅食、怎么避人耳目，你多少都知道。再不济，也能自己摸索出来。"
+    },
+    "1442": {
+      "followed signs and rumors for a month, until you found the cabin at the Colorado-New Mexico border. It was a decaying ruin, the river choked with corpses in the yellow light of a gibbous moon. Your sire was dead—nothing remained but a crumbling skeleton, though you recognized the rings. They were all dead: a dozen of your clan, locked in bloody conflict, their bodies torn and mutilated. Animals—some of them former servants—pawed at the bodies. Something had compelled Clan Ravnos to destroy itself. Whatever Brian and his master had feared for so many years had come…and gone. It had not glanced your way.": "循着痕迹，打听了整整一个月，终于在科罗拉多州与新墨西哥州交界处找到了小屋。屋子已经腐朽坍塌。昏黄的盈凸月下，尸体堵塞了河道。你的尊长死了，只剩一具正在崩解的骨架，不过你认得那些戒指。他们全死了。十来个同族至死还在互相厮杀，尸体被撕得支离破碎。几头野兽用爪子扒拉着尸身，有些原来是他们的仆从。有什么东西逼得雷弗诺自相残杀。布莱恩和他主人畏惧了多年的东西终于来了……又走了，连看也没看你一眼。"
+    },
+    "1446": {
+      "I sought new bodies for Ypotryll, relying on charm, research, and occult flim-flam to lure people in.": "我替伊普特里尔物色新的肉身，靠交际手腕、调查和神神叨叨的把戏把人引过来。"
+    },
+    "1796": {
+      "I am Ministry.": "我是教团的一员。"
+    },
+    "3085": {
+      "Vane.": "韦恩。"
+    },
+    "3094": {
+      "Pyre.": "派尔。"
+    },
+    "3104": {
+      "No, go back.": "不，重新选。"
+    },
+    "3110": {
+      "wolf was a terrifying specimen, but unlike your sire's whelps, you could speak and think and had enough sense to find a collar for ${wolf_him_her} so people would mistake ${wolf_him_her} for a dog. Then, perhaps to remind yourself of what you had lost, you gave your wolf a name.": "这头狼看着相当吓人。可你跟尊长那些崽子不一样，你会说话，会动脑筋，还知道给${wolf_him_her}套个项圈，好让人以为${wolf_him_her}只是条狗。后来，兴许是为了记住自己失去的东西，你给狼起了个名字。"
+    },
+    "3112": {
+      "You named ${wolf_him_her}—": "${wolf_him_her}的名字叫——"
+    },
+    "1784": {
+      "The Ministry. Ruthless vice-dealing cultists who have recently shed their skin to present themselves as intermediaries and problem-solvers.": "教团。一群买卖恶欲、行事狠辣的信徒。最近才蜕了层皮，如今以牵线搭桥、替人解难的面目示人。"
+    },
+    "2478": {
+      "The Gangrel are the Clan of Beasts, and after you left your sire, you found yourself drawn to the desert. You almost died there, from the sun, Hunger, and the things that hunt Kindred in the wastelands beyond the city lights, but one night you heard something calling in your thoughts. And soon you found its source—a lobo, a lone wolf with far too much cunning in its eyes.": "冈格罗是野兽氏族。离开尊长以后，你发现自己总想往沙漠里去。阳光、饥渴，还有那些在城灯照不到的荒地猎杀血族的东西，几乎让你死在那里。直到有一晚，你听见脑海中有什么在唤你。你很快找到了源头。一头离群的狼，眼睛机灵得叫人心惊。"
+    },
+    "2564": {
+      "The last few years have been long and hard, but you've always had a companion. You remember the night you found your lobo.  Revealed as a monster after a botched job, you fled deep into the desert. You felt your Blood shifting and did not know why, until suddenly you saw the magnificent creature. The wolf was a—": "这几年又长又苦，但你总有个伴。你记得找到那头狼的夜晚。一次差事砸了，你暴露了怪物的真面目，逃进了沙漠深处。你感觉体内的绯血在变，却说不清为什么。直到突然看见那头威风凛凛的狼。它是——"
+    }
+  },
+  "date_calculator.txt": {
+    "5": {
+      "Night of": "入夜日期："
+    },
+    "23": {
+      "December 9.": "12 月 9 日。"
+    },
+    "25": {
+      "Sunrise: 7:13 a.m.": "日出时间：07:13。"
+    },
+    "27": {
+      "December 14.": "12 月 14 日。"
+    },
+    "29": {
+      "Sunrise: 7:17 a.m.": "日出时间：07:17。"
+    }
+  },
+  "startup.txt": {
+    "1405": {
+      "Successfully end the game with maximum Masquerade": "以满格的避世戒律通关"
     }
   }
 }

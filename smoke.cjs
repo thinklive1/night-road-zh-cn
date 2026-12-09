@@ -147,6 +147,14 @@ const server = http.createServer(async (request, response) => {
           band: await expand('7_halfway_to_dawn', 1179, {humanity: 2}, 'prose'),
           industrial: await expand('7_halfway_to_dawn', 1179, {humanity: 1}, 'prose'),
           lampago: await expand('8_biosphere', 3909, {julian_rel: 'hostile'}, 'prose'),
+          wolfEscape: await expand('1_just_getting_by', 1436, {animalism: 1, wolf: '瓦尔格'}, 'prose'),
+          loneEscape: await expand('1_just_getting_by', 1436, {animalism: 0, wolf: '瓦尔格'}, 'prose'),
+          injured: await expand('choicescript_stats', 63, {agg: false}, 'prose'),
+          aggravated: await expand('choicescript_stats', 61, {agg: true}, 'prose'),
+          auctionGoal: await expand('auction', 4552, {}, 'prose'),
+          auctionTwoGoals: await expand('auction', 4624, {brian: '洛梅奥', minister: '爱德华'}, 'prose'),
+          labArgument: await expand('8_biosphere', 3839, {ophelia_alive: false}, 'prose'),
+          labArgumentSingular: await expand('8_biosphere', 3839, {ophelia_alive: true}, 'prose'),
           shadow: await expand('9_club', 1738, {obob: '[Oblivion]'}, 'choice'),
           invisible: await expand('9_club', 1738, {obob: '[Obfuscate]'}, 'choice'),
         };
@@ -179,6 +187,15 @@ const server = http.createServer(async (request, response) => {
       assert.match(dialogue.lampago, /新任图森亲王.*追捕我。」$/);
       assert.match(dialogue.shadow, /暗影.*【湮灭术】/);
       assert.match(dialogue.invisible, /眼前消失.*【匿踪术】/);
+      assert.match(dialogue.wolfEscape, /带着瓦尔格逃了。$/);
+      assert.match(dialogue.loneEscape, /厢式车，\s*逃了。$/);
+      assert.doesNotMatch(dialogue.loneEscape, /瓦尔格/);
+      assert.match(dialogue.injured, /你\s*受了伤。$/);
+      assert.match(dialogue.aggravated, /难以愈合的恶化伤害。$/);
+      assert.match(dialogue.auctionGoal, /竞价抬过 50,000 美元/);
+      assert.match(dialogue.auctionTwoGoals, /洛梅奥和爱德华.*拍卖师/);
+      assert.match(dialogue.labArgument, /杀了我\s*好几个朋友！?」$/);
+      assert.match(dialogue.labArgumentSingular, /杀了我\s*一个朋友！?」$/);
       assert.deepEqual(errors, []);
       console.log('Renderer smoke passed: opening, stats, reviewed scene choices, companion, clan and Oblivion branches.');
     } catch (error) {
