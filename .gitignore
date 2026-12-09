@@ -1,0 +1,5 @@
+.deps/
+.model/
+__pycache__/
+work/
+dist/

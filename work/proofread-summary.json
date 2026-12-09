@@ -1,0 +1,21 @@
+{
+  "unique_source_units": 33106,
+  "new_translation_candidates": 31097,
+  "passes": {
+    "meaning": {
+      "keep": 12324,
+      "check": 18681,
+      "edit": 2101
+    },
+    "voice": {
+      "keep": 10570,
+      "check": 3569,
+      "edit": 18967
+    },
+    "consistency": {
+      "keep": 26258,
+      "check": 4480,
+      "edit": 2368
+    }
+  }
+}
