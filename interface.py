@@ -106,6 +106,37 @@ function nightRoadDisplayValue(variable, value, following) {
         const honorifics = {sir: "先生", "ma'am": "女士", um: "呃"};
         if (hasOwn.call(honorifics, value)) return honorifics[value];
     }
+    if (variable === "ghoul") {
+        const companions = {Elena: "埃琳娜", "Raúl": "劳尔", Vani: "瓦妮"};
+        if (hasOwn.call(companions, value)) return companions[value];
+    }
+    if (variable === "sire" && value === "Invidia Caul") return "因维迪娅·考尔";
+    if (variable === "miguel_death") {
+        const locations = {
+            "Camp Scheffler": "谢夫勒营", "Kiowa Xenogenetics": "基奥瓦异种遗传研究所",
+            "St. Basil's": "圣巴西尔医院"
+        };
+        if (hasOwn.call(locations, value)) return locations[value];
+    }
+    if (variable === "suit") {
+        const garments = {suit: "西装", dress: "长裙"};
+        if (hasOwn.call(garments, value)) return garments[value];
+    }
+    if (variable === "sword_sheathed") {
+        const actions = {"sword sheathed": "拔剑", "gun holstered": "拔枪"};
+        if (hasOwn.call(actions, value)) return actions[value];
+    }
+    if (variable === "weapon_threaten") {
+        const gestures = {
+            "I look as ruthless as I can": "我摆出一副凶狠的样子",
+            "Raúl and I look as dangerous as we can": "我和劳尔摆出一副不好惹的样子",
+            "I make sure she can see my sword": "我让她看清我手里的剑",
+            "I make sure she can see my sword and Raúl's hatchet": "我让她看清我的剑和劳尔的手斧",
+            "I make sure she can see my pistol": "我让她看清我手里的枪",
+            "I make sure she can see my pistol and Raúl's Magnum": "我让她看清我的手枪和劳尔的马格南手枪"
+        };
+        if (hasOwn.call(gestures, value)) return gestures[value];
+    }
     if (/^(?:\w+_)?man_woman$/.test(variable)) {
         const people = {
             man: "男人", woman: "女人", person: "当事人",
@@ -142,6 +173,12 @@ function nightRoadDisplayValue(variable, value, following) {
         const attributes = {STR: "力量", DEX: "敏捷", COM: "镇定"};
         if (hasOwn.call(attributes, value)) return attributes[value];
     }
+    if (/^(?:awareness|intimidation|investigation|streetwise)_stat$/.test(variable)) {
+        const skills = {Awareness: "警觉", Intimidation: "威吓", Investigation: "调查", Streetwise: "街头门道"};
+        if (hasOwn.call(skills, value)) return skills[value];
+        const lower = /^lower of (\w+) and Subterfuge$/.exec(value);
+        if (lower && hasOwn.call(skills, lower[1])) return skills[lower[1]] + "与欺瞒取较低值";
+    }
     return value;
 }
 
@@ -152,7 +189,12 @@ function nightRoadDisplayValue(variable, value, following) {
             content = content.replace(line_expansion, r'    line = this.replaceVariables(line.replace(/^\s*/, ""), true);', 1)
             content = content.replace(variable_expansion, 'Scene.prototype.replaceVariables = function (line, display) {', 1)
             content = content.replace(branch_expansion, '      value = this.replaceVariables(value, display);', 1)
-            content = content.replace(variable_value, variable_value + '''
+            # The camp's intimidation hint also passes through option validation before display.
+            content = content.replace(variable_value, '''
+      if (this.name === "5_migrant_camp" && body.trim() === "intimidation_skill") {
+        body = "intimidation_stat";
+      }
+''' + variable_value + '''
       if (display) value = nightRoadDisplayValue(body.trim(), value, line.substring(closingCurly + 1));''', 1)
         changes[name] = content.encode('utf8')
     css = 'deploy/style.css'

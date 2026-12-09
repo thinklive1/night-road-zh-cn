@@ -1,8 +1,8 @@
 # 吸血鬼：避世潜藏 — 夜路 · 简体中文汉化工程
 
-适用于 Steam App 1290270。工程从本地 Steam 版读取原文，以独立的覆盖包交付。当前为 `0.4.3-preview`。基础译稿覆盖正文、对话、选项、规则说明及 DLC 文本，33,106 个不同文本片段经过三轮机辅校读。`manifest.json` 记录原版哈希、覆盖范围和复核数量。
+适用于 Steam App 1290270。工程从本地 Steam 版读取原文，以独立的覆盖包交付。当前为 `0.4.9-preview`。基础译稿覆盖正文、对话、选项、规则说明及 DLC 文本，33,106 个不同文本片段经过三轮机辅校读。`manifest.json` 记录原版哈希、覆盖范围和复核数量。
 
-这一版对照 Steam 原文重校了部分人物对白、选项和条件分支，包括雷弗诺身世、多芙追述旧亲王、朱利安解释 2100 计划，以及基娅拉委托的拍卖任务。项目术语沿用既有术语表，并补充了拍卖会和零号生物圈中反复出现的用词。主要人物的说话方式见 `voice-guide.md`。其余机辅稿仍有待逐段复核。
+这一版对照 Steam 原文复核了雷弗诺、诺斯费拉图、勒森布拉、教团和卡提夫的出身，以及角色创建后的氏族律能与弱点说明。修正了魔宴败亡、赛特信徒改名、卡提夫技能选单，以及布莱恩制作银杯的描述。逐场景进度见工程中的 `review-progress.md`。
 
 ## 译文与术语
 
@@ -27,6 +27,15 @@
 - [TROW 第五版氏族介绍与血兽用词](https://trow.cc/board/showtopic=52434&pid=218358&st=15)
 - [TROW 第六版测试资料中的尸妖](https://trow.cc/board/showtopic=54185)
 - [TROW《死灵：湮灭》词释](https://trow.cc/board/showtopic=16983)
+- [TROW《吸血鬼：避世潜藏》奇术与氏族译稿](https://trow.cc/board/showtopic=5520) · [十三氏族](https://trow.cc/board/showtopic=28158)
+- [TROW《死灵：灵恸湮灭》二十周年版词释](https://trow.cc/board/showtopic=51499)
+- [TROW《火焚战争》译稿](https://trow.cc/board/showtopic=52982)
+- [TROW《薄血之年代》角色创建译稿](https://trow.cc/board/showtopic=52005)
+- [TROW《法师：飞升》二十周年版巫龙译稿](https://trow.cc/board/showtopic=51447)
+- [美国人事管理局的 GS 职级说明](https://www.opm.gov/policy-data-oversight/pay-leave/pay-systems/general-schedule/)
+- [通用汽车 Geo Tracker 档案](https://news.chevrolet.com/content/dam/company/no_search/heritage-archive-docs/vehicle-information-kits/geo/1993-GEO-Tracker.pdf)
+- [《伊朗百科全书》波斯波利斯条目](https://www.iranicaonline.org/articles/persepolis/)
+- [上古西亚的楔形文字与胡里安语](https://culture.people.com.cn/n1/2019/1125/c1013-31472086.html)
 
 ## 全文重译与复核
 
@@ -34,24 +43,24 @@
 
 底稿使用混元翻译模型，机辅校读使用 Qwen3.5-9B。两套服务只监听本机。逐条对照确认的译文保存在 `reviewed.json` 和 `reviewed-by-line.json`，机辅校读的建议单独保存。 [混元模型](https://modelscope.cn/models/Tencent-Hunyuan/HY-MT1.5-1.8B-GGUF) · [Qwen3.5-9B 的 GGUF 版本](https://huggingface.co/unsloth/Qwen3.5-9B-GGUF)
 
-每轮校读完毕后，分别查看 `work/proofread-meaning.jsonl`、`work/proofread-voice.jsonl` 和 `work/proofread-consistency.jsonl`。带 `check` 标记的条目需要再核对。三个校读快照齐全时，可通过 `python -X utf8 project.py build '<原版 app.asar>' --proofread` 构建至 `dist/0.4.3-preview/`。
+每轮校读完毕后，分别查看 `work/proofread-meaning.jsonl`、`work/proofread-voice.jsonl` 和 `work/proofread-consistency.jsonl`。带 `check` 标记的条目需要再核对。三个校读快照齐全时，可通过 `python -X utf8 project.py build '<原版 app.asar>' --proofread` 构建至 `dist/0.4.9-preview/`。
 
 ## 从本地 Steam 版构建
 
-在工程目录运行，`<原版 app.asar>` 指向游戏目录 `resources/app.asar`。
+在工程目录运行。已装汉化时，`<原版 app.asar>` 指向游戏目录的 `resources/app.asar.night-road-zh-cn-original`。
 
 ```powershell
 python -X utf8 project.py export '<原版 app.asar>'
 python -X utf8 project.py build '<原版 app.asar>'
 ```
 
-`project.py` 同步生成 `.txt` 与 `.txt.json`，保留原版的 ChoiceScript 标签、存档校验值、条件表达式和行号。`interface.py` 处理显示标签与动态称谓。加上 `--proofread` 会构建当前版本，补丁位于 `dist/0.4.3-preview/NightRoad-zh-CN-overlay.zip`。同目录的 `app.asar` 用于本机验证。
+`project.py` 同步生成 `.txt` 与 `.txt.json`，保留原版的 ChoiceScript 标签、存档校验值、条件表达式和行号。`interface.py` 处理显示标签与动态称谓。加上 `--proofread` 会构建当前版本，补丁位于 `dist/0.4.9-preview/NightRoad-zh-CN-overlay.zip`。同目录的 `app.asar` 用于本机验证。
 
 需要复现自动初译时，可准备 [OPUS-MT 英中模型的 CTranslate2 版本](https://huggingface.co/Zoowr/opus-mt-en-zh-ct2-int8/tree/ab1bacf09e2b2666025328d0dbf109503df2cf95)，将模型文件放到 `.model/`，安装 `ctranslate2` 和 `sentencepiece`，再使用 `python draft.py --device cpu`。模型在本地运行。
 
 ## 安装和恢复
 
-在 `dist/0.4.3-preview/` 里打开 PowerShell，确保 `installer.py`、`asar.py` 和覆盖包 ZIP 在同一目录。只下载 ZIP 时，可从 ZIP 中取出这两个脚本，放在 ZIP 旁边。先退出游戏，再执行其中一条命令。安装时会校验版本并备份原版 `app.asar`。
+在 `dist/0.4.9-preview/` 里打开 PowerShell，确保 `installer.py`、`asar.py` 和覆盖包 ZIP 在同一目录。只下载 ZIP 时，可从 ZIP 中取出这两个脚本，放在 ZIP 旁边。先退出游戏，再执行其中一条命令。安装时会校验版本并备份原版 `app.asar`。
 
 ```powershell
 python -X utf8 installer.py install '<Night Road 游戏根目录>'

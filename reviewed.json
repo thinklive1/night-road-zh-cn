@@ -2326,5 +2326,18 @@
   "Everything checks out, so you head to a pay phone with a number you've been given and make tentative contact with someone at the University of Arizona. After conversing with a few muffled voices (and dropping off a few wads of bills), you're given": "既然都没问题，你找了部付费电话，拨通别人给你的号码，试着和亚利桑那大学里的人搭上线。你跟几个压低嗓音的人聊了聊，又付了几沓钞票，总算拿到一个",
   "to the university, you keep scanning for tails, but it looks clear. You": "去大学，一路留神有没有人跟踪。看来没有。你",
   "head inside, then track down the specific location inside the university's anthropology building.": "进了楼，顺利找到了人类学楼里说好的地点。",
-  "The ${prey} died in a convenient place for you to work.": "那名${prey}碰巧死在一个方便你处理尸体的地方。"
+  "The ${prey} died in a convenient place for you to work.": "那名${prey}碰巧死在一个方便你处理尸体的地方。",
+  "One Health Level.": "恢复一格生命值。",
+  "You partially mend your injuries.": "你身上的伤愈合了一部分。",
+  "Fully.": "恢复全部生命值。",
+  "You completely mend your injuries.": "你的伤完全愈合了。",
+  "Don't mend.": "暂不愈伤。",
+  "Two Health Levels.": "恢复两格生命值。",
+  "Three Health Levels.": "恢复三格生命值。",
+  "Four Health Levels.": "恢复四格生命值。",
+  "completely": "彻底",
+  "partially": "部分",
+  "mend your injuries.": "治好了身上的伤。",
+  "Five Health Levels.": "恢复五格生命值。",
+  "Your Beast rises.": "你的心兽苏醒了。"
 }
