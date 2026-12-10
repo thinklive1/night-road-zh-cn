@@ -16,7 +16,7 @@ from asar import Asar
 ROOT = Path(__file__).resolve().parent
 WORK = ROOT / 'work'
 VERSION = '0.3.0-preview'
-PROOFREAD_VERSION = '0.4.9-preview'
+PROOFREAD_VERSION = '0.4.39-preview'
 DIST = ROOT / 'dist' / VERSION
 SCENES = 'deploy/scenes/'
 CHINESE = re.compile(r'[\u3400-\u9fff]')
@@ -50,7 +50,9 @@ DISPLAY_FRAGMENTS = {
     'I': '我', "I'm": '我', '"I': '「我', '"I…"': '「我……」', '"I\'m': '「我', '. I': '。我',
     '${first_next}, I': '${first_next}，我', '"${name}, I': '「${name}，我',
     'I ${fight_ready}.': '我${fight_ready}。', 'A': '一', 'a': '一',
+    '11.': '11 日夜。', '18.': '18 日夜。', '25.': '25 日夜。',
     '.': '。', '."': '。」',
+    '${clan_slur},"': '${clan_slur}。」', '${false_clan_slur},"': '${false_clan_slur}。」',
     "'s": '的', "${name}'s ${car_short}": '${name}的${car_short}',
     "${ghoul}'s ${ghoul_car_short}": '${ghoul}的${ghoul_car_short}',
     "${he_she}'s": '${he_she}', "$!{he_she}'s": '$!{he_she}',

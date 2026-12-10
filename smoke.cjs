@@ -165,6 +165,57 @@ const server = http.createServer(async (request, response) => {
       await advance.click();
       assert.match(await text.innerText(), /技能点：5/);
 
+      for (const [eagle, name] of [['eagle', '鹰'], ['famulus', '血兽']]) {
+        await openScene('1_just_getting_by', '*label use_presence', {
+          clan: 'Brujah', presence: 0, eagle, wolf: 'undetermined',
+        });
+        await text.getByText(/你发现一扇开着的窗/).waitFor();
+        const dawnText = await text.innerText();
+        assert.ok(dawnText.includes(name + '不再碍事。'));
+        assert.match(dawnText, /冒烟了.*挤进窗户.*爬离窗洞/);
+      }
+
+      for (const useOpenWindow of [true, false]) {
+        await openScene('2_into_the_sunset', '你的手已经能动了', {
+          clan: 'Lasombra', use_open_window: useOpenWindow,
+          has_wolf: useOpenWindow, wolf: '乌影',
+        });
+        await choice('非二元性别者。').waitFor();
+        const stationText = await text.innerText();
+        assert.match(stationText, /碎玻璃照出了\s*扭曲的\s*倒影/);
+        if (useOpenWindow) {
+          assert.match(stationText, /掀开冰柜盖/);
+          assert.match(stationText, /乌影四处巡视/);
+        } else {
+          assert.match(stationText, /桌子和墙之间的窄缝/);
+          assert.doesNotMatch(stationText, /乌影四处巡视/);
+        }
+      }
+
+      for (const [leadership, witnesses] of [[3, '一个女人'], [1, '两个女人']]) {
+        await openScene('2_into_the_sunset', '光靠撬棍可挡不住这种怪物', {
+          clan: 'Brujah', em: true, charisma: 2, leadership, penitent: 50,
+          materialist: 50, has_wolf: false, restriction: 'undetermined',
+        }, {
+          abuela_alive: true, wight_alive: true, use_flare: false, outside: false,
+          woman_carried_away: false, claws_out: false, fangs_out: false,
+        });
+        const flare = choice('我冲那年轻男人喊道');
+        assert.match(await flare.innerText(), /信号棒.*【魅力\+领导】/);
+        await flare.click();
+        await advance.click();
+        await text.getByText(/信号棒.*红/).waitFor();
+        await advance.click();
+        await text.getByText(new RegExp('怪物杀了\\s*' + witnesses)).waitFor();
+      }
+
+      await openScene('3_eagle_prince', '*label approach_prince', {
+        clan: 'Caitiff', false_clan: 'Tremere', false_clan_slur: 'Usurper',
+        cleaned_up: true, has_wolf: false, name: '测试角色',
+      });
+      await choice('先付钱，下水道老鼠。').waitFor();
+      assert.match(await text.innerText(), /资料拿来，\s*篡位者。\s*」?\s*那位诺斯费拉图/);
+
       // Expand both sides of the edited conditions with the game's own interpreter.
       const dialogue = await page.evaluate(async () => {
         const scenes = new Map();
@@ -186,6 +237,130 @@ const server = http.createServer(async (request, response) => {
           return scene.replaceVariables(source, mode === 'choice');
         };
         return {
+          hospitalDominate: await expand('4_hospital', 323, {}, 'choice'),
+          hospitalBribeNosferatu: await expand('4_hospital', 576, {clan: 'Nosferatu', em: true}, 'choice'),
+          hospitalZooCombat: await expand('4_hospital', 1250, {
+            em: true, hecata_hunt_desc: 'Combat', hecata_hunt_skill: 4, combat: 4,
+          }, 'choice'),
+          hospitalZooSurvival: await expand('4_hospital', 1250, {
+            em: true, hecata_hunt_desc: 'Survival', hecata_hunt_skill: 3, combat: 4,
+          }, 'choice'),
+          hospitalOfferBrujah: await expand('4_hospital', 1594, {clan: 'Brujah', name: '测试角色'}, 'prose'),
+          hospitalOfferLasombra: await expand('4_hospital', 1594, {clan: 'Lasombra', name: '测试角色'}, 'prose'),
+          hospitalHungerBargain: await expand('4_hospital', 1650, {em: true, hunger_penalty: -1}, 'choice'),
+          hospitalPayment: await expand('4_hospital', 1662, {extra_wealth: 1500}, 'prose'),
+          hospitalCharm: await expand('4_hospital', 1673, {em: true, clean_up_indicator: 'CHA'}, 'choice'),
+          hospitalManipulate: await expand('4_hospital', 1673, {em: true, clean_up_indicator: 'MAN'}, 'choice'),
+          hospitalRavnosGarage: await expand('4_hospital', 1645, {
+            ravnos_solution_desc: 'looking for abandoned garages outside of town where I can park my ${car_type}',
+          }, 'choice'),
+          hospitalElenaAndWolf: await expand('4_hospital', 1882, {has_wolf: true, wolf: '影子'}, 'prose'),
+          hospitalElenaAlone: await expand('4_hospital', 1882, {has_wolf: false}, 'prose'),
+          hospitalShadowGuard: await expand('4_hospital', 2240, {obob: '[Oblivion]'}, 'choice'),
+          hospitalVanisResearch: await expand('4_hospital', 2263, {
+            clan: 'Lasombra', ghoul: 'Vani', has_laptop: true, em: true,
+          }, 'choice'),
+          hospitalSoloResearch: await expand('4_hospital', 2263, {
+            clan: 'Brujah', ghoul: 'undetermined', has_laptop: false, em: true,
+          }, 'choice'),
+          hospitalWithGhoul: await expand('4_hospital', 2294, {ghoul: 'Vani', em: true}, 'choice'),
+          hospitalParkingPhotos: await expand('4_hospital', 2568, {
+            ghoul: 'Elena', car_short: 'Honda', ghoul_car_short: 'Datsun',
+          }, 'prose'),
+          hospitalTailPickup: await expand('4_hospital', 2448, {car_type: 'truck'}, 'prose'),
+          morgueImmediate: await expand('4_hospital', 2713, {earlier: 'a minute'}, 'prose'),
+          morgueAfterFeeding: await expand('4_hospital', 2721, {earlier: 'an hour'}, 'prose'),
+          morgueAutopsyWithVani: await expand('4_hospital', 2768, {ghoul: 'Vani', em: true}, 'choice'),
+          morgueInvestigateWithRaul: await expand('4_hospital', 2976, {
+            ghoul: 'Raúl', em: true, investigate_indicator: 'RES',
+          }, 'choice'),
+          morgueInvestigateWithoutRaul: await expand('4_hospital', 2976, {
+            ghoul: 'undetermined', em: true, investigate_indicator: 'INT',
+          }, 'choice'),
+          hospitalDates: await Promise.all([3191, 3196, 3200].map(
+            line => expand('4_hospital', line, {}, 'prose'),
+          )),
+          hospitalDoctorWithElena: await expand('4_hospital', 3335, {
+            em: true,
+            dress_up: "Elena and I will just act like doctors to gain access. It'll take composure and persuasion, and I'll need to know a few medical terms, but I'm sure Elena can steal the outfits",
+          }, 'choice'),
+          hospitalDoctorSolo: await expand('4_hospital', 3335, {
+            em: false,
+            dress_up: "I can just act like a doctor to gain access. It'll take total composure and persuasion, and ideally some basic medical training, but Pattermuster has an outfit for me",
+          }, 'choice'),
+          hospitalWolfWithSingularThey: await expand('4_hospital', 3558, {
+            wolf_he_she: 'they', wolf_him_her: 'them',
+          }, 'prose'),
+          hospitalPattermusterPraise: await expand('4_hospital', 3753, {
+            name: '测试角色', clan: 'Tremere', boy_girl: 'kid',
+          }, 'prose'),
+          hospitalPattermusterChilde: await expand('4_hospital', 3753, {
+            name: '测试角色', clan: 'Brujah', boy_girl: 'girl',
+          }, 'prose'),
+          hospitalLeaveWithVani: await expand('4_hospital', 6969, {
+            ghoul_in_office: true, ghoul: 'Vani', ghoul_him_her: 'her',
+          }, 'prose'),
+          duelSword: await expand('4_hospital', 4076, {em: true}, 'choice'),
+          duelShadow: await expand('4_hospital', 4081, {clan: 'Brujah', tentacles_active: true}, 'prose'),
+          duelWolfEscape: await expand('4_hospital', 4366, {animalism: 1, wolf: '灰牙'}, 'prose'),
+          duelFangs: await expand('4_hospital', 4421, {beast_form: true}, 'choice'),
+          duelSerpentEscape: await expand('4_hospital', 4799, {
+            beast_form: false, serpentis: true, protean_animal: 'snake',
+          }, 'choice'),
+          duelCoyoteEscape: await expand('4_hospital', 4799, {
+            beast_form: false, serpentis: false, protean_animal: 'wolf',
+          }, 'choice'),
+          duelReturnToHuman: await expand('4_hospital', 4799, {
+            beast_form: true, serpentis: true, protean_animal: 'snake',
+          }, 'choice'),
+          duelLaterDistraction: await expand('4_hospital', 5127, {first_next: 'Next'}, 'choice'),
+          hospitalBackToHuman: await expand('4_hospital', 6129, {
+            first_next: 'First', normal_form: 'so I can use my gun', masquerade_already_blown: true,
+          }, 'choice'),
+          hospitalDrivingResolve: await expand('4_hospital', 6448, {
+            em: true, drive_stat_desc: 'RES', car_type: 'truck',
+          }, 'choice'),
+          hospitalHaven: await expand('4_hospital', 5324, {haven: 'penthouse'}, 'prose'),
+          hospitalBag: await expand('4_hospital', 6619, {bag: 'duffel bag'}, 'prose'),
+          pawnGunQuote: await expand('3_eagle_prince', 2169, {gun_cost: 300}, 'prose'),
+          pawnBmwWolf: await expand('3_eagle_prince', 2362, {
+            has_wolf: true, wolf: '影子', wolf_his_her: 'her',
+          }, 'prose'),
+          pawnHondaSolo: await expand('3_eagle_prince', 2326, {has_wolf: false}, 'prose'),
+          julianMentor: await expand('3_eagle_prince', 2534, {
+            mentor: 'my mentor because my sire was gone',
+          }, 'choice'),
+          julianThreat: await expand('3_eagle_prince', 2486, {
+            kill_julian: 'rip your head off',
+          }, 'choice'),
+          julianRawThreat: await expand('3_eagle_prince', 2486, {
+            kill_julian: 'rip your head off',
+          }),
+          elysiumFee: await expand('3_eagle_prince', 1314, {extra_wealth: 300}, 'prose'),
+          elysiumPayHim: await expand('3_eagle_prince', 1328, {he_she: 'he'}, 'prose'),
+          hunterWithSire: await expand('3_eagle_prince', 1409, {
+            clan: 'Ventrue', useful_sire: true, sire: 'Elin Olivecrona',
+          }, 'prose'),
+          pawnHat: await expand('3_eagle_prince', 2030, {hat: 'old snapback'}, 'prose'),
+          pawnOutfit: await expand('3_eagle_prince', 2067, {
+            clan: 'Lasombra', outfit: "courier's outfit",
+          }, 'prose'),
+          pawnRawOutfit: await expand('3_eagle_prince', 2067, {
+            clan: 'Lasombra', outfit: "courier's outfit",
+          }),
+          pawnGearDiscount: await expand('3_eagle_prince', 2099, {}, 'prose'),
+          pawnCarDiscount: await expand('3_eagle_prince', 2101, {}, 'prose'),
+          princeNoFace: await expand('3_eagle_prince', 372, {insult: 'Skull Face'}, 'choice'),
+          princeClan: await expand('3_eagle_prince', 1087, {false_clan: 'Toreador'}, 'prose'),
+          princeRawClan: await expand('3_eagle_prince', 1087, {false_clan: 'Toreador'}),
+          princeHuntingPreference: await expand('3_eagle_prince', 895, {restriction: 'older women'}, 'prose'),
+          princeFlirt: await expand('3_eagle_prince', 867, {
+            clan: 'Nosferatu', lettow_partner: "there's a Mrs. Prince of Tucson",
+          }, 'choice'),
+          wightEscapeWithWolf: await expand('2_into_the_sunset', 1173, {has_wolf: true}, 'prose'),
+          wightEscapeAlone: await expand('2_into_the_sunset', 1173, {has_wolf: false}, 'prose'),
+          wightBloodVentrue: await expand('2_into_the_sunset', 1275, {clan: 'Ventrue'}, 'choice'),
+          wightBloodOther: await expand('2_into_the_sunset', 1275, {clan: 'Brujah'}, 'choice'),
           suitMirror: await expand('examine', 112, {suit: 'dress'}, 'prose'),
           suitPrice: await expand('examine', 114, {clan: 'Nosferatu', suit_cost: 340}, 'prose'),
           miguelPrompt: await expand('learn_about_race', 16, {miguel_death: "St. Basil's"}, 'choice'),
@@ -224,7 +399,90 @@ const server = http.createServer(async (request, response) => {
           withoutElena: await expand('5_migrant_camp', 1549, {ghoul: 'undetermined'}, 'prose'),
           band: await expand('7_halfway_to_dawn', 1179, {humanity: 2}, 'prose'),
           industrial: await expand('7_halfway_to_dawn', 1179, {humanity: 1}, 'prose'),
+          caughtSpy: await expand('7_halfway_to_dawn', 1735, {spy_caught: 'caught', em: true}, 'choice'),
+          merelySearched: await expand('7_halfway_to_dawn', 1735, {spy_caught: 'looked for', em: true}, 'choice'),
+          julianFarewell: await expand('7_halfway_to_dawn', 340, {
+            julian_romance: 'reciprocated', name: '测试角色',
+          }, 'prose'),
+          ranchOffRoad: await expand('6_ranch', 278, {
+            regular_animal: false, car_type: '轿车', em: true,
+          }, 'choice'),
           lampago: await expand('8_biosphere', 3909, {julian_rel: 'hostile'}, 'prose'),
+          biosphereNadia: await expand('8_biosphere', 305, {
+            underling: 'Nadia', underling_he_she: 'she', underling_his_her: 'her', other_car: 'Nissan',
+          }, 'prose'),
+          biosphereKase: await expand('8_biosphere', 305, {
+            underling: 'Kase', underling_he_she: 'he', underling_his_her: 'his', other_car: 'Honda',
+          }, 'prose'),
+          biosphereResearcher: await expand('8_biosphere', 712, {
+            clan: 'Nosferatu', researcher: 'Vani and I are ecologists', lie_desc: 'Technology', em: true,
+          }, 'choice'),
+          biosphereComputer: await expand('8_biosphere', 1615, {ghoul: 'Vani', em: true}, 'choice'),
+          biosphereRope: await expand('8_biosphere', 6025, {ophelia_alive: false}, 'prose'),
+          biospherePrey: await expand('8_biosphere', 2917, {
+            which_target: 'Is there any way I can target @{paul_alive Paul or|} Antonio', paul_alive: true,
+          }, 'choice'),
+          biosphereSurvivingPrey: await expand('8_biosphere', 2917, {
+            which_target: 'Is there any way I can target @{paul_alive Paul or|} Antonio', paul_alive: false,
+          }, 'choice'),
+          clubStreetwise: await expand('9_club', 336, {
+            ghoul: 'Elena', clan: 'Nosferatu', em: true,
+          }, 'choice'),
+          clubMillicentKnown: await expand('9_club', 1031, {met_millicent_here: true}, 'prose'),
+          clubMillicentUnknown: await expand('9_club', 1031, {met_millicent_here: false}, 'prose'),
+          clubVaniIntroduction: await expand('9_club', 1138, {
+            ghoul: 'Vani', ghoul_himself_herself: 'herself',
+          }, 'prose'),
+          clubLibraryEscape: await expand('9_club', 577, {library_car: 'Impala'}, 'prose'),
+          clubToreadorBlood: await expand('9_club', 1454, {
+            clan: 'Ventrue', himself_herself: 'themselves',
+          }, 'prose'),
+          clubHecataHunt: await expand('9_club', 3540, {
+            clan: 'Hecata', hecata_clobber_desc: 'Combat', em: true,
+          }, 'choice'),
+          clubStealthHunt: await expand('9_club', 3540, {
+            clan: 'Gangrel', hecata_clobber_desc: 'Clandestine', em: true,
+          }, 'choice'),
+          clubAnimalHunt: await expand('9_club', 3166, {beast_form: true}, 'prose'),
+          clubNadiaSolo: await expand('9_club', 1610, {
+            hack_ghoul: 'I use my @{has_laptop laptop|phone}', has_laptop: false, em: true,
+          }, 'choice'),
+          clubNadiaWithVani: await expand('9_club', 1610, {
+            hack_ghoul: '$!{ghoul} and I use @{has_laptop my laptop and her phone|our phones}',
+            ghoul: 'Vani', has_laptop: true, em: false,
+          }, 'choice'),
+          clubNadiaThreat: await expand('9_club', 1752, {
+            battle_ghoul_i_we: 'we', battle_ghoul: '${ghoul} and I', ghoul: 'Elena', em: false,
+          }, 'choice'),
+          clubNadiaSword: await expand('9_club', 1859, {
+            nadia_drain: "Raúl and I break in and kill her with sword and machete. @{can_drain_nadia I'll drain her if I can, and|Then} we'll",
+            can_drain_nadia: true, em: false,
+          }, 'choice'),
+          clubNadiaBareHands: await expand('9_club', 1959, {
+            nadia_drain_no_sword: 'I break in, kill her with my bare hands, @{can_drain_nadia drain her if I can,|} and',
+            can_drain_nadia: false, em: false,
+          }, 'choice'),
+          clubNadiaShadow: await expand('9_club', 1934, {
+            third_slash: 'wrench the weapon out of her hands with a shadow-tendril',
+          }, 'prose'),
+          biosphereDamagedCache: await expand('8_biosphere', 4721, {
+            cache_damaged: true, cache_damage_desc: 'gunfire appears to have blown apart',
+          }, 'prose'),
+          biosphereIntactCache: await expand('8_biosphere', 4721, {cache_damaged: false}, 'prose'),
+          biospherePersuade: await expand('8_biosphere', 5315, {
+            explorers_his_her: 'her', remainder: 'her', em: true,
+            persuade_intimidate: 'persuade ${remainder} to remain silent, or at least to omit',
+          }, 'choice'),
+          biosphereIntimidate: await expand('8_biosphere', 5315, {
+            explorers_his_her: 'their', remainder: 'them', em: false,
+            persuade_intimidate: 'threaten ${remainder} into remaining silent, or at least into omitting',
+          }, 'choice'),
+          biosphereMailEvidence: await expand('8_biosphere', 5757, {
+            explorers_left: 'Antonio and the others',
+          }, 'choice'),
+          biosphereDoorThreat: await expand('8_biosphere', 3670, {
+            threat_weapon: 'pistol', janet_alive: false, em: true,
+          }, 'choice'),
           wolfEscape: await expand('1_just_getting_by', 1436, {animalism: 1, wolf: '瓦尔格'}, 'prose'),
           loneEscape: await expand('1_just_getting_by', 1436, {animalism: 0, wolf: '瓦尔格'}, 'prose'),
           injured: await expand('choicescript_stats', 63, {agg: false}, 'prose'),
@@ -233,6 +491,31 @@ const server = http.createServer(async (request, response) => {
           auctionTwoGoals: await expand('auction', 4624, {brian: '洛梅奥', minister: '爱德华'}, 'prose'),
           labArgument: await expand('8_biosphere', 3839, {ophelia_alive: false}, 'prose'),
           labArgumentSingular: await expand('8_biosphere', 3839, {ophelia_alive: true}, 'prose'),
+          ranchGuard: await expand('6_ranch', 388, {
+            wolf: '影子', has_wolf: true, ghoul: 'Raúl',
+          }, 'prose'),
+          ranchSmuggle: await expand('6_ranch', 420, {
+            em: true, smuggle_desc: 'Subterfuge',
+          }, 'choice'),
+          ranchClue: await expand('6_ranch', 2178, {
+            em: true, current_clue: "more about the Snow Room and Dr. Caul's cloning work",
+          }, 'choice'),
+          ranchSnowRoom: await expand('6_ranch', 2658, {
+            name: '测试角色', clan: 'Tremere',
+          }, 'prose'),
+          ranchWolfEscape: await expand('6_ranch', 3456, {
+            has_wolf: true, wolf: '影子', beast_form: true, obfuscate_used: false,
+          }, 'prose'),
+          ranchRestoreForm: await expand('6_ranch', 4451, {
+            first_next: '接下来', form: 'form so I have my sword and pistol again',
+          }, 'choice'),
+          ranchEvacuate: await expand('6_ranch', 6487, {rescued_scientists: true}, 'prose'),
+          ranchLivestock: await expand('6_ranch', 7398, {
+            em: true, livestock_desc: 'Survival',
+          }, 'choice'),
+          ranchSleepingTechnician: await expand('6_ranch', 8060, {
+            clan: 'Hecata', prey_man_woman: 'woman', prey_he_she: 'she', prey_his_her: 'her',
+          }, 'prose'),
           tremereHost: await expand('6_ranch', 1042, {clan: 'Tremere'}, 'prose'),
           hecataHost: await expand('6_ranch', 1042, {clan: 'Hecata'}, 'prose'),
           lampagoIntel: await expand('8_biosphere', 6438, {clan: 'Gangrel'}, 'prose'),
@@ -247,6 +530,20 @@ const server = http.createServer(async (request, response) => {
           mendAll: await expand('blood_mend', 95, {max_health: 7, health: 2}, 'choice'),
           mendFive: await expand('blood_mend', 95, {max_health: 7, health: 3}, 'choice'),
           frenzy: await expand('wassail', 18, {}, 'prose'),
+          campPersuasion: await expand('5_migrant_camp', 1156, {millicent_stat_desc: 'MAN', em: true}, 'choice'),
+          campSubterfuge: await expand('5_migrant_camp', 1218, {
+            guard_stat: 2, composure: 2, guard_stat_desc: 'COM', em: true,
+          }, 'choice'),
+          campBribe: await expand('5_migrant_camp', 1907, {ghoul: 'Elena', clan: 'Nosferatu', em: true}, 'choice'),
+          russianAlliance: await expand('5_migrant_camp', 3389, {brujah_stat_desc: 'CHA', em: true}, 'choice'),
+          evacuationChoice: await expand('5_migrant_camp', 3742, {
+            passenger: 'Nilay', ally_vehicle: "Julian's van", has_gun: true, em: true,
+          }, 'choice'),
+          campDogChoice: await expand('5_migrant_camp', 5240, {
+            dog_skill: 3, combat: 3, dog_skill_desc: 'Combat', em: true,
+          }, 'choice'),
+          campCargo: await expand('5_migrant_camp', 4348, {data_dumped: true, visit_storage_facility: false, car_short: '野马'}, 'prose'),
+          finalSunlight: await expand('si_attack', 1062, {}, 'prose'),
           woundedMiguel: await expand('5_migrant_camp', 2292, {}, 'choice'),
           lockerCard: await expand('5_migrant_camp', 2319, {nilay_fate: 'scarred'}, 'prose'),
           lockerPassword: await expand('5_migrant_camp', 2337, {clan: 'Ventrue'}, 'prose'),
@@ -254,6 +551,25 @@ const server = http.createServer(async (request, response) => {
           campAlone: await expand('5_migrant_camp', 2792, {ghoul: 'undetermined'}, 'prose'),
           rescueDozens: await expand('5_migrant_camp', 4449, {rescue_mod: 1}, 'prose'),
           rescueHundreds: await expand('5_migrant_camp', 4449, {rescue_mod: 3}, 'prose'),
+          desertDodgeClaws: await expand('10_deep_desert', 2103, {
+            ghoul: 'Elena', agent_solution: 'undetermined', dexterity: 4, athletics: 3,
+            manipulation: 1, subterfuge: 1, dodge_trait: 'DEX+Athletics', em: true,
+          }, 'choice'),
+          desertDodgeFeint: await expand('10_deep_desert', 2103, {
+            ghoul: 'undetermined', agent_solution: 'undetermined', dexterity: 1, athletics: 1,
+            manipulation: 4, subterfuge: 3, dodge_trait: 'MAN+Subterfuge', em: true,
+          }, 'choice'),
+          desertCoyoteLanding: await expand('10_deep_desert', 3943, {beast_form: true}, 'prose'),
+          desertHumanLanding: await expand('10_deep_desert', 3943, {beast_form: false}, 'prose'),
+          desertScanning: await expand('10_deep_desert', 811, {
+            scanning: 'scanning the terrain', desert_training: 'desert survival training',
+          }, 'prose'),
+          desertGeology: await expand('10_deep_desert', 811, {
+            scanning: 'studying the natural formations', desert_training: 'knowledge of geology',
+          }, 'prose'),
+          desertElenaScout: await expand('10_deep_desert', 1307, {
+            ears_open: 'Elena and I will keep our', em: true,
+          }, 'choice'),
           julianCounteroffer: await expand('10_deep_desert', 1572, {julian_payment: 3500}, 'prose'),
           fledglingInsult: await expand('10_deep_desert', 523, {clan: 'Banu Haqim'}, 'prose'),
           geoTracker: await expand('10_deep_desert', 523, {clan: 'Gangrel'}, 'prose'),
@@ -265,6 +581,75 @@ const server = http.createServer(async (request, response) => {
           invisible: await expand('9_club', 1738, {obob: '[Obfuscate]'}, 'choice'),
         };
       });
+      assert.match(dialogue.hospitalDominate, /刷卡让我进去.*【支配术】/);
+      assert.match(dialogue.hospitalBribeNosferatu, /换上那张脸.*50 美元.*【操控\+街头门道】/);
+      assert.match(dialogue.hospitalZooCombat, /擒抱.*【机敏\+近战】/);
+      assert.match(dialogue.hospitalZooSurvival, /求生.*【机敏\+求生】/);
+      assert.match(dialogue.hospitalOfferBrujah, /你不一样，测试角色.*一千美元/);
+      assert.match(dialogue.hospitalOfferLasombra, /新的摄像头.*一眼找出勒森布拉/);
+      assert.match(dialogue.hospitalHungerBargain, /先压住饥渴，再\s*想办法.*【操控\+说服】/);
+      assert.match(dialogue.hospitalPayment, /\$1500/);
+      assert.match(dialogue.hospitalCharm, /【魅力\+威吓】/);
+      assert.match(dialogue.hospitalManipulate, /【操控\+威吓】/);
+      assert.match(dialogue.hospitalRavnosGarage, /总比去城外找间废弃车库停车/);
+      assert.match(dialogue.hospitalElenaAndWolf, /影子舔了舔她的手/);
+      assert.doesNotMatch(dialogue.hospitalElenaAlone, /舔了舔/);
+      assert.match(dialogue.hospitalShadowGuard, /影子在四周铺开.*【湮灭术】/);
+      assert.match(dialogue.hospitalVanisResearch, /打开笔记本.*设备出毛病.*连瓦妮来帮忙也不容易.*【智力\+技术】/);
+      assert.match(dialogue.hospitalSoloResearch, /拿出手机.*这事\s*恐怕\s*不容易/);
+      assert.match(dialogue.hospitalWithGhoul, /该\s*和瓦妮一起\s*去医院走廊/);
+      assert.match(dialogue.hospitalParkingPhotos, /本田\s*和埃琳娜开的达特桑/);
+      assert.match(dialogue.hospitalTailPickup, /给自己的皮卡加油/);
+      assert.match(dialogue.morgueImmediate, /不到一分钟/);
+      assert.match(dialogue.morgueAfterFeeding, /不到一小时/);
+      assert.match(dialogue.morgueAutopsyWithVani, /我和瓦妮会\s*当场检查并解剖尸体.*【智力\+技术】/);
+      assert.match(dialogue.morgueInvestigateWithRaul, /我和劳尔\s*得动动脑子.*【决心\+调查】/);
+      assert.match(dialogue.morgueInvestigateWithoutRaul, /我们\s*得动动脑子.*【智力\+调查】/);
+      assert.deepEqual(dialogue.hospitalDates, ['25 日夜。', '18 日夜。', '11 日夜。']);
+      assert.match(dialogue.hospitalDoctorWithElena, /我和埃琳娜可以装成医生进去.*行头她肯定偷得到.*【镇定\+说服 且 技术】/);
+      assert.match(dialogue.hospitalDoctorSolo, /我可以装成医生进去.*帕特穆斯特那里有一套行头给我/);
+      assert.match(dialogue.hospitalWolfWithSingularThey, /它\s*就在院长办公室外的管道里.*它便\s*撞开\s*通风口/);
+      assert.match(dialogue.hospitalPattermusterPraise, /好样的，小家伙，.*我们安全了/);
+      assert.match(dialogue.hospitalPattermusterChilde, /漂亮又聪明的子嗣.*我们安全了/);
+      assert.match(dialogue.hospitalLeaveWithVani, /瓦妮打开门.*你紧跟着她，守卫没拦你们。/);
+      assert.match(dialogue.duelSword, /拔剑迎上.*【敏捷\+近战】/);
+      assert.match(dialogue.duelShadow, /把\s*你的尊长\s*逼到你的暗影触须跟前，趁这个空当拔剑出鞘/);
+      assert.match(dialogue.duelWolfEscape, /追着灰牙跑了出去.*你悄无声息地出了门/);
+      assert.match(dialogue.duelFangs, /我\s*用巨大的尖牙\s*一口咬住帕特穆斯特。【变形术】/);
+      assert.match(dialogue.duelSerpentEscape, /变成一条巨蛇\s*，从帕特穆斯特手里挣脱。\s*变成巨蛇会严重违反避世戒律/);
+      assert.match(dialogue.duelCoyoteEscape, /变成一只郊狼\s*，从帕特穆斯特手里挣脱/);
+      assert.match(dialogue.duelReturnToHuman, /恢复人形\s*，从帕特穆斯特手里挣脱/);
+      assert.doesNotMatch(dialogue.duelReturnToHuman, /违反避世戒律/);
+      assert.match(dialogue.duelLaterDistraction, /接下来，我用雷弗诺的幻象/);
+      assert.match(dialogue.hospitalBackToHuman, /首先，我恢复人形，这样就能用枪，\s*反正避世戒律已经破了/);
+      assert.match(dialogue.hospitalDrivingResolve, /自己的皮卡.*【决心\+驾驶】/);
+      assert.match(dialogue.hospitalHaven, /顶层公寓/);
+      assert.match(dialogue.hospitalBag, /旅行包/);
+      assert.match(dialogue.pawnGunQuote, /XD-M 手枪\s+\$300/);
+      assert.match(dialogue.pawnBmwWolf, /埃琳娜坐\s*副驾，影子在后座用它的爪子/);
+      assert.match(dialogue.pawnHondaSolo, /埃琳娜坐\s*副驾。/);
+      assert.doesNotMatch(dialogue.pawnHondaSolo, /呜咽/);
+      assert.match(dialogue.julianMentor, /而你在我尊长消失以后教过我/);
+      assert.match(dialogue.julianThreat, /别拧下你的脑袋/);
+      assert.match(dialogue.julianRawThreat, /rip your head off/);
+      assert.match(dialogue.elysiumFee, /信封，里面又多了\$300/);
+      assert.match(dialogue.elysiumPayHim, /免得他\s*老\s*来烦我/);
+      assert.match(dialogue.hunterWithSire, /在\s*埃琳·奥利弗克罗娜\s*身边的那些日子/);
+      assert.match(dialogue.pawnHat, /压低旧棒球帽的帽檐/);
+      assert.match(dialogue.pawnOutfit, /那身信使行头.*柜台上你的倒影/);
+      assert.match(dialogue.pawnRawOutfit, /courier's outfit/);
+      assert.match(dialogue.pawnGearDiscount, /店里的东西打八折/);
+      assert.match(dialogue.pawnCarDiscount, /四个轮子的都打八折.*店里的东西还是原价/);
+      assert.match(dialogue.princeNoFace, /先付钱，骷髅脸/);
+      assert.equal(dialogue.princeClan, '妥芮朵');
+      assert.equal(dialogue.princeRawClan, 'Toreador');
+      assert.match(dialogue.princeHuntingPreference, /年长的女人的血/);
+      assert.match(dialogue.princeFlirt, /他没那么在意别人的长相.*图森有没有一位亲王夫人/);
+      assert.match(dialogue.wightEscapeWithWolf, /吹哨叫自己的狼.*你\s*和狼都\s*已经到了外面/);
+      assert.match(dialogue.wightEscapeAlone, /你\s*已经到了外面/);
+      assert.doesNotMatch(dialogue.wightEscapeAlone, /狼/);
+      assert.match(dialogue.wightBloodVentrue, /喝起同类的血倒没有限制/);
+      assert.doesNotMatch(dialogue.wightBloodOther, /梵卓/);
       assert.match(dialogue.suitMirror, /镜子里看不见你.*这身长裙/);
       assert.match(dialogue.suitPrice, /看清你的脸.*\$340/);
       assert.match(dialogue.miguelPrompt, /米格尔在圣巴西尔医院出了事/);
@@ -310,7 +695,47 @@ const server = http.createServer(async (request, response) => {
       assert.match(dialogue.band, /Type O Negative/);
       assert.doesNotMatch(dialogue.band, /O 型负血|重工业/);
       assert.match(dialogue.industrial, /工业音乐/);
+      assert.match(dialogue.caughtSpy, /间谍也是我帮忙抓住的/);
+      assert.match(dialogue.merelySearched, /间谍也是我帮忙调查过的/);
+      assert.match(dialogue.julianFarewell, /^「你能回来.*测试角色。」/);
+      assert.match(dialogue.ranchOffRoad, /另一只羊。\s*【决心\+驾驶】/);
       assert.match(dialogue.lampago, /新任图森亲王.*追捕我。」$/);
+      assert.match(dialogue.biosphereNadia, /她是认真的。纳迪亚回到她的日产/);
+      assert.match(dialogue.biosphereKase, /他是认真的。凯斯回到他的本田/);
+      assert.match(dialogue.biosphereResearcher, /瓦妮和我都是生态学家。.*灰面.*【操控\+技术】/);
+      assert.match(dialogue.biosphereComputer, /计算机大厅。\s*让瓦妮帮我\s*把那些旧电脑重新开起来。.*【智力\+技术】/);
+      assert.match(dialogue.biosphereRope, /安东尼奥\s*带来的反光绳.*正门/);
+      assert.match(dialogue.biospherePrey, /有没有办法对保罗或安东尼奥下手？/);
+      assert.match(dialogue.biosphereSurvivingPrey, /有没有办法对安东尼奥下手？/);
+      assert.match(dialogue.clubStreetwise, /埃琳娜和\s*我.*把脸遮好.*我们\s*就能.*街头门道/);
+      assert.match(dialogue.clubMillicentKnown, /^你的尊长坐在吧台边上.*一本笔记。[\s\u200b]*$/);
+      assert.match(dialogue.clubMillicentUnknown, /她那身打扮到现在都没换过。/);
+      assert.match(dialogue.clubVaniIntroduction, /跟瓦妮交代.*表明自己的身份/);
+      assert.match(dialogue.clubLibraryEscape, /回到因帕拉上/);
+      assert.match(dialogue.clubToreadorBlood, /想提升自己.*随你的氏族怎么想/);
+      assert.match(dialogue.desertDodgeClaws, /埃琳娜和\s*我.*闪开他的利爪.*敏捷[+＋]运动/);
+      assert.match(dialogue.desertDodgeFeint, /骗他追过来.*操控[+＋]欺瞒/);
+      assert.match(dialogue.desertCoyoteLanding, /用四爪撑住地面/);
+      assert.match(dialogue.desertHumanLanding, /落地时只晃了晃/);
+      assert.doesNotMatch(dialogue.desertHumanLanding, /四爪/);
+      assert.match(dialogue.desertScanning, /观察地形.*野外生存训练所学/);
+      assert.match(dialogue.desertGeology, /观察岩层.*地质知识/);
+      assert.match(dialogue.desertElenaScout, /我和埃琳娜竖起耳朵.*警觉[/／]求生/);
+      assert.match(dialogue.clubHecataHunt, /打趴一个人.*机敏[+＋]近战/);
+      assert.match(dialogue.clubStealthHunt, /找个人喝血.*机敏[+＋]潜行/);
+      assert.match(dialogue.clubAnimalHunt, /喝饱了。你恢复人形，\s*便打道回府/);
+      assert.match(dialogue.clubNadiaSolo, /我用自己的手机入侵她的账号.*智力[+＋]技术/);
+      assert.match(dialogue.clubNadiaWithVani, /瓦妮和我用我的笔记本电脑和她的手机入侵/);
+      assert.match(dialogue.clubNadiaThreat, /我们被逼得动手，我们会怎么收拾她。埃琳娜和我/);
+      assert.match(dialogue.clubNadiaSword, /劳尔和我.*有机会我就吸干她的血.*伪装成一起随机伤人案/);
+      assert.match(dialogue.clubNadiaBareHands, /徒手杀了她。最后把现场伪装成一起入室抢劫/);
+      assert.match(dialogue.clubNadiaShadow, /用影子伸出的触须夺下她手里的枪/);
+      assert.match(dialogue.biosphereDamagedCache, /开枪，好像打碎了一盒老式录像带。.*这一箱，\s*可真有不少好东西！/);
+      assert.match(dialogue.biosphereIntactCache, /^这一箱，\s*可真有不少好东西！$/);
+      assert.match(dialogue.biospherePersuade, /她的职业利益.*劝她守口如瓶，至少别提.*威吓[/／]说服/);
+      assert.match(dialogue.biosphereIntimidate, /他们的职业利益.*逼他们守口如瓶，至少别提/);
+      assert.match(dialogue.biosphereMailEvidence, /寄给安东尼奥他们/);
+      assert.match(dialogue.biosphereDoorThreat, /拔出手枪.*安东尼奥.*退下楼去/);
       assert.match(dialogue.shadow, /暗影.*【湮灭术】/);
       assert.match(dialogue.invisible, /眼前消失.*【匿踪术】/);
       assert.match(dialogue.wolfEscape, /带着瓦尔格逃了。$/);
@@ -322,6 +747,16 @@ const server = http.createServer(async (request, response) => {
       assert.match(dialogue.auctionTwoGoals, /洛梅奥和爱德华.*拍卖师/);
       assert.match(dialogue.labArgument, /杀了我\s*好几个朋友！?」$/);
       assert.match(dialogue.labArgumentSingular, /杀了我\s*一个朋友！?」$/);
+      assert.match(dialogue.ranchGuard, /影子.*金属探测门.*手枪.*笔记本/);
+      assert.doesNotMatch(dialogue.ranchGuard, /杀戮小队|检修道/);
+      assert.match(dialogue.ranchSmuggle, /安检.*【智力\+欺瞒】/);
+      assert.match(dialogue.ranchClue, /瓦妮.*雪室和考尔医生的克隆研究.*【魅力\+领导】/);
+      assert.match(dialogue.ranchSnowRoom, /测试角色.*尊长.*莱托亲王.*毁灭我/);
+      assert.match(dialogue.ranchWolfEscape, /影子.*矮石墙.*尾巴/);
+      assert.match(dialogue.ranchRestoreForm, /接下来.*恢复原来的人形.*剑和手枪/);
+      assert.match(dialogue.ranchEvacuate, /科学家们.*闸门.*夜色/);
+      assert.match(dialogue.ranchLivestock, /牧场.*【决心\+求生】/);
+      assert.match(dialogue.ranchSleepingTechnician, /女人.*她的脖子.*她痛得叫了一声/);
       assert.match(dialogue.tremereHost, /因维迪娅.*雷内和索南/);
       assert.doesNotMatch(dialogue.tremereHost, /嫉妒|医学包/);
       assert.match(dialogue.hecataHost, /考尔医生.*医疗包.*雷内和索南/);
@@ -333,6 +768,14 @@ const server = http.createServer(async (request, response) => {
       assert.match(dialogue.mendAll, /恢复全部生命值/);
       assert.match(dialogue.mendFive, /恢复五格生命值/);
       assert.match(dialogue.frenzy, /心兽苏醒/);
+      assert.match(dialogue.campPersuasion, /米莉森特.*【操控\+说服】/);
+      assert.match(dialogue.campSubterfuge, /沉住气.*【镇定\+欺瞒】/);
+      assert.match(dialogue.campBribe, /埃琳娜.*灰面.*五百美元.*【魅力\+街头门道】/);
+      assert.match(dialogue.russianAlliance, /俄国布鲁赫.*【魅力\+说服】/);
+      assert.match(dialogue.evacuationChoice, /尼莱.*朱利安的厢型车.*【魅力\+领导】/);
+      assert.match(dialogue.campDogChoice, /擒抱.*警犬.*【机敏\+近战】/);
+      assert.match(dialogue.campCargo, /仅剩的那点资料.*野马/);
+      assert.match(dialogue.finalSunlight, /双眼烧尽.*一团飘散的灰/);
       assert.match(dialogue.woundedMiguel, /这人没救了/);
       assert.match(dialogue.lockerCard, /ask julie for ticketing.*票务找朱莉/);
       assert.match(dialogue.lockerPassword, /ask julie for ticketing.*PDF/);

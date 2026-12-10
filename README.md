@@ -1,8 +1,8 @@
 # 吸血鬼：避世潜藏 — 夜路 · 简体中文汉化工程
 
-适用于 Steam App 1290270。工程从本地 Steam 版读取原文，以独立的覆盖包交付。当前为 `0.4.9-preview`。基础译稿覆盖正文、对话、选项、规则说明及 DLC 文本，33,106 个不同文本片段经过三轮机辅校读。`manifest.json` 记录原版哈希、覆盖范围和复核数量。
+适用于 Steam App 1290270。工程从本地 Steam 版读取原文，以独立的覆盖包交付。当前为 `0.4.39-preview`。基础译稿覆盖正文、对话、选项、规则说明及 DLC 文本，33,106 个不同文本片段经过三轮机辅校读。`manifest.json` 记录原版哈希、覆盖范围和复核数量。
 
-这一版对照 Steam 原文复核了雷弗诺、诺斯费拉图、勒森布拉、教团和卡提夫的出身，以及角色创建后的氏族律能与弱点说明。修正了魔宴败亡、赛特信徒改名、卡提夫技能选单，以及布莱恩制作银杯的描述。逐场景进度见工程中的 `review-progress.md`。
+前九章已逐处对照 Steam 原文复核。「雷尔莫斯」已校完弩炮路线，并复核了另一条交锋路线的开场。全篇已复核 24,606 / 39,200 处。逐场景进度见 `review-progress.md`。
 
 ## 译文与术语
 
@@ -43,7 +43,7 @@
 
 底稿使用混元翻译模型，机辅校读使用 Qwen3.5-9B。两套服务只监听本机。逐条对照确认的译文保存在 `reviewed.json` 和 `reviewed-by-line.json`，机辅校读的建议单独保存。 [混元模型](https://modelscope.cn/models/Tencent-Hunyuan/HY-MT1.5-1.8B-GGUF) · [Qwen3.5-9B 的 GGUF 版本](https://huggingface.co/unsloth/Qwen3.5-9B-GGUF)
 
-每轮校读完毕后，分别查看 `work/proofread-meaning.jsonl`、`work/proofread-voice.jsonl` 和 `work/proofread-consistency.jsonl`。带 `check` 标记的条目需要再核对。三个校读快照齐全时，可通过 `python -X utf8 project.py build '<原版 app.asar>' --proofread` 构建至 `dist/0.4.9-preview/`。
+每轮校读完毕后，分别查看 `work/proofread-meaning.jsonl`、`work/proofread-voice.jsonl` 和 `work/proofread-consistency.jsonl`。带 `check` 标记的条目需要再核对。三个校读快照齐全时，可通过 `python -X utf8 project.py build '<原版 app.asar>' --proofread` 构建至 `dist/0.4.39-preview/`。
 
 ## 从本地 Steam 版构建
 
@@ -54,13 +54,13 @@ python -X utf8 project.py export '<原版 app.asar>'
 python -X utf8 project.py build '<原版 app.asar>'
 ```
 
-`project.py` 同步生成 `.txt` 与 `.txt.json`，保留原版的 ChoiceScript 标签、存档校验值、条件表达式和行号。`interface.py` 处理显示标签与动态称谓。加上 `--proofread` 会构建当前版本，补丁位于 `dist/0.4.9-preview/NightRoad-zh-CN-overlay.zip`。同目录的 `app.asar` 用于本机验证。
+`project.py` 同步生成 `.txt` 与 `.txt.json`，保留原版的 ChoiceScript 标签、存档校验值、条件表达式和行号。`interface.py` 处理显示标签与动态称谓。加上 `--proofread` 会构建当前版本，补丁位于 `dist/0.4.39-preview/NightRoad-zh-CN-overlay.zip`。同目录的 `app.asar` 用于本机验证。
 
 需要复现自动初译时，可准备 [OPUS-MT 英中模型的 CTranslate2 版本](https://huggingface.co/Zoowr/opus-mt-en-zh-ct2-int8/tree/ab1bacf09e2b2666025328d0dbf109503df2cf95)，将模型文件放到 `.model/`，安装 `ctranslate2` 和 `sentencepiece`，再使用 `python draft.py --device cpu`。模型在本地运行。
 
 ## 安装和恢复
 
-在 `dist/0.4.9-preview/` 里打开 PowerShell，确保 `installer.py`、`asar.py` 和覆盖包 ZIP 在同一目录。只下载 ZIP 时，可从 ZIP 中取出这两个脚本，放在 ZIP 旁边。先退出游戏，再执行其中一条命令。安装时会校验版本并备份原版 `app.asar`。
+在 `dist/0.4.39-preview/` 里打开 PowerShell，确保 `installer.py`、`asar.py` 和覆盖包 ZIP 在同一目录。只下载 ZIP 时，可从 ZIP 中取出这两个脚本，放在 ZIP 旁边。先退出游戏，再执行其中一条命令。安装时会校验版本并备份原版 `app.asar`。
 
 ```powershell
 python -X utf8 installer.py install '<Night Road 游戏根目录>'
